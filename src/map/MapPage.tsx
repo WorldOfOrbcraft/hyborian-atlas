@@ -4,10 +4,16 @@
 // degrees on a sphere of the Earth's radius (frame `hyboria`, 6,371,008.8 m).
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { invertPoint, matchZoom, normalizeCamera, registerProjection, visiblePointProjector, type Camera, type ProjectionId } from '@dajiaohuang/orbcraft'
-import { mapPath, mountMapView, prepareMapCanvas, type MapViewFrame } from '@dajiaohuang/orbcraft/view'
-import { createRegionPainter, mapLabelBoxes, placeMapLabels, type MapKeepOut, type RegionPainter } from '@dajiaohuang/orbcraft/overlays'
-import { graticule, graticuleLabels } from '@dajiaohuang/orbcraft/guides'
-import type { DecodedRegions } from '@dajiaohuang/orbcraft/content'
+import { afterFirstPaint, mapPath, prepareMapCanvas } from '@dajiaohuang/orbcraft/view'
+import { defaultGestures, doubleTapZoom, mapCameras, mountCameraView, tapPick, type CameraViewFrame } from '@dajiaohuang/orbcraft/view/interact'
+import { createRegionPainter, type RegionPainter } from '@dajiaohuang/orbcraft/overlays'
+import { pickFirst, pickPoint, regionPicker, type Picker } from '@dajiaohuang/orbcraft/overlays/pick'
+import { graticule } from '@dajiaohuang/orbcraft/guides'
+import {
+  graticuleLabelRequests, layoutLabels, pointLabelCandidates, regionLabelAnchors, regionLabelCandidates,
+  type LabelBox, type LabelProjection, type LabelRequest, type RegionLabelAnchor,
+} from '@dajiaohuang/orbcraft/labels'
+import { topologyToLayers, type DecodedRegions } from '@dajiaohuang/orbcraft/content'
 import type { GeoProjection } from 'd3-geo'
 import { t, tr, useLang, type Lang } from '../i18n'
 import { A, Notice } from '../shell'
@@ -29,6 +35,7 @@ const registered = new Set<ProjectionId>(['orthographic', 'mercator', 'equal-ear
 const LIMITS = { min: 0.4, max: 9 }
 const HOME: Camera = { longitude: 18, latitude: 40, zoom: 2.4 }
 const LAST = 'ac4000'
+const homeCamera = (p: ProjectionId) => normalizeCamera({ ...HOME, zoom: matchZoom('orthographic', p, HOME) }, p, LIMITS)
 
 const C = {
   space: '#100c08', sea: '#1c2a30', grid: 'rgba(240,225,190,0.08)', gridLabel: 'rgba(240,225,190,0.45)',
@@ -38,21 +45,16 @@ const C = {
 const fillOf = (kind: string, hue: number) =>
   kind === 'wild' ? `hsl(${hue} 14% 27%)` : kind === 'province' ? `hsl(${hue} 30% 40%)` : kind === 'people' ? `hsl(${hue} 26% 34%)` : `hsl(${hue} 36% 38%)`
 
-interface Drawn { id: string; x: number; y: number; r: number }
+interface Drawn { id: string; x: number; y: number; radius: number }
 interface Data { index: AtlasIndex | null; world: DecodedRegions | null; slices: SliceSummary[] | null; lines: LineRecord[] | null }
-
-// Runs f once the browser reports its first contentful paint (or after a second), so decoding the map never delays
-// the first screen.
-function afterFirstPaint(f: () => void): void {
-  let done = false
-  const go = () => { if (!done) { done = true; f() } }
-  if (performance.getEntriesByName('first-contentful-paint').length) return go()
-  try {
-    const observer = new PerformanceObserver(list => { if (list.getEntriesByName('first-contentful-paint').length) { observer.disconnect(); go() } })
-    observer.observe({ type: 'paint', buffered: true })
-  } catch { /* no paint timing */ }
-  setTimeout(go, 1000)
-}
+// One label layout for every kind (./labels), in this order: the names of regions large on screen (a region has few
+// places for its name, a place eight), the selected or hovered place, places by rank, the other regions by room, then
+// the graticule.
+type LabelData = { text: string; color: string; font: string }
+const ORDER = ['major', 'focus', 'point', 'region', 'graticule']
+const REGION_FONT = '600 12px Georgia, "Songti SC", serif'
+const PLACE_FONT = '600 12.5px Georgia, "Songti SC", serif'
+const GRID_FONT = '10.5px ui-monospace, monospace'
 
 export default function MapPage({ slice: initialSlice, focus }: { slice: string | null; focus: string | null }) {
   const l = useLang()
@@ -70,19 +72,23 @@ export default function MapPage({ slice: initialSlice, focus }: { slice: string 
   const state = useRef({ camera: HOME, slice, projection, grid, data, selected: null as string | null, hovered: null as string | null, lang: l })
   Object.assign(state.current, { slice, projection, grid, data, selected, lang: l })
   const painters = useRef(new Map<string, RegionPainter>())
-  const view = useRef<ReturnType<typeof mountMapView> | null>(null)
+  const view = useRef<ReturnType<typeof mountCameraView> | null>(null)
   const drawn = useRef<{ points: Drawn[]; projection: GeoProjection | null }>({ points: [], projection: null })
+  // Where in each region of a slice its name may go (pole of the largest part, its centre, the poles of other parts).
+  const anchors = useRef(new Map<string, Map<string, RegionLabelAnchor[]>>())
+  const layers = useRef<ReturnType<typeof topologyToLayers> | null>(null)
 
   useEffect(() => {
     const fail = (e: unknown) => setError(String(e))
     let cancelled = false
     loadIndex().then(index => { if (!cancelled) setData(d => ({ ...d, index })) }, fail)
-    afterFirstPaint(() => setTimeout(() => {
+    // Decoding the map never delays the first screen.
+    void afterFirstPaint({ idleTimeoutMs: 0 }).then(() => {
       if (cancelled) return
       loadSlices().then(slices => setData(d => ({ ...d, slices })), fail)
       loadLines().then(lines => setData(d => ({ ...d, lines })), fail)
       loadWorld().then(world => setData(d => ({ ...d, world })), fail)
-    }, 0))
+    })
     return () => { cancelled = true }
   }, [])
 
@@ -93,33 +99,35 @@ export default function MapPage({ slice: initialSlice, focus }: { slice: string 
     if (!item) return
     if (item.slices.length && !item.slices.includes(state.current.slice)) setSlice(item.slices.at(-1)!)
     const at = item.point ?? item.label
-    if (at) { state.current.camera = { longitude: at[0], latitude: at[1], zoom: item.kind === 'place' ? 4.6 : 3.2 }; view.current?.setCamera(state.current.camera) }
+    if (at) { state.current.camera = { longitude: at[0], latitude: at[1], zoom: item.kind === 'place' ? 4.6 : 3.2 }; view.current?.controller.jumpTo(state.current.camera) }
     setSelected(focus)
   }, [data.index, focus])
 
   useEffect(() => {
     const el = host.current, cv = canvas.current
     if (!el || !cv) return
-    const v = mountMapView(el, {
-      getState: () => ({ camera: state.current.camera, projection: state.current.projection, zoomLimits: LIMITS, refineDelayMs: 140 }),
+    const onPick = (pixel: [number, number]) => {
+      const hit = pick(pixel)
+      setSelected(hit)
+      const params = new URLSearchParams()
+      if (state.current.slice !== LAST) params.set('age', state.current.slice)
+      if (hit) params.set('focus', hit)
+      history.replaceState(null, '', '/' + (params.size ? `?${params}` : ''))
+    }
+    const onHover = (pixel: [number, number] | null) => {
+      if (!pixel) { setReadout(null); return }
+      const p = drawn.current.projection
+      if (p) { const ll = invertPoint(p, state.current.projection, pixel); setReadout(ll ? [ll[0], ll[1]] : null) }
+      const id = pick(pixel)
+      if (id !== state.current.hovered) { state.current.hovered = id; v.invalidate() }
+      cv.style.cursor = id ? 'pointer' : 'grab'
+    }
+    // Drag (with inertia), pinch, wheel, keys (Home goes home), double tap to zoom in, tap and hover to pick.
+    const v = mountCameraView(el, {
+      model: mapCameras(state.current.projection), camera: state.current.camera, limits: LIMITS,
+      gestures: [...defaultGestures({ keys: { home: () => homeCamera(state.current.projection) } }), doubleTapZoom(), tapPick({ onPick, onHover })],
       render: frame => render(cv, frame),
       onCameraChange: camera => { state.current.camera = camera },
-      onPick: pixel => {
-        const hit = pick(pixel)
-        setSelected(hit)
-        const params = new URLSearchParams()
-        if (state.current.slice !== LAST) params.set('age', state.current.slice)
-        if (hit) params.set('focus', hit)
-        history.replaceState(null, '', '/' + (params.size ? `?${params}` : ''))
-      },
-      onHover: pixel => {
-        if (!pixel) { setReadout(null); return }
-        const p = drawn.current.projection
-        if (p) { const ll = invertPoint(p, state.current.projection, pixel); setReadout(ll ? [ll[0], ll[1]] : null) }
-        const id = pick(pixel)
-        if (id !== state.current.hovered) { state.current.hovered = id; v.invalidate() }
-        cv.style.cursor = id ? 'pointer' : 'grab'
-      },
     })
     view.current = v
     return () => { v.dispose(); view.current = null }
@@ -142,20 +150,30 @@ export default function MapPage({ slice: initialSlice, focus }: { slice: string 
   }
   const sliceOf = (id: string) => state.current.data.slices?.find(s => s.id === id)
 
+  // Places first (within 10 CSS px of their disc), then the region under the pixel.
   function pick(pixel: [number, number]): string | null {
-    let best: Drawn | null = null, bestD = 10
-    for (const p of drawn.current.points) {
-      const d = Math.hypot(p.x - pixel[0], p.y - pixel[1]) - p.r
-      if (d < bestD) { bestD = d; best = p }
-    }
-    if (best) return best.id
     const painter = painterFor(state.current.slice), proj = drawn.current.projection
-    if (!painter || !proj) return null
-    const region = painter.pick(proj, pixel)
-    return region ? String(region.attributes?.entity ?? region.id) : null
+    const pickers: Picker<string>[] = [(p, t) => { const hit = pickPoint(drawn.current.points, p, t); return hit && { ...hit, item: hit.item.id } }]
+    if (painter && proj) {
+      const regions = regionPicker(painter, proj)
+      pickers.push((p, t) => { const hit = regions(p, t); return hit && { ...hit, item: String(hit.item.attributes?.entity ?? hit.item.id) } })
+    }
+    return pickFirst(pickers, pixel, 10)?.item ?? null
+  }
+  function anchorsOf(slice: string): Map<string, RegionLabelAnchor[]> | null {
+    const { world, slices } = state.current.data
+    const k = slices?.findIndex(s => s.id === slice) ?? -1
+    if (!world || k < 0) return null
+    let m = anchors.current.get(slice)
+    if (!m) {
+      layers.current ??= topologyToLayers(world.topology)
+      m = new Map(layers.current[k]!.regions.map(r => [r.id, regionLabelAnchors(r.geometry)]))
+      anchors.current.set(slice, m)
+    }
+    return m
   }
 
-  function render(cv: HTMLCanvasElement, frame: MapViewFrame) {
+  function render(cv: HTMLCanvasElement, frame: CameraViewFrame) {
     const s = state.current
     const ctx = prepareMapCanvas(cv, frame)
     const { width, height } = frame.viewport
@@ -167,13 +185,14 @@ export default function MapPage({ slice: initialSlice, focus }: { slice: string 
     ctx.fillStyle = C.space; ctx.fillRect(0, 0, width, height)
     ctx.beginPath(); path({ type: 'Sphere' }); ctx.fillStyle = C.sea; ctx.fill()
 
-    // Places (last slice only) are laid out first so region labels keep clear of them.
     const project = visiblePointProjector(proj)
-    const FONT = '600 12.5px Georgia, "Songti SC", serif'
+    // ./labels takes a d3 projection, but its LabelProjection type does not accept GeoProjection (docs/library-needs.md).
+    const labelProj = proj as unknown as LabelProjection
+    const requests: LabelRequest<LabelData>[] = []
+    const measure = (text: string, font: string) => { ctx.font = font; return ctx.measureText(text).width + 4 }
+    // Places (last slice only).
     const points: (Drawn & { item: Item })[] = []
-    const labels: { id: string; x: number; y: number; width: number; text: string }[] = []
     if (s.slice === LAST) {
-      ctx.font = FONT
       const minor = zoom >= 4.2, small = zoom >= 3.2
       for (const item of (s.data.index?.items ?? []).filter(i => i.kind === 'place' && i.point).sort((a, b) => (a.rank ?? 9) - (b.rank ?? 9))) {
         const on = item.id === s.selected || item.id === s.hovered
@@ -182,38 +201,54 @@ export default function MapPage({ slice: initialSlice, focus }: { slice: string 
         const p = project(item.point!)
         if (!p || p[0] < -20 || p[1] < -20 || p[0] > width + 20 || p[1] > height + 20) continue
         const r = on ? 5.5 : rank <= 1 ? 4.5 : 3.5
-        points.push({ id: item.id, x: p[0], y: p[1], r, item })
+        points.push({ id: item.id, x: p[0], y: p[1], radius: r, item })
         // At the opening zoom the kingdoms carry the names; places are named once the reader zooms in.
         if (!on && !small) continue
-        const text = tr(item.name, s.lang)
-        labels.push({ id: item.id, x: p[0], y: p[1], width: ctx.measureText(text).width + 4, text })
+        const text = tr(item.name, s.lang), w = measure(text, PLACE_FONT)
+        requests.push({ kind: on ? 'focus' : 'point', priority: -rank, width: w, height: 16, candidates: pointLabelCandidates(p[0], p[1], w, 16, { offset: r + 1 }), data: { text, color: C.place, font: PLACE_FONT } })
       }
     }
-    labels.sort((a, b) => Number(b.id === s.selected || b.id === s.hovered) - Number(a.id === s.selected || a.id === s.hovered))
-    const keepOut: MapKeepOut[] = [[0, height - 64, width, height]]
-    // The floating map controls cover the canvas; keep labels out from under them.
+    // Region names: at the pole of the largest part, else its centre or another part.
+    const summary = sliceOf(s.slice)
+    const regionAnchors = anchorsOf(s.slice)
+    if (summary && regionAnchors) {
+      for (const r of summary.regions) {
+        const item = names.get(r.entity), a = regionAnchors.get(r.id)
+        if (!item || !a?.length) continue
+        const text = tr(item.name, s.lang), w = measure(text, REGION_FONT)
+        const candidates = regionLabelCandidates(a, labelProj, w, 15, { minSize: 34 })
+        if (!candidates.length) continue
+        // Large on screen: named before places, so place names do not crowd out the kingdoms.
+        const p0 = project(r.label), p1 = project([r.label[0] + 1, r.label[1]])
+        const major = r.kind !== 'wild' && !!p0 && !!p1 && Math.sqrt(r.area) * Math.hypot(p0[0] - p1[0], p0[1] - p1[1]) >= 110
+        requests.push({ kind: major ? 'major' : 'region', priority: a[0]!.distance, width: w, height: 15, candidates, data: { text, color: C.label, font: REGION_FONT } })
+      }
+    }
+    const lines = s.grid ? (() => { const step = zoom >= 5 ? 2 : zoom >= 3.5 ? 5 : 10; return graticule({ step: [step, step], precision: Math.min(1, step / 4) }) })() : []
+    if (lines.length) {
+      ctx.font = GRID_FONT
+      for (const g of graticuleLabelRequests(lines, labelProj, {
+        measure: text => [ctx.measureText(text).width + 4, 12], extent: [[0, 0], [width, height]],
+        // On the line through the middle of the view, not along the globe's rim.
+        meridianLatitude: frame.camera.latitude, parallelLongitude: frame.camera.longitude, samples: 1,
+      }))
+        requests.push({ ...g, data: { text: g.data!.text, color: C.gridLabel, font: GRID_FONT } })
+    }
+    // The age strip at the foot and the floating map controls cover the canvas; keep labels out from under them, and
+    // off the places' dots.
+    const keepOut: LabelBox[] = [[0, height - 64, width, height], ...points.map(p => [p.x - p.radius - 1, p.y - p.radius - 1, p.x + p.radius + 1, p.y + p.radius + 1] as const)]
     const host = ctx.canvas.getBoundingClientRect()
     const box = ctx.canvas.closest('.map-page')?.querySelector('.map-controls')?.getBoundingClientRect()
     if (box && host.width) {
       const k = width / host.width
       keepOut.push([(box.left - host.left) * k - 4, (box.top - host.top) * k - 4, (box.right - host.left) * k + 4, (box.bottom - host.top) * k + 4])
     }
-    const summary = sliceOf(s.slice)
-    // Room for the names of the larger regions at the painter's label points (slices.json, regionLabelPoint), so
-    // place names do not crowd them out (orbcraft 0.15.9's painter does not report where it put its labels).
-    const reserved: MapKeepOut[] = []
-    if (summary) {
-      ctx.font = '600 12px Georgia, "Songti SC", serif'
-      for (const r of summary.regions) {
-        const a = project(r.label), b = project([r.label[0] + 1, r.label[1]])
-        const item = names.get(r.entity)
-        if (!a || !b || !item || r.kind === 'wild') continue
-        if (Math.sqrt(r.area) * Math.hypot(a[0] - b[0], a[1] - b[1]) < 110) continue
-        const w = ctx.measureText(tr(item.name, s.lang)).width / 2 + 4
-        reserved.push([a[0] - w, a[1] - 10, a[0] + w, a[1] + 10])
-      }
-    }
-    const placed = placeMapLabels(labels, width, height, { keepOut: [...keepOut, ...reserved] })
+    // On the globe, graticule labels keep off its rim, where the meridians crowd together.
+    const [cx, cy] = proj.translate(), rim = s.projection === 'orthographic' ? proj.scale() * 0.88 : Infinity
+    const placed = layoutLabels(requests, {
+      width, height, order: ORDER, keepOut, gap: 1,
+      cost: (x, y, c, r) => (r.kind === 'graticule' && Math.hypot(x - cx, y - cy) > rim ? Infinity : c),
+    })
 
     const painter = painterFor(s.slice)
     if (painter && summary) {
@@ -223,9 +258,6 @@ export default function MapPage({ slice: initialSlice, focus }: { slice: string 
         fill: region => { const m = meta.get(region.id); return m ? fillOf(m.kind, m.hue) : '#333' },
         stroke: C.border, strokeWidth: 0.9,
         selected: regionIds(s.selected)[0] ?? null, hovered: regionIds(s.hovered)[0] ?? null, selectedStroke: '#ffd38a',
-        label: region => { const m = meta.get(region.id); const item = m && names.get(m.entity); return item ? tr(item.name, s.lang) : null },
-        labelMinSize: 34, font: '600 12px Georgia, "Songti SC", serif', labelColor: C.label,
-        labelKeepOut: [...mapLabelBoxes(placed, 3), ...keepOut],
       })
       for (const id of regionIds(s.selected).slice(1)) painter.outline(ctx, proj, [id], { stroke: '#ffd38a', strokeWidth: 2 })
       // The first frame with the map drawn (the smoke test and phone measurements wait for it).
@@ -238,36 +270,31 @@ export default function MapPage({ slice: initialSlice, focus }: { slice: string 
       else { ctx.strokeStyle = C.river; ctx.lineWidth = zoom >= 4 ? 1.8 : 1.3 }
       ctx.stroke(); ctx.setLineDash([])
     }
-    if (s.grid) {
-      const step = zoom >= 5 ? 2 : zoom >= 3.5 ? 5 : 10
-      const lines = graticule({ step: [step, step], precision: Math.min(1, step / 4) })
+    if (lines.length) {
       ctx.beginPath(); for (const line of lines) path(line)
       ctx.strokeStyle = C.grid; ctx.lineWidth = 0.7; ctx.stroke()
-      ctx.font = '10.5px ui-monospace, monospace'; ctx.fillStyle = C.gridLabel
-      const gl = graticuleLabels(lines, {
-        projection: p => project(p), minSpacingPx: 6, measure: text => [ctx.measureText(text).width + 4, 12],
-        extent: [[0, 0], [width, height - 64]], avoid: mapLabelBoxes(placed, 2),
-      })
-      for (const g of gl) { const p = project(g.position as [number, number]); if (p) ctx.fillText(g.text, p[0] + 2, p[1] - 2) }
     }
-    // Points and their labels on top. Filled: stated; ringed: derived; dashed ring: the site's choice.
+    // Points on top. Filled: stated; ringed: derived; dashed ring: the site's choice.
     for (const p of points) {
-      ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2)
+      ctx.beginPath(); ctx.arc(p.x, p.y, p.radius, 0, Math.PI * 2)
       if (p.item.basis === 'stated') { ctx.fillStyle = C.place; ctx.fill() }
       else {
         ctx.fillStyle = 'rgba(20,14,8,0.7)'; ctx.fill()
         if (p.item.basis === 'assumed') ctx.setLineDash([2, 2])
         ctx.strokeStyle = C.place; ctx.lineWidth = 1.7; ctx.stroke(); ctx.setLineDash([])
       }
-      if (p.id === s.selected || p.id === s.hovered) { ctx.beginPath(); ctx.arc(p.x, p.y, p.r + 3.5, 0, Math.PI * 2); ctx.strokeStyle = '#fff'; ctx.lineWidth = 1.2; ctx.stroke() }
+      if (p.id === s.selected || p.id === s.hovered) { ctx.beginPath(); ctx.arc(p.x, p.y, p.radius + 3.5, 0, Math.PI * 2); ctx.strokeStyle = '#fff'; ctx.lineWidth = 1.2; ctx.stroke() }
     }
     drawn.current.points = points
-    ctx.font = FONT
+    // Labels last: region and graticule names plain, place names with a halo.
+    ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round'
     for (const label of placed) {
-      ctx.lineWidth = 3; ctx.strokeStyle = C.halo; ctx.lineJoin = 'round'
-      ctx.strokeText(label.text, label.x, label.y + 11)
-      ctx.fillStyle = C.place; ctx.fillText(label.text, label.x, label.y + 11)
+      const { text, color, font } = label.request.data!
+      ctx.font = font
+      if (label.request.kind === 'point' || label.request.kind === 'focus') { ctx.lineWidth = 3; ctx.strokeStyle = C.halo; ctx.strokeText(text, label.x, label.y) }
+      ctx.fillStyle = color; ctx.fillText(text, label.x, label.y)
     }
+    ctx.textAlign = 'start'; ctx.textBaseline = 'alphabetic'
   }
 
   async function changeProjection(next: ProjectionId) {
@@ -278,7 +305,7 @@ export default function MapPage({ slice: initialSlice, focus }: { slice: string 
     const c = state.current.camera
     state.current.camera = normalizeCamera({ ...c, zoom: matchZoom(projection, next, c) }, next, LIMITS)
     state.current.projection = next
-    view.current?.setCamera(state.current.camera)
+    view.current?.controller.setModel(mapCameras(next), state.current.camera, LIMITS)
     setProjection(next)
   }
   function changeSlice(next: string) {
@@ -292,8 +319,7 @@ export default function MapPage({ slice: initialSlice, focus }: { slice: string 
     history.replaceState(null, '', '/' + (params.size ? `?${params}` : ''))
   }
   function home() {
-    state.current.camera = normalizeCamera({ ...HOME, zoom: matchZoom('orthographic', projection, HOME) }, projection, LIMITS)
-    view.current?.setCamera(state.current.camera)
+    void view.current?.controller.animateTo(homeCamera(projection), { durationMs: 500 })
   }
 
   const sel = useMemo(() => (selected ? data.index?.items.find(i => i.id === selected) ?? null : null), [data.index, selected])
@@ -302,7 +328,7 @@ export default function MapPage({ slice: initialSlice, focus }: { slice: string 
 
   return (
     <main className="map-page">
-      <div className="map-host" ref={host}>
+      <div className="map-host" ref={host} tabIndex={0}>
         <canvas ref={canvas} aria-label={t('交互地图：拖动平移，滚轮或双指缩放', 'Interactive map: drag to pan, wheel or pinch to zoom', l)} role="img" />
         <nav className="slices" aria-label={t('时代', 'Ages', l)}>
           {(data.index?.periods ?? []).map(p => (
