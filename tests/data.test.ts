@@ -2,7 +2,8 @@
 // statements keep their natures apart, and search works in both languages.
 import { describe, expect, test } from 'bun:test'
 import { readFileSync } from 'node:fs'
-import { checkRegionTopology, decodeRecords, decodeRegionTopology, parseContentPack, searchContent, topologyToLayers, validateContentPack, type SearchIndex } from '@dajiaohuang/orbcraft/content'
+import { checkRegionTopology, coreProfile, createRegistry, decodeRecords, decodeRegionTopology, parseContentPack, searchContent, settingProfile, topologyToLayers, validateContentPack, type SearchIndex } from '@dajiaohuang/orbcraft/content'
+import { modelProfile } from '@dajiaohuang/orbcraft/content/model'
 
 const bin = (name: string) => new Uint8Array(readFileSync(`src/generated/${name}`))
 const index = JSON.parse(readFileSync('src/generated/index.json', 'utf8'))
@@ -38,10 +39,19 @@ describe('age maps', () => {
 describe('content', () => {
   const pack = parseContentPack(readFileSync('public/data/hyborian-atlas.pack.json', 'utf8'))
   test('the pack validates and keeps quotations and the site’s placements apart', () => {
-    expect(validateContentPack(pack)).toEqual([])
+    expect(validateContentPack(pack, { registry: createRegistry([coreProfile, settingProfile, modelProfile], { open: true }) })).toEqual([])
     const natures = new Set(pack.claims.map(c => c.nature))
     expect([...natures].sort()).toEqual(['editorial', 'illustrative'])
     for (const c of pack.claims.filter(c => c.id.endsWith('-placement'))) expect(c.nature).toBe('illustrative')
+  })
+  test('every position in the pack says how it was placed, and quotations are link quotes', () => {
+    for (const e of pack.entities) for (const p of e.places ?? []) {
+      expect(['stated', 'inferred', 'schematic']).toContain(p.placement?.basis)
+      expect(p.placement?.claims).toEqual(p.claims)
+    }
+    const quoted = pack.claims.flatMap(c => c.links).filter(l => l.quote)
+    expect(quoted.length).toBeGreaterThan(100)
+    for (const l of pack.claims.flatMap(c => c.links)) expect(l.locator).toBeUndefined()
   })
   test('every place sits in the age of the stories and has a basis', () => {
     for (const item of index.items.filter((i: { kind: string }) => i.kind === 'place')) {
