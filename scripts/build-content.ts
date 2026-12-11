@@ -8,9 +8,10 @@
 // scientific data: the world is fiction and its coordinates are the site's.
 import { mkdirSync, readdirSync, rmSync, writeFileSync, existsSync } from 'node:fs'
 import {
-  CONTENT_PACK_FORMAT, auditContentPack, buildSearchIndex, serializeContentPack, validateContentPack,
-  type Claim, type ContentEntity, type ContentEvent, type ContentPack, type SearchDocument, type SourceRecord, type WorldFrame,
+  CONTENT_PACK_FORMAT, auditContentPack, buildSearchIndex, coreProfile, createRegistry, serializeContentPack, settingProfile, validateContentPack,
+  type Claim, type ContentEntity, type ContentEvent, type ContentPack, type Placement, type SearchDocument, type SourceRecord, type WorldFrame,
 } from '@dajiaohuang/orbcraft/content'
+import { modelProfile } from '@dajiaohuang/orbcraft/content/model'
 
 interface L { en: string; zh?: string }
 interface Work { id: string; en: string; zh: string; published: string; venue: string; text: string; series: string; note?: string }
@@ -68,32 +69,37 @@ const sources: SourceRecord[] = [
   { id: 'src-site', title: 'Hyborian atlas: the map, its time slices and placements', authors: 'hyborian-atlas', year: 2026, license: 'Site content' },
 ]
 const claims: Claim[] = []
-const claim = (id: string, subject: string, statement: L, nature: Claim['nature'], sourceId: string, locator?: string, confidence: Claim['confidence'] = 'high'): string => {
-  claims.push({ id, subject, statement, nature, confidence, links: [{ sourceId, relation: 'supports', ...(locator ? { locator } : {}) } as Claim['links'][number]] })
+const claim = (id: string, subject: string, statement: L, nature: Claim['nature'], sourceId: string, quote?: string, confidence: Claim['confidence'] = 'high'): string => {
+  claims.push({ id, subject, statement, nature, confidence, links: [{ sourceId, relation: 'supports', ...(quote ? { quote } : {}) }] })
   return id
 }
 const confidence = (b: Basis): Claim['confidence'] => (b === 'stated' ? 'high' : b === 'derived' ? 'medium' : 'low')
+// How each position was arrived at (Orbcraft's Placement, checked by modelProfile): stated by a text, inferred by the
+// site from directions and neighbours in the texts, or the site's own arrangement (schematic: only the arrangement
+// means something). The placement claim, illustrative, carries the site's note.
+const BASES: Record<Basis, Placement['basis']> = { stated: 'stated', derived: 'inferred', assumed: 'schematic' }
+const placement = (b: Basis, claimId: string): Placement => ({ basis: BASES[b], claims: [claimId] })
 const packEntities: ContentEntity[] = []
 for (const e of entities) {
   const t = texts.get(e.id)
   const c = e.evidence.map((ev, i) => claim(`c-${e.id}-q${i}`, ref(e.type, e.id), { en: `“${ev.quote}”` }, 'editorial', `work-${ev.work}`))
-  const placement = claim(`c-${e.id}-placement`, ref(e.type, e.id), e.note, 'illustrative', 'src-site', undefined, confidence(e.basis))
+  const placementClaim = claim(`c-${e.id}-placement`, ref(e.type, e.id), e.note, 'illustrative', 'src-site', undefined, confidence(e.basis))
   for (const [i, f] of (t?.facts ?? []).entries()) c.push(claim(`c-${e.id}-f${i}`, ref(e.type, e.id), { en: f.en, zh: f.zh }, 'editorial', `work-${f.work}`, f.quote))
   packEntities.push({
     id: e.id, ref: ref(e.type, e.id), type: e.type, name: e.name, summary: t?.summary, body: t?.body,
-    places: (drawn.get(e.id) ?? []).map(d => ({ kind: 'place' as const, position: d.label, frame: frame.id, claims: [placement] })),
-    attributes: { basis: e.basis, slices: (drawn.get(e.id) ?? []).map(d => d.slice).join(' ') }, claims: [...c, placement],
+    places: (drawn.get(e.id) ?? []).map(d => ({ kind: 'place' as const, position: d.label, frame: frame.id, claims: [placementClaim], placement: placement(e.basis, placementClaim) })),
+    attributes: { basis: e.basis, slices: (drawn.get(e.id) ?? []).map(d => d.slice).join(' ') }, claims: [...c, placementClaim],
   })
 }
 for (const p of places) {
   const t = texts.get(p.id)
   const c = p.evidence.map((ev, i) => claim(`c-${p.id}-q${i}`, ref('place', p.id), { en: `“${ev.quote}”` }, 'editorial', `work-${ev.work}`))
-  const placement = claim(`c-${p.id}-placement`, ref('place', p.id), p.note, 'illustrative', 'src-site', undefined, confidence(p.basis))
+  const placementClaim = claim(`c-${p.id}-placement`, ref('place', p.id), p.note, 'illustrative', 'src-site', undefined, confidence(p.basis))
   for (const [i, f] of (t?.facts ?? []).entries()) c.push(claim(`c-${p.id}-f${i}`, ref('place', p.id), { en: f.en, zh: f.zh }, 'editorial', `work-${f.work}`, f.quote))
   packEntities.push({
     id: p.id, ref: ref('place', p.id), type: 'place', name: p.name, summary: t?.summary, body: t?.body,
-    places: [{ kind: 'place', position: p.point, frame: frame.id, claims: [placement] }],
-    attributes: { kind: p.kind, basis: p.basis, slice: p.slice, works: p.works.join(' ') }, claims: [...c, placement],
+    places: [{ kind: 'place', position: p.point, frame: frame.id, claims: [placementClaim], placement: placement(p.basis, placementClaim) }],
+    attributes: { kind: p.kind, basis: p.basis, slice: p.slice, works: p.works.join(' ') }, claims: [...c, placementClaim],
   })
 }
 for (const w of works) {
@@ -117,8 +123,12 @@ const pack: ContentPack = {
   title: { en: 'Hyborian Age Atlas', zh: '海伯利亚时代图集' },
   frames: [frame], sources, claims, entities: packEntities, events: packEvents,
 }
-for (const p of validateContentPack(pack)) problems.push(`pack: ${JSON.stringify(p)}`)
-const audit = auditContentPack(pack, { maxIssuesPerCode: 5 })
+// The evidence claims and the ages' claims are quotations in the language Howard wrote: verbatim, not untranslated.
+for (const c of claims) if (/-q\d+$/.test(c.id) || c.id.startsWith('c-period-')) c.verbatim = true
+// Validated and audited with the 0.17 model fields (placements, quotes) checked; types stay open, as before.
+const registry = createRegistry([coreProfile, settingProfile, modelProfile], { open: true })
+for (const p of validateContentPack(pack, { registry })) problems.push(`pack: ${JSON.stringify(p)}`)
+const audit = auditContentPack(pack, { maxIssuesPerCode: 5, registry })
 mkdirSync('public/data', { recursive: true })
 writeFileSync(`public/data/${P}.pack.json`, serializeContentPack(pack))
 
