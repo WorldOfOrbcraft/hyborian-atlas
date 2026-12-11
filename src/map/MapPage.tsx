@@ -55,6 +55,14 @@ const ORDER = ['major', 'focus', 'point', 'region', 'graticule']
 const REGION_FONT = '600 12px Georgia, "Songti SC", serif'
 const PLACE_FONT = '600 12.5px Georgia, "Songti SC", serif'
 const GRID_FONT = '10.5px ui-monospace, monospace'
+// Label widths (with 2 px each side), measured once per font and text.
+const widths = new Map<string, number>()
+function textWidth(ctx: CanvasRenderingContext2D, text: string, font: string): number {
+  const key = font + '\n' + text
+  let w = widths.get(key)
+  if (w === undefined) { ctx.font = font; w = ctx.measureText(text).width + 4; widths.set(key, w) }
+  return w
+}
 
 export default function MapPage({ slice: initialSlice, focus }: { slice: string | null; focus: string | null }) {
   const l = useLang()
@@ -189,7 +197,7 @@ export default function MapPage({ slice: initialSlice, focus }: { slice: string 
     // ./labels takes a d3 projection, but its LabelProjection type does not accept GeoProjection (docs/library-needs.md).
     const labelProj = proj as unknown as LabelProjection
     const requests: LabelRequest<LabelData>[] = []
-    const measure = (text: string, font: string) => { ctx.font = font; return ctx.measureText(text).width + 4 }
+    const measure = (text: string, font: string) => textWidth(ctx, text, font)
     // Places (last slice only).
     const points: (Drawn & { item: Item })[] = []
     if (s.slice === LAST) {
@@ -226,9 +234,8 @@ export default function MapPage({ slice: initialSlice, focus }: { slice: string 
     }
     const lines = s.grid ? (() => { const step = zoom >= 5 ? 2 : zoom >= 3.5 ? 5 : 10; return graticule({ step: [step, step], precision: Math.min(1, step / 4) }) })() : []
     if (lines.length) {
-      ctx.font = GRID_FONT
       for (const g of graticuleLabelRequests(lines, labelProj, {
-        measure: text => [ctx.measureText(text).width + 4, 12], extent: [[0, 0], [width, height]],
+        measure: text => [textWidth(ctx, text, GRID_FONT), 12], extent: [[0, 0], [width, height]],
         // On the line through the middle of the view, not along the globe's rim.
         meridianLatitude: frame.camera.latitude, parallelLongitude: frame.camera.longitude, samples: 1,
       }))

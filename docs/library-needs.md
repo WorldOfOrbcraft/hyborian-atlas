@@ -1,0 +1,38 @@
+# What the atlas still needs from Orbcraft
+
+Written as general capabilities, not patches for this site. Checked against 0.17.0 (2026-12-11); the inventory of
+what the site adopted is in [orbcraft-0170.md](orbcraft-0170.md).
+
+1. **Seed partitions with a distance of the caller's choosing.** `seedPartition` grows plain Voronoi cells. Drawn
+   borders of a fictional world need more: weighted seeds (a large kingdom pushes its border out), a domain warp (so
+   borders wander like hand-drawn ones), and barrier lines a cell may not reach across (mountain walls). This site
+   still assigns the cells of a jittered grid to the nearest seed by its own warped, weighted, barrier-aware distance
+   (`scripts/build-map.ts`) and hands the cells to `buildRegionTopology` + `dissolveTopologyLayer`. A `distance` hook
+   (or `weight`, `warp`, `barriers` options) on `seedPartition`, evaluated on a grid or as a power diagram, would
+   replace about 60 lines of it and give exact borders instead of grid-cell staircases before refinement.
+2. **`LabelProjection` should accept a d3 `GeoProjection`.** The `./labels` docs say `project` may be a d3
+   projection, but under `strictFunctionTypes` `GeoProjection.stream` is not assignable to `LabelProjection.stream`
+   (`(sink: object) => {point}`), so every call needs `as unknown as LabelProjection`. Declare the member as a method
+   (bivariant) or as `GeoProjection['stream']`.
+3. **Graticule labels on a globe: keep off the limb.** `graticuleLabelRequests` with `meridianLatitude` /
+   `parallelLongitude` still places meridians whose sampled position is hidden at the rim of an orthographic globe,
+   where the lines crowd together. The site refuses them with a `cost` (distance from the centre over 0.88 of the
+   scale). An option such as `limbMargin` (a fraction of the visible disc), or sampling only the visible part of each
+   line, would make the default right on every azimuthal view.
+4. **Region labels from the visible part of a region.** `regionLabelAnchors` is computed once per region (pole,
+   centre, other parts); when a large region's anchors are all off screen (zoomed in on its corner) it gets no label
+   though most of the canvas is inside it. A per-view generator (the pole of the region clipped to the viewport, cached
+   per camera step) would name the region the reader is looking at.
+5. **Relative times for spans.** `AgeInterval.relative` describes one anchored statement and its resolution is the
+   whole interval. An age of this atlas is the span from one statement ("five hundred years after the Cataclysm") to
+   the next; there is no way to say "older bound relative to A, younger bound relative to B", so the site keeps its
+   own numeric axis (years after the Cataclysm, counted back from the stories' present). Relative bounds per side would
+   let such sequences re-date themselves.
+6. **A first-screen budget in the site kit.** `orbcraft-site` has no `size` command; the site keeps `scripts/size.ts`
+   (the Brotli size of the entry, its static imports and the map page chunk). A command reading Vite's output (or
+   manifest) with a budget from `site.config.mjs` would replace this script on every site.
+7. **Painter frames on a Worker for large topologies.** At 4× CPU slowdown a drag frame of the age-of-Conan map costs
+   about 105–120 ms on the main thread; a CPU profile of a drag puts d3's rotation, resampling and clipping of the
+   region painter's geometry at the top (the label layout does not appear among the top functions). `./raster`
+   (0.16.0) draws `drawRegions` layers in a Worker; a Worker path for `createRegionPainter` topologies with its detail
+   levels, picking and selection outlines would move that off the main thread without giving up the shared arcs.
