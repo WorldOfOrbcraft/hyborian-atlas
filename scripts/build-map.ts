@@ -5,11 +5,12 @@
 // Both are written as they are: the build's precompression (orbcraft-site precompress) sends them with Brotli 11,
 // 15 % smaller than gzip -9.
 //   src/generated/slices.json   per slice: its regions' kind, realm, hue, label point and area.
-// Partition: Orbcraft 0.15.9 has no seed partition (0.16.0's seedPartition is not released), so the site assigns the
-// cells of a jittered grid to the nearest weighted seed (minimal in-site version), then lets the library do the rest:
+// Partition: the site assigns the cells of a jittered grid to the nearest weighted seed, measured through a warped
+// domain and refused across mountain walls (Orbcraft's seedPartition grows plain Voronoi cells: no weights, warp or
+// barriers, docs/library-needs.md), then lets the library do the rest:
 // buildRegionTopology + dissolveTopologyLayer (cells into regions, shared edges exact), simplifyRegionLayers (one
 // thinning for every slice), refineRegionLayers (seeded illustrative detail, seamless), checkRegionTopology,
-// rankRegionTopology and encodeRegionTopology.        bun scripts/build-map.ts
+// rankRegionTopology and encodeRegionTopology guarded by roundingGuardWith.        bun scripts/build-map.ts
 import { gzipSync } from 'node:zlib'
 import { mkdirSync, writeFileSync } from 'node:fs'
 import {
@@ -17,6 +18,8 @@ import {
   rankRegionTopology, refineLine, refineRegionLayers, simplifyRegionLayers, topologyStats, topologyToLayers,
   type Region, type RegionLayer,
 } from '@dajiaohuang/orbcraft/content'
+import { roundingGuardWith } from '@dajiaohuang/orbcraft/content/repair'
+import { sphereArea, windForSphere } from '@dajiaohuang/orbcraft/geodesy'
 import type { MultiPolygon, Polygon, Position } from 'geojson'
 import { LINES, MASKS, SLICES, type P } from './map/world'
 
@@ -123,24 +126,21 @@ for (const layer of final) for (const region of layer.regions) {
   region.geometry = g.type === 'Polygon' ? { ...g, coordinates: g.coordinates.map(fix) } : { ...g, coordinates: g.coordinates.map(p => p.map(fix)) }
 }
 const all = buildRegionTopology(final, { tolerance: 1e-5 })
-// What the page decodes must still be a clean partition after rounding.
-for (const layer of topologyToLayers(decodeRegionTopology(encodeRegionTopology(all, { digits: 4 })).topology)) {
-  const issues = checkRegionTopology(layer, { tolerance: 1e-6 }).filter(i => i.kind === 'overlap')
-  if (issues.length) throw Error(`${layer.id} after rounding: ${JSON.stringify(issues.slice(0, 5))}`)
-}
 const detail = rankRegionTopology(all, [0.02, 0.06, 0.18, 0.5])
-const bytes = encodeRegionTopology(all, { digits: 4, detail })
+// What the page decodes must still be a clean partition after rounding, at every level of detail: the library's
+// guard decodes the bytes and checks each layer; were rounding to make overlaps it would repair the layers and encode
+// again, or throw (when nothing is found the bytes are those of the plain encoding).
+const verify = roundingGuardWith({ check: layer => checkRegionTopology(layer, { tolerance: 1e-6 }).filter(i => i.kind === 'overlap') })
+const bytes = encodeRegionTopology(all, { digits: 4, detail, verify })
 writeFileSync(`${OUT}/hyboria.bin`, bytes)
 console.log(`hyboria.bin: ${JSON.stringify(topologyStats(all))}; ${bytes.length} B, gzip ${gzipSync(bytes, { level: 9 }).length} B`)
 console.log('detail', detail.stats.map(s => `${s.tolerance}: ${s.points} pts`).join(', '))
 
-// Label points and areas (square degrees scaled by cos latitude).
+// Label points and areas (square degrees of the sphere: windForSphere reads each polygon by its figure, whichever way
+// its rings run, and sphereArea measures it on the unit sphere).
 function polygons(g: Polygon | MultiPolygon): Position[][][] { return g.type === 'Polygon' ? [g.coordinates] : g.coordinates }
-const ringArea = (ring: Position[]) => {
-  let a = 0
-  for (let i = 0; i < ring.length - 1; i++) a += ring[i]![0]! * ring[i + 1]![1]! - ring[i + 1]![0]! * ring[i]![1]!
-  return Math.abs(a / 2) * Math.cos((ring[0]![1]! * Math.PI) / 180)
-}
+const SQ_DEG = (180 / Math.PI) ** 2
+const partArea = (part: Position[][]) => sphereArea(windForSphere({ type: 'Polygon', coordinates: part } as Polygon), 1) * SQ_DEG
 // Label points are the painter's own (regionLabelPoint on the decoded geometry), so the page can keep place names
 // clear of the kingdom names it will draw.
 const decoded = topologyToLayers(decodeRegionTopology(bytes).topology)
@@ -151,10 +151,10 @@ for (const [k, layer] of final.entries()) {
     id: slice.id, year: slice.year,
     regions: layer.regions.map(region => {
       const parts = polygons(region.geometry)
-      const largest = parts.reduce((a, b) => (ringArea(b[0]!) > ringArea(a[0]!) ? b : a))
+      const largest = parts.reduce((a, b) => (partArea(b) > partArea(a) ? b : a))
       const m = slice.regions.find(r => r.id === region.id)!
       const point = labelOf.get(region.id) ?? interiorPoint(largest as P[][]) ?? largest[0]![0]!
-      return { id: region.id, entity: m.entity ?? m.id, kind: m.kind, ...(m.realm ? { realm: m.realm } : {}), hue: m.hue, label: [round(point[0]!), round(point[1]!)] as P, area: Math.round(parts.reduce((n, p) => n + ringArea(p[0]!), 0) * 10) / 10 }
+      return { id: region.id, entity: m.entity ?? m.id, kind: m.kind, ...(m.realm ? { realm: m.realm } : {}), hue: m.hue, label: [round(point[0]!), round(point[1]!)] as P, area: Math.round(parts.reduce((n, p) => n + partArea(p), 0) * 10) / 10 }
     }),
   })
 }
