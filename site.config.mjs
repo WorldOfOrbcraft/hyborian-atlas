@@ -1,11 +1,14 @@
 // The site kit's configuration (@dajiaohuang/orbcraft/site, orbcraft-site): vercel.json is generated from it
 // (orbcraft-site vercel), the build's /assets are Brotli-compressed with exactly the extensions the generated rules
 // serve, .bin map data included (orbcraft-site precompress), and orbcraft-site check / serve / smoke read it.
+// firstScreen is the first-screen budget (orbcraft-site size): index.html's scripts and stylesheets plus the map page's
+// chunk (the home page is the map) with their static imports, as sent (Brotli), 160 KiB.
 import { defineSite } from '@dajiaohuang/orbcraft/site'
 
 const map = { mark: 'map-drawn', canvas: true }
 export default defineSite({
   vercel: { buildCommand: 'bun run build:vercel' },
+  firstScreen: { from: 'html', include: [/\/MapPage-[^/]*\.js$/], budget: 160 * 1024 },
   routes: ['/', '/entries/aquilonia', '/works/beyond-the-black-river', '/ages', '/search', '/about'],
   smoke: {
     waitUntil: 'networkidle',
