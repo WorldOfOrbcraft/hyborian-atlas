@@ -11,7 +11,7 @@ import { pickFirst, pickPoint, regionPicker, type Picker } from '@dajiaohuang/or
 import { graticule } from '@dajiaohuang/orbcraft/guides'
 import {
   graticuleLabelRequests, layoutLabels, pointLabelCandidates, regionLabelAnchors, regionLabelCandidates,
-  type LabelBox, type LabelProjection, type LabelRequest, type RegionLabelAnchor,
+  type LabelBox, type LabelRequest, type RegionLabelAnchor,
 } from '@dajiaohuang/orbcraft/labels'
 import { topologyToLayers, type DecodedRegions } from '@dajiaohuang/orbcraft/content'
 import type { GeoProjection } from 'd3-geo'
@@ -194,8 +194,6 @@ export default function MapPage({ slice: initialSlice, focus }: { slice: string 
     ctx.beginPath(); path({ type: 'Sphere' }); ctx.fillStyle = C.sea; ctx.fill()
 
     const project = visiblePointProjector(proj)
-    // ./labels takes a d3 projection, but its LabelProjection type does not accept GeoProjection (docs/library-needs.md).
-    const labelProj = proj as unknown as LabelProjection
     const requests: LabelRequest<LabelData>[] = []
     const measure = (text: string, font: string) => textWidth(ctx, text, font)
     // Places (last slice only).
@@ -224,7 +222,7 @@ export default function MapPage({ slice: initialSlice, focus }: { slice: string 
         const item = names.get(r.entity), a = regionAnchors.get(r.id)
         if (!item || !a?.length) continue
         const text = tr(item.name, s.lang), w = measure(text, REGION_FONT)
-        const candidates = regionLabelCandidates(a, labelProj, w, 15, { minSize: 34 })
+        const candidates = regionLabelCandidates(a, proj, w, 15, { minSize: 34 })
         if (!candidates.length) continue
         // Large on screen: named before places, so place names do not crowd out the kingdoms.
         const p0 = project(r.label), p1 = project([r.label[0] + 1, r.label[1]])
@@ -234,7 +232,7 @@ export default function MapPage({ slice: initialSlice, focus }: { slice: string 
     }
     const lines = s.grid ? (() => { const step = zoom >= 5 ? 2 : zoom >= 3.5 ? 5 : 10; return graticule({ step: [step, step], precision: Math.min(1, step / 4) }) })() : []
     if (lines.length) {
-      for (const g of graticuleLabelRequests(lines, labelProj, {
+      for (const g of graticuleLabelRequests(lines, proj, {
         measure: text => [textWidth(ctx, text, GRID_FONT), 12], extent: [[0, 0], [width, height]],
         // On the line through the middle of the view, not along the globe's rim.
         meridianLatitude: frame.camera.latitude, parallelLongitude: frame.camera.longitude, samples: 1,

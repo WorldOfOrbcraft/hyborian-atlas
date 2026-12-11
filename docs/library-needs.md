@@ -36,3 +36,15 @@ what the site adopted is in [orbcraft-0170.md](orbcraft-0170.md).
    region painter's geometry at the top (the label layout does not appear among the top functions). `./raster`
    (0.16.0) draws `drawRegions` layers in a Worker; a Worker path for `createRegionPainter` topologies with its detail
    levels, picking and selection outlines would move that off the main thread without giving up the shared arcs.
+
+## After Orbcraft 0.20.0 (2026-12-12)
+
+Covered and removed this round: the `LabelProjection` cast (d3 projections type-check since 0.19), item 6
+(scripts/size.ts → `firstScreen` and `orbcraft-site size`; 112.1 of 160 KiB) and scripts/phone.ts
+(→ `orbcraft-phone-perf --site`). Item 5 has `relativeOlder` / `relativeYounger` (0.19) but the site's numeric age
+axis is not migrated. Still open:
+
+- 7: `./raster/regions` (0.19) serves region layers from a Worker, but not a `createRegionPainter` topology with
+  its detail levels and selection outlines.
+- `firstScreen.include` names a chunk by its manifest key or name; without a manifest (`from: 'html'`) only a file
+  pattern matches, which is easy to get wrong (`'MapPage'` silently matched nothing).
