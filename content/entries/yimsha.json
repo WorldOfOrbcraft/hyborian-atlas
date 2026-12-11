@@ -1,0 +1,12 @@
+{
+  "id": "yimsha",
+  "summary": { "en": "Mount Yimsha is the mountain of the Black Seers, and the hill tribes keep their villages away from it.", "zh": "伊姆沙山是黑色先知的山，山地部落把村落远远建在它之外。" },
+  "body": {
+    "en": "The texts tie the Black Seers to Mount Yimsha and name them as the enemies of one man who was destroyed. The hill tribes build their villages as far from the mountain as they can.\n\nThe site's placement of the mountain is its own choice; the texts do not give a precise location.",
+    "zh": "原文把黑色先知与伊姆沙山联系在一起，并称他们是某个被毁灭之人的敌人。山地部落尽量把村落建在远离该山的地方。\n\n本站自行选定了伊姆沙山的位置，原文没有给出确切位置。"
+  },
+  "facts": [
+    { "en": "The texts tie the Black Seers to Mount Yimsha.", "zh": "原文把黑色先知与伊姆沙山联系在一起。", "work": "people-of-the-black-circle", "quote": "His enemies were the Black Seers of Mount Yimsha" },
+    { "en": "The tribes keep their villages as far from the mountain as they can.", "zh": "山地部落尽量把村落建在远离该山的地方。", "work": "people-of-the-black-circle", "quote": "The tribes build their villages as far from that mountain as they can" }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "turan",
+  "summary": {
+    "en": "Turan is a Hyrkanian kingdom on the south-western shore of the inland sea, ruled by a king called Yezdigerd in The Devil in Iron.",
+    "zh": "图兰是希尔卡尼亚人的王国，位于内海西南岸；《铁中恶魔》中的国王名为叶兹迪格德（Yezdigerd）。"
+  },
+  "body": {
+    "en": "The Hyborian essay places the kingdom of Turan on the south-western shore of the inland sea. Black Colossus calls it a Hyrkanian kingdom rising in splendour on the shores of that sea.\n\nThe Devil in Iron calls Yezdigerd, king of Turan, the mightiest monarch in the world. The texts do not give Turan's capital or its exact borders.",
+    "zh": "《海伯利亚时代》把图兰置于内海西南岸。《黑色巨像》称图兰是希尔卡尼亚的王国，在大内海岸边崛起，气象宏伟。\n\n《铁中恶魔》称图兰国王叶兹迪格德（Yezdigerd）是世上最强大的君主。原文没有给出图兰的都城或确切边界。"
+  },
+  "facts": [
+    {
+      "en": "The essay places the kingdom of Turan on the south-western shore of the inland sea.",
+      "zh": "原文把图兰王国置于内海西南岸。",
+      "work": "hyborian-age",
+      "quote": "and establishes the kingdom of Turan on the southwestern shore"
+    },
+    {
+      "en": "Black Colossus calls Turan a Hyrkanian kingdom rising in splendour on the shores of the great inland sea.",
+      "zh": "《黑色巨像》称图兰是希尔卡尼亚王国，在大内海岸边崛起。",
+      "work": "black-colossus",
+      "quote": "stretching to the Hyrkanian kingdom of Turan, rising in barbaric splendor on the shores of the great inland sea"
+    },
+    {
+      "en": "The Devil in Iron calls Yezdigerd, king of Turan, the mightiest monarch in the world.",
+      "zh": "《铁中恶魔》称图兰国王叶兹迪格德（Yezdigerd）是世上最强大的君主。",
+      "work": "devil-in-iron",
+      "quote": "Yezdigerd, king of Turan, was the mightiest monarch in the world."
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "atlanteans",
+  "summary": {
+    "en": "The descendants of the Atlanteans, who sank back into savagery in the north-west and later became the Cimmerians.",
+    "zh": "亚特兰蒂斯人的后裔，在西北退化为野蛮状态，随笔说他们后来成为辛梅里亚人。"
+  },
+  "body": {
+    "en": "The essay says the Atlanteans fell into loosely knit clans after the wars with the Picts. In the lesser cataclysm they were pushed back toward savagery. A thousand years later, bands of ape-men without speech or fire lived in the forest-covered hills of the north-west, and the essay says these were their descendants. The site places them in the north-west, following the essay (derived from the text).\n\nThe essay says the Cimmerians north of Aquilonia are the descendants of the Atlanteans. Those Atlantean descendants are later said to progress more steadily than the Picts.",
+    "zh": "随笔说，亚特兰蒂斯人在与皮克特人的战争之后分散为松散的部落。小灾变之后，他们被推回原始状态。一千年后，西北森林覆盖的山丘中有无语言、不会用火的猿人游荡，随笔说这些人是亚特兰蒂斯人的后代。本站依随笔（推断自原文）把他们画在西北。\n\n随笔说，阿奎罗尼亚以北的辛梅里亚人是亚特兰蒂斯人的后裔，并说他们进步得比旧敌皮克特人更稳健。"
+  },
+  "facts": [
+    {
+      "en": "The essay says wandering bands of ape-men live in the forested hills of the north-west.",
+      "zh": "随笔说西北森林覆盖的山丘中有游荡的猿人群体。",
+      "work": "hyborian-age",
+      "quote": "Among the forest-covered hills of the northwest exist wandering bands of ape-men"
+    },
+    {
+      "en": "The essay says the Atlanteans' descendants were the Cimmerians north of Aquilonia.",
+      "zh": "随笔说阿奎罗尼亚以北的辛梅里亚人是亚特兰蒂斯人的后裔。",
+      "work": "hyborian-age",
+      "quote": "they are the descendents of the Atlanteans"
+    },
+    {
+      "en": "The essay says myriads of beasts and savages swarmed to the Atlantean kingdom from sunken areas.",
+      "zh": "随笔说从沉没的地区，无数野兽与野人涌向亚特兰蒂斯人的大陆王国。",
+      "work": "hyborian-age",
+      "quote": "To the Continental kingdom of the Atlanteans, from sunken areas, swarmed myriads of beasts and savages"
+    }
+  ]
+}

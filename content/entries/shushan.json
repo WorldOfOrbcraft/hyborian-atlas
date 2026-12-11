@@ -1,0 +1,25 @@
+{
+  "id": "shushan",
+  "summary": {
+    "en": "An eastern Shemite city marking the western reach of Turan's rule over the Shemites.",
+    "zh": "东闪城市，标示图兰统治闪族所及的西界。"
+  },
+  "body": {
+    "en": "Shushan is named in several stories. Devil in Iron says the Shemites bowed to the rule of Turan as far west as Shushan, which marks Shushan as the western limit of that rule.\n\nQueen of the Black Coast also refers in passing to a Shushan ruler described as satiated.\n\nThe site derives Shushan's place from the line in Devil in Iron about Turanian rule.",
+    "zh": "舒山在几篇故事中被提及。《铁中恶魔》称闪族人向图兰的统治低头，西至舒山，由此可见舒山是该统治西向的界限。\n\n《黑海岸女王》也提到一位已然餍足的舒山皇帝。\n\n本站依据《铁中恶魔》中关于图兰统治的这句话推导舒山的位置。"
+  },
+  "facts": [
+    {
+      "en": "Turan's rule over the Shemites reached as far west as Shushan.",
+      "zh": "图兰对闪族的统治西至舒山。",
+      "work": "devil-in-iron",
+      "quote": "The Shemites bowed to his rule as far west as Shushan."
+    },
+    {
+      "en": "A sated emperor of Shushan is mentioned in passing.",
+      "zh": "文中顺带提到一位已然餍足的舒山皇帝。",
+      "work": "queen-of-the-black-coast",
+      "quote": "a sated emperor of Shushan"
+    }
+  ]
+}

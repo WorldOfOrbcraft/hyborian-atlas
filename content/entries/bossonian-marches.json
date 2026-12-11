@@ -1,0 +1,31 @@
+{
+  "id": "bossonian-marches",
+  "summary": {
+    "en": "The Bossonian Marches are a strip of fortified frontier country between Aquilonia and the Pictish wilderness.",
+    "zh": "博森边区是阿奎罗尼亚与皮克特荒野之间设有防御工事的狭长边境地带。"
+  },
+  "body": {
+    "en": "The texts describe the Bossonian Marches as a long strip between Aquilonia and the Pictish wilderness. Their fortified villages, full of archers, served Aquilonia as a buffer against outlying barbarians. The Hyborian essay says the marches run from the Border Kingdom in the north to Zingara in the south-west; the site's placement follows that statement.\n\nIn The Hour of the Dragon, the still defiant Bossonian marches are named with Gunderland and Poitain as provinces still resisting the crown. The texts do not give the marches' population or boundaries.",
+    "zh": "原文把博森边区描述为阿奎罗尼亚与皮克特荒野之间的狭长地带。其设防村落里驻有弓箭手，长期充当阿奎罗尼亚抵御外围蛮族的缓冲带。《海伯利亚时代》称，边区从北方的边境王国一直延伸到西南的辛加拉；本站的位置即据此而定。\n\n《龙之时刻》中，仍在抗拒的博森边区与冈德兰、普瓦坦并列，被视为仍不服王室的省份。原文没有给出其人口或边界。"
+  },
+  "facts": [
+    {
+      "en": "Beyond the Black River describes the marches as fortified villages with determined bowmen, a buffer for Aquilonia against outlying barbarians.",
+      "zh": "《黑河彼岸》称博森边区的村落设有防御，弓手坚定，是阿奎罗尼亚抵御外围蛮族的缓冲带。",
+      "work": "beyond-the-black-river",
+      "quote": "the Bossonian marches, with their fortified villages filled with determined bowmen, had long served Aquilonia as a buffer against the outlying barbarians"
+    },
+    {
+      "en": "The Hyborian essay says the marches run from the Border Kingdom in the north to Zingara in the south-west.",
+      "zh": "《海伯利亚时代》称博森边区从北方的边境王国延伸到西南的辛加拉。",
+      "work": "hyborian-age",
+      "quote": "Their marches extend from the Border kingdom in the north to Zingara in the southwest"
+    },
+    {
+      "en": "The Hour of the Dragon names the still defiant Bossonian marches alongside Gunderland and Poitain.",
+      "zh": "《龙之时刻》把仍在抗拒的博森边区与冈德兰、普瓦坦并列。",
+      "work": "hour-of-the-dragon",
+      "quote": "the conquest of the still defiant provinces of Gunderland and Poitain and the Bossonian marches"
+    }
+  ]
+}

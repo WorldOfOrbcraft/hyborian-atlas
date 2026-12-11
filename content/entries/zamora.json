@@ -1,0 +1,43 @@
+{
+  "id": "zamora",
+  "summary": {
+    "en": "Zamora is an eastern kingdom of dark-skinned people, south-east of Hyperborea, whose thieves appear in several stories.",
+    "zh": "扎莫拉是东方深色皮肤民族的王国，位于许珀耳玻瑞亚东南，其盗贼在多篇故事中出现。"
+  },
+  "body": {
+    "en": "The essay says that the Zhemri founded Zamora south-east of Hyperborea, and that Zamora lies to the east of the Hyborian kingdoms, with Zingara to the south-west. It describes the Zamorians as dark-skinned, and says that the eastern Brythunians have intermarried with them.\n\nThe stories add a few details. The Tower of the Elephant calls Zamora an accursed kingdom whose people one character judges to be very ancient and very evil. The Hour of the Dragon says that the thieves of Zamora are the most faithful of men to their trust, and Conan says he was a thief in Zamora in his early youth.\n\nThe site places Zamora east of the Hyborian kingdoms and south-east of Hyperborea, following the essay's directions. The texts do not give its borders or its rulers.",
+    "zh": "随笔说，扎莫拉由泽姆里人在许珀耳玻瑞亚东南建立，位于海伯利亚诸国以东，西南方是辛加拉。随笔把扎莫拉人描述为深色皮肤，并说东部的布里图尼亚人与他们通婚。\n\n故事又补充了一些细节。《象之塔》称扎莫拉为一个被诅咒的王国，书中一个人物认为其居民非常古老、非常邪恶。《龙之时刻》说，扎莫拉的盗贼是最守信用的人，柯南也说自己年轻时曾是扎莫拉的一名盗贼。\n\n本站依随笔方位，把扎莫拉置于海伯利亚诸国以东、许珀耳玻瑞亚东南。原文未给出其边界或统治者。"
+  },
+  "facts": [
+    {
+      "en": "The essay places Zamora south-east of Hyperborea, founded by the Zhemri.",
+      "zh": "随笔把扎莫拉置于许珀耳玻瑞亚东南，由泽姆里人建立。",
+      "work": "hyborian-age",
+      "quote": "Southeast of Hyperborea a kingdom of the Zhemri has come into being, under the name of Zamora."
+    },
+    {
+      "en": "The essay places Zamora east of the Hyborian kingdoms, with Zingara to the south-west.",
+      "zh": "随笔把扎莫拉置于海伯利亚诸国以东，辛加拉在其西南。",
+      "work": "hyborian-age",
+      "quote": "Zamora lies to the east, and Zingara to the southwest of these kingdoms"
+    },
+    {
+      "en": "The essay says the eastern Brythunians intermarried with the dark-skinned Zamorians.",
+      "zh": "随笔说东部的布里图尼亚人与深色皮肤的扎莫拉人通婚。",
+      "work": "hyborian-age",
+      "quote": "The eastern Brythunians have internarried with the dark-skinned Zamorians"
+    },
+    {
+      "en": "The Tower of the Elephant judges the people of Zamora to be very ancient and, from one character's view, very evil.",
+      "zh": "《象之塔》认为扎莫拉人非常古老，并且从一个人物的看法看，他们非常邪恶。",
+      "work": "tower-of-the-elephant",
+      "quote": "The people of Zamora were very ancient, and, from what he had seen of them, very evil."
+    },
+    {
+      "en": "The Hour of the Dragon says that the thieves of Zamora are the most faithful of men to their trust.",
+      "zh": "《龙之时刻》称扎莫拉的盗贼是最守信用的人。",
+      "work": "hour-of-the-dragon",
+      "quote": "The thieves of Zamora are the most faithful of men to their trust."
+    }
+  ]
+}

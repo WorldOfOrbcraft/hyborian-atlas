@@ -1,0 +1,12 @@
+{
+  "id": "python",
+  "summary": { "en": "Python is the former capital of Acheron, a fallen empire whose purple towers became a memory.", "zh": "皮同是阿刻戎的旧都，这个已覆灭帝国的紫色高塔如今只剩记忆。" },
+  "body": {
+    "en": "The texts name Python as a city of Acheron. With the end of Acheron, its purple-towered city became a memory of forgotten days. A character named Xaltotun is described as being of Python, in Acheron.\n\nThe site places Python among the ruins of the Hyborian west. That is the site's choice; the texts do not give its position.",
+    "zh": "原文称皮同是阿刻戎的城市。阿刻戎覆灭后，这座紫色高塔林立的城市成为遗忘之日的记忆。原文把一位名叫克萨尔图敦（Xaltotun）的人物描述为阿刻戎的皮同人。\n\n本站把皮同标为海伯利亚西部的遗址，这是本站的选择；原文没有给出其位置。"
+  },
+  "facts": [
+    { "en": "Xaltotun is described as being of Python, in Acheron.", "zh": "克萨尔图敦（Xaltotun）被描述为阿刻戎的皮同人。", "work": "hour-of-the-dragon", "quote": "You are Xaltotun of Python, in Acheron." },
+    { "en": "With the end of Acheron, Python became a memory of forgotten days.", "zh": "随着阿刻戎的覆灭，皮同成了被遗忘岁月的记忆。", "work": "hour-of-the-dragon", "quote": "So Acheron ceased to be, and purple-towered Python became a memory of forgotten days." }
+  ]
+}

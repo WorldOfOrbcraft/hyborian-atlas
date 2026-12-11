@@ -1,0 +1,12 @@
+{
+  "id": "kosala",
+  "summary": { "en": "Kosala is a far eastern land named in two stories, which the site places beyond Vendhya.", "zh": "科萨拉是两篇故事中提到的遥远东方之地，本站将其置于文迪亚以东南。" },
+  "body": {
+    "en": "One story has a speaker suggest that unfamiliar friezes carry an eastern look and may belong to a people of Vendhya or Kosala. Another story names the sons of Kosala as making sacrifice to Yajur.\n\nThe site places Kosala beyond Vendhya. That is the site's choice; the texts do not give its position.",
+    "zh": "一篇故事中，一位说话人认为陌生的浮雕带有东方风格，这些人可能属于文迪亚或科萨拉。另一篇故事则提到科萨拉之子向耶朱尔（Yajur）献祭。\n\n本站把科萨拉置于文迪亚以外，这是本站的选择；原文没有给出其位置。"
+  },
+  "facts": [
+    { "en": "A people are said to have come from the east long ago, from Old Kosala.", "zh": "据说某个民族很久以前从东方而来，来自古老的科萨拉。", "work": "red-nails", "quote": "they came from the east, long ago, from Old Kosala" },
+    { "en": "The sons of Kosala are said to offer sacrifice to Yajur.", "zh": "据说科萨拉之子向耶朱尔（Yajur）献祭。", "work": "shadows-in-zamboula", "quote": "Thus the sons of Kosala offer sacrifice to Yajur." }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "black-kingdoms",
+  "summary": {
+    "en": "The black kingdoms are the group of dark-skinned states south of Stygia, named in the essay and touched on in several stories.",
+    "zh": "南方诸黑人王国是斯提吉亚以南的一组深色皮肤民族的国家，随笔列举了它们，部分故事也有提及。"
+  },
+  "body": {
+    "en": "The essay places the vast black kingdoms south of Stygia and names the Amazons, the Kushites, the Atlaians and the hybrid empire of Zimbabwe.\n\nThe stories add a little more. Black Colossus describes Kush as the first of the great black kingdoms of the grasslands south of Stygia. Jewels of Gwahlur places the barbaric kingdom of Keshan in the eastern hinterlands of Kush.\n\nThe site places the group south of Stygia, as the essay states. The texts give no borders for these kingdoms and do not describe their rulers in detail.",
+    "zh": "随笔把广袤的黑人王国置于斯提吉亚以南，并列举了亚马逊人、库什人、阿特莱人与津巴布韦帝国（Zimbabwe）。\n\n故事略作补充。《黑色巨像》把库什描述为斯提吉亚以南草原上第一个伟大的黑人王国。《格勒瓦尔的宝石》把野蛮的凯山王国置于库什东部内陆。\n\n本站依随笔把这一组国家置于斯提吉亚以南。原文没有给出这些王国的边界，也没有详细描写其统治者。"
+  },
+  "facts": [
+    {
+      "en": "The essay places the vast black kingdoms south of Stygia, including the Amazons, the Kushites, the Atlaians and Zimbabwe.",
+      "zh": "随笔把广袤的黑人王国置于斯提吉亚以南，包括亚马逊人、库什人、阿特莱人与津巴布韦。",
+      "work": "hyborian-age",
+      "quote": "South of Stygia are the vast black kingdoms of the Amazons, the Kushites, the Atlaians, and the hybrid empire of Zimbabwe."
+    },
+    {
+      "en": "Black Colossus describes Kush as the first of the great black kingdoms of the grasslands south of Stygia.",
+      "zh": "《黑色巨像》把库什描述为斯提吉亚以南草原上第一个伟大的黑人王国。",
+      "work": "black-colossus",
+      "quote": "the first of the great black kingdoms of the grasslands south of Stygia"
+    },
+    {
+      "en": "Jewels of Gwahlur places the kingdom of Keshan in the eastern hinterlands of Kush.",
+      "zh": "《格勒瓦尔的宝石》把凯山王国置于库什东部内陆。",
+      "work": "jewels-of-gwahlur",
+      "quote": "Keshan was a barbaric kingdom lying in the eastern hinterlands of Kush"
+    }
+  ]
+}

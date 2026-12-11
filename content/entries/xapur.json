@@ -1,0 +1,25 @@
+{
+  "id": "xapur",
+  "summary": {
+    "en": "An uninhabited, ruined island in the Vilayet Sea, near the mainland.",
+    "zh": "维拉耶特（Vilayet）海中靠近大陆的无人废岛。"
+  },
+  "body": {
+    "en": "Xapur is named in Devil in Iron as an uninhabited island in the great inland sea of Vilayet, near the mainland. Men called it Xapur, the Fortified, because of its ruins.\n\nThe text says the ruins are remnants of a prehistoric kingdom, and that men seldom visited the island.\n\nThe site places Xapur in Vilayet as its own choice; the texts put it near the mainland but do not give a bearing.",
+    "zh": "夏普尔在《铁中恶魔》中是维拉耶特海中一座靠近大陆的无人岛。人们称它为“设防的夏普尔”，因为岛上有废墟。\n\n原文说这些废墟是某个史前王国的遗迹，人们很少来到此岛。\n\n本站将夏普尔置于维拉耶特海中；这是本站的选择。原文说它靠近大陆，但没有给出方位。"
+  },
+  "facts": [
+    {
+      "en": "Xapur is an uninhabited island near the mainland of the Vilayet Sea.",
+      "zh": "夏普尔是维拉耶特海中靠近大陆的一座无人岛。",
+      "work": "devil-in-iron",
+      "quote": "There is an uninhabited island near the mainland"
+    },
+    {
+      "en": "Men called it Xapur, the Fortified, because of its ruins, which are remnants of a prehistoric kingdom.",
+      "zh": "人们称它为“设防的夏普尔”，因为岛上的废墟是某个史前王国的遗迹。",
+      "work": "devil-in-iron",
+      "quote": "Men called it Xapur, the Fortified, because of its ruins, remnants of some prehistoric kingdom"
+    }
+  ]
+}

@@ -1,0 +1,314 @@
+{
+  "work": "shadows-in-zamboula",
+  "places": [
+    {
+      "name": "Zamboula",
+      "kind": "city",
+      "within": null,
+      "relations": [],
+      "chapter": "Chapter I",
+      "facts": [
+        {
+          "quote": "Zamboula was but a small trading town then, lying amidst a ring of oases, and inhabited by descendants of nomads.",
+          "about": "Was a small trading town amid a ring of oases before the Stygians built it up."
+        },
+        {
+          "quote": "The Stygians built it into a city and settled it with their own people, and with Shemite and Kushite slaves.",
+          "about": "Stygians built the city and settled it."
+        },
+        {
+          "quote": "now for a generation Zamboula had been Turan's westernmost outpost, ruled by a Turanian satrap.",
+          "about": "Turan's westernmost outpost, ruled by a Turanian satrap for a generation."
+        },
+        {
+          "quote": "which Stygians built and which Hyrkanians rule",
+          "about": "Said to be ruled by Hyrkanians (text conflicts with the Turanian satrap line)."
+        },
+        {
+          "quote": "as the people of Zamboula have done for all the centuries its towers and minarets have lifted over the sands of the Kharamun.",
+          "about": "Its towers and minarets stand over the sands of the Kharamun."
+        },
+        {
+          "quote": "Jungir Khan ruled Zamboula",
+          "about": "Jungir Khan, the satrap, ruled it."
+        }
+      ]
+    },
+    {
+      "name": "Turan",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [],
+      "chapter": "Chapter I",
+      "facts": [
+        {
+          "quote": "Then came the conquering Turanians, riding out of the East to thrust back the boundaries of Stygia",
+          "about": "Turanians came out of the East and pushed back Stygia's boundaries."
+        },
+        {
+          "quote": "now for a generation Zamboula had been Turan's westernmost outpost, ruled by a Turanian satrap.",
+          "about": "Zamboula is its westernmost outpost."
+        }
+      ]
+    },
+    {
+      "name": "Stygia",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [],
+      "chapter": "Chapter I",
+      "facts": [
+        {
+          "quote": "Here, centuries ago, the armies of Stygia had come, carving an empire out of the eastern desert.",
+          "about": "Its armies came to the Zamboula region centuries ago and carved an empire out of the eastern desert."
+        }
+      ]
+    },
+    {
+      "name": "Kharamun",
+      "kind": "desert",
+      "within": null,
+      "relations": [],
+      "chapter": "Chapter I",
+      "facts": [
+        {
+          "quote": "as the people of Zamboula have done for all the centuries its towers and minarets have lifted over the sands of the Kharamun.",
+          "about": "Sands named as lying beneath Zamboula's towers; kind 'desert' inferred from 'sands'."
+        }
+      ]
+    },
+    {
+      "name": "Khemi",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "chapter": "Chapter I",
+      "facts": [
+        {
+          "quote": "the king who controlled their destinies dwelt in dark Khemi or gleaming Aghrapur",
+          "about": "A place where the king who controlled the hybrid population's destinies dwelt."
+        }
+      ]
+    },
+    {
+      "name": "Aghrapur",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "chapter": "Chapter I",
+      "facts": [
+        {
+          "quote": "the king who controlled their destinies dwelt in dark Khemi or gleaming Aghrapur",
+          "about": "A place where the king who controlled the hybrid population's destinies dwelt."
+        }
+      ]
+    },
+    {
+      "name": "Aram Baksh's tavern",
+      "kind": "other",
+      "within": "Zamboula",
+      "relations": [],
+      "chapter": "Chapter I",
+      "facts": [
+        {
+          "quote": "But desert men and travelers have slept in the house of Aram Baksh and never been seen or heard of again.",
+          "about": "Travellers who slept there vanished; Aram Baksh ran the house."
+        },
+        {
+          "quote": "The tavern was the last occupied house on the street, which ran west.",
+          "about": "Last occupied house on the street, which ran west."
+        },
+        {
+          "quote": "A wide garden, enclosed by a wall, where date palms grew thick, separated it from the houses farther east.",
+          "about": "A walled garden of date palms lies between it and the houses to the east."
+        },
+        {
+          "quote": "Across the road from the tavern stood a row of deserted huts",
+          "about": "Deserted huts stand across the road from it."
+        }
+      ]
+    },
+    {
+      "name": "Sword Makers' Bazaar",
+      "kind": "other",
+      "within": "Zamboula",
+      "relations": [],
+      "chapter": "Chapter I",
+      "facts": [
+        {
+          "quote": "They stood in a corner of the Sword Makers' Bazaar",
+          "about": "Where Conan and the Zuagir talked at the start of the story."
+        }
+      ]
+    },
+    {
+      "name": "Horse Market",
+      "kind": "other",
+      "within": "Zamboula",
+      "relations": [],
+      "chapter": "Chapter IV",
+      "facts": [
+        {
+          "quote": "A few moments later he was in the quarter of the city containing the Horse Market.",
+          "about": "A quarter of the city where Conan went to get a horse at night."
+        }
+      ]
+    },
+    {
+      "name": "temple of Hanuman",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "chapter": "Chapter II",
+      "facts": [
+        {
+          "quote": "The temple of Hanuman stood alone in the midst of a broad square, which lay silent and deserted beneath the stars.",
+          "about": "Shrine of Hanuman where Totrasmek's cult met and where Zabibi was taken."
+        }
+      ]
+    },
+    {
+      "name": "Darfar",
+      "kind": "people-land",
+      "within": null,
+      "relations": [],
+      "chapter": "Chapter II",
+      "facts": [
+        {
+          "quote": "The man on the floor was a cannibal slave from Darfar.",
+          "about": "A cannibal slave came from Darfar; many such men were in Zamboula."
+        },
+        {
+          "quote": "Cannibalism was more than a perverted appetite with the black men of Darfar",
+          "about": "Cannibalism is part of the cult of the black men of Darfar."
+        }
+      ]
+    },
+    {
+      "name": "Wadai",
+      "kind": "region",
+      "within": null,
+      "relations": [],
+      "chapter": "Chapter II",
+      "facts": [
+        {
+          "quote": "He was from the Wadai.",
+          "about": "Home of the giant black man who opened the door for Zabibi."
+        }
+      ]
+    },
+    {
+      "name": "Kosala",
+      "kind": "people-land",
+      "within": null,
+      "relations": [],
+      "chapter": "Chapter III",
+      "facts": [
+        {
+          "quote": "Thus the sons of Kosala offer sacrifice to Yajur.",
+          "about": "Baal-pteor's people; their priests are stranglers who sacrifice to Yajur."
+        }
+      ]
+    },
+    {
+      "name": "Yota-pong",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "chapter": "Chapter III",
+      "facts": [
+        {
+          "quote": "Barbarian, you look upon a strangler of Yota-pong.",
+          "about": "Named as where Baal-pteor was trained or fled from; the text does not say whether it is a place."
+        }
+      ]
+    },
+    {
+      "name": "Ophir",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "chapter": "Chapter IV",
+      "facts": [
+        {
+          "quote": "the star stolen from the queen of Ophir, who would pay a roomful of gold for its return.",
+          "about": "Its queen once owned the Star of Khorala."
+        }
+      ]
+    },
+    {
+      "name": "Zamora",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "chapter": "Chapter IV",
+      "facts": [
+        {
+          "quote": "the most obscene tarantella of Zamora would have seemed sane and restrained.",
+          "about": "Named only as a comparison for a dance."
+        }
+      ]
+    }
+  ],
+  "peoples": [
+    {
+      "name": "Turanians",
+      "facts": [
+        {
+          "quote": "the tall, supple warriors of Turan, with dark hawk-faces, clinking metal, and curved swords",
+          "about": "Horsemen who are the lords of Zamboula."
+        },
+        {
+          "quote": "mercenaries hired for work the ruling Turanians considered beneath themselves",
+          "about": "Pelishtim were hired by the ruling Turanians."
+        }
+      ]
+    },
+    {
+      "name": "Stygians",
+      "facts": [
+        {
+          "quote": "tall, somber Stygians, standing back in the shadows, glowered darkly, remembering their ancient glories.",
+          "about": "Stygians living in Zamboula, remembering their past."
+        }
+      ]
+    },
+    {
+      "name": "Hyrkanians",
+      "facts": [
+        {
+          "quote": "The Hyrkanians have no love for Totrasmek.",
+          "about": "Hostile to the priest Totrasmek."
+        }
+      ]
+    },
+    {
+      "name": "Zuagirs",
+      "facts": [
+        {
+          "quote": "You have dwelt for many moons in the tents of the Zuagirs, and you are our brother!",
+          "about": "Desert nomads whose tents Conan lived in."
+        }
+      ]
+    },
+    {
+      "name": "Pelishtim",
+      "facts": [
+        {
+          "quote": "They were Pelishtim, squat, hook-nosed, with blue-black beards sweeping their mailed breasts",
+          "about": "Squat, hook-nosed mercenaries serving as city watchmen."
+        }
+      ]
+    },
+    {
+      "name": "Shemites",
+      "facts": [
+        {
+          "quote": "jostling blue-bearded wanderers from the Shemitish cities",
+          "about": "Wanderers from the Shemitish cities seen in Zamboula."
+        }
+      ]
+    }
+  ],
+  "notes": "Spelling variants: 'Tauranian' (line 211) for Turanian; 'Nafetari' (line 521) for Nafertari; 'Zamboulan' (line 19) for Zamboula. Lines 39 and 59 say Zamboula is ruled by Hyrkanians and by a Turanian satrap; both recorded. No spatial relations between named places are stated, so relations are empty. Temple of Hanuman is not placed within Zamboula in the text. Aram Baksh's tavern, Sword Makers' Bazaar and Horse Market are within Zamboula by street context only. Khemi, Aghrapur, Ophir, Zamora and Yota-pong kinds are 'other' because the text does not say what they are. Kharamun kind 'desert' is inferred from 'sands'. Unnamed places (the pit, the palm groves, the oases, the desert) are omitted."
+}

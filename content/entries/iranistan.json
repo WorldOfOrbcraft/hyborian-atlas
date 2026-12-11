@@ -1,0 +1,25 @@
+{
+  "id": "iranistan",
+  "summary": {
+    "en": "Iranistan is the homeland of the nobleman Kerim Shah in The People of the Black Circle; the site places it west of the Himelian mountains.",
+    "zh": "伊兰尼斯坦是《黑环之民》中贵族克里姆·沙（Kerim Shah）的故乡；本站将其置于希梅利亚山以西。"
+  },
+  "body": {
+    "en": "The People of the Black Circle describes Kerim Shah as a nobleman from Iranistan who had lived for a while in Peshkhauri before going to the court at Ayodhya. The story also says a princess was taught the languages of Iranistan and the related tongues of Ghulistan.\n\nThe texts do not describe Iranistan's cities or rulers. The site places it west of the Himelian mountains; that is the site's choice, not a statement of the text.",
+    "zh": "《黑环之民》称克里姆·沙（Kerim Shah）是伊兰尼斯坦的贵族，曾在佩什考里（Peshkhauri）居住，之后前往阿约提亚（Ayodhya）的宫廷。故事还提到，雅斯敏娜（Yasmina）学过伊兰尼斯坦的语言以及古利斯坦（Ghulistan）的同源语言。\n\n原文没有描述伊兰尼斯坦的城市或统治者。本站将其置于希梅利亚山以西，这是本站的选择，并非原文陈述。"
+  },
+  "facts": [
+    {
+      "en": "The Black Circle describes Kerim Shah as a nobleman from Iranistan who lived in Peshkhauri before going to the court at Ayodhya.",
+      "zh": "《黑环之民》称克里姆·沙（Kerim Shah）是伊兰尼斯坦贵族，曾居于佩什考里，之后前往阿约提亚的宫廷。",
+      "work": "people-of-the-black-circle",
+      "quote": "a nobleman from Iranistan, who had dwelt for a while in Peshkhauri before coming on to the court at Ayodhya"
+    },
+    {
+      "en": "The story says a princess was taught the languages of Iranistan and the related tongues of Ghulistan.",
+      "zh": "故事称，一位公主学过伊兰尼斯坦的语言和古利斯坦的同源语言。",
+      "work": "people-of-the-black-circle",
+      "quote": "the languages of Iranistan and the kindred tongues of Ghulistan"
+    }
+  ]
+}

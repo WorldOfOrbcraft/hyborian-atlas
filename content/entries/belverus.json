@@ -1,0 +1,13 @@
+{
+  "id": "belverus",
+  "summary": { "en": "Belverus is the capital of Nemedia and the largest Nemedian city near the border.", "zh": "贝尔维鲁斯是尼米迪亚的都城，也是靠近边境的最大尼米迪亚城市。" },
+  "body": {
+    "en": "The texts call Belverus the capital of Nemedia and its largest city so near the border. Gardens and pleasure villas are said to surround its walls.\n\nThe site places the city near the Aquilonian border; the placement is derived from the text.",
+    "zh": "原文称贝尔维鲁斯是尼米迪亚的都城，也是靠近边境的最大城市。据说花园与游乐别墅环绕着它的城墙。\n\n本站将该城置于靠近阿奎罗尼亚边境之处，由原文推导而来。"
+  },
+  "facts": [
+    { "en": "The text calls it the capital and the largest Nemedian city near the border.", "zh": "原文称它是都城，也是靠近边境的最大尼米迪亚城市。", "work": "hour-of-the-dragon", "quote": "Belverus, the capital, was at the same time the largest Nemedian city so near the border." },
+    { "en": "Gardens and pleasure villas are said to surround its walls.", "zh": "据说花园与游乐别墅环绕着它的城墙。", "work": "hour-of-the-dragon", "quote": "Gardens and pleasure villas surrounded the walls of Belverus." },
+    { "en": "A character says he escaped from its devil-haunted pits.", "zh": "一位人物说自己从那里被恶魔缠绕的深坑中逃脱。", "work": "hour-of-the-dragon", "quote": "I escaped from the devil-haunted pits of Belverus" }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "shem",
+  "summary": {
+    "en": "Shem is a region of pastoral meadowlands between Stygia and Koth, crossed by the lower course of the Styx.",
+    "zh": "闪之地是斯提吉亚与科斯之间的牧草地区，冥河穿过其下游。"
+  },
+  "body": {
+    "en": "The essay describes the Lands of Shem as pastoral countries. Their meadowlands are crossed by the great river Styx, which flows almost due west to the sea. The essay says the peoples of Shem exchanged Stygian rule for the less harsh rule of Koth.\n\nIn the stories, the Lands of Shem are a region of meadows and coastal cities. Black Colossus describes meadowlands that run from the desert to the ocean. The Hour of the Dragon describes a shore of Shem where each city-state made its own law and enforced it on its own.\n\nThe site places the lands east of Stygia at first, and later north of the Styx with deserts beyond. This is the site's derived reading, and the texts do not give these limits.",
+    "zh": "随笔把闪之地描述为牧业地区。冥河（Styx）几乎正西流过其草地，注入大海。随笔还说，闪族人用科斯的统治取代了斯提吉亚的统治，后者被认为更为温和。\n\n在故事中，闪之地是草地与沿海城邦并存的地区。《黑色巨像》描写从沙漠一直延伸到大海的草地。《龙之时刻》描写闪之地的海岸上，每个城邦各自立法并自行执行。\n\n本站把闪之地起初置于斯提吉亚以东，后来则在冥河以北，其外为荒漠。这是本站据文本推导的位置，原文并未给出这些界线。"
+  },
+  "facts": [
+    {
+      "en": "The essay says the Styx flows almost due west through the pastoral meadowlands of Shem to the sea.",
+      "zh": "随笔说，冥河几乎正西流过闪之地的牧草地，注入大海。",
+      "work": "hyborian-age",
+      "quote": "flows almost due west through the pastoral meadowlands of Shem, to empty into the great sea"
+    },
+    {
+      "en": "The peoples of Shem exchanged Stygian rule for that of Koth.",
+      "zh": "闪之地的各族以科斯的统治取代了斯提吉亚的统治。",
+      "work": "hyborian-age",
+      "quote": "the peoples of Shem have exchanged the Stygian yoke for the less galling one of Koth."
+    },
+    {
+      "en": "Black Colossus describes the meadowlands of Shem stretching from the desert to the ocean.",
+      "zh": "《黑色巨像》描写闪之地的草地从沙漠一直延伸到大海。",
+      "work": "black-colossus",
+      "quote": "Westward the desert merged into the meadowlands of Shem, which stretched away to the ocean."
+    },
+    {
+      "en": "The Hour of the Dragon describes a shore of Shem where no law existed beyond what each city-state could enforce.",
+      "zh": "《龙之时刻》描写闪之地的海岸，那里除了各城邦自行执行的法律外没有其他法律。",
+      "work": "hour-of-the-dragon",
+      "quote": "This was the shore of the lands of Shem, where there was no law save as each city-state could enforce its own."
+    }
+  ]
+}

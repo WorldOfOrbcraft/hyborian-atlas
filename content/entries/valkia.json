@@ -1,0 +1,13 @@
+{
+  "id": "valkia",
+  "summary": { "en": "The valley of the Valkia lies ten miles west of the boundary line, and rumour says cliffs there buried King Conan.", "zh": "瓦尔基亚河谷位于边界线以西十英里，传言称那里的悬崖曾埋葬了柯南国王。" },
+  "body": {
+    "en": "The texts place the valley ten miles west of the boundary line, where forces are said to have met the host of Conan, king of Aquilonia. Men say the cliffs crumbled there and buried him, which the text presents as rumour.\n\nSome characters believe Conan died at Valkia. The texts present this as what others think, not as an established fact. The site places the valley west of the boundary line; the placement is derived from the text.",
+    "zh": "原文把该河谷置于边界线以西十英里，据称敌军在此与阿奎罗尼亚国王柯南的大军相遇。人们说，悬崖在此崩塌并埋住了他，原文把这当作传言来叙述。\n\n有人认为柯南死在瓦尔基亚。原文把这看作别人的看法，而非已经确认的事实。本站将该谷置于边界线以西，由原文推导而来。"
+  },
+  "facts": [
+    { "en": "The valley is ten miles west of the boundary line.", "zh": "该河谷位于边界线以西十英里。", "work": "hour-of-the-dragon", "quote": "in the valley of the Valkia, ten miles west of the boundary line" },
+    { "en": "Men say King Conan died under cliffs that crumbled near the Valkia.", "zh": "人们说，国王柯南死于瓦尔基亚附近崩塌的悬崖之下。", "work": "hour-of-the-dragon", "quote": "Men say King Conan died beneath the stones and dirt when the cliffs crumbled by Valkia" },
+    { "en": "Some characters believe Conan died at Valkia.", "zh": "有人认为柯南死在瓦尔基亚。", "work": "hour-of-the-dragon", "quote": "Both think you died at Valkia." }
+  ]
+}

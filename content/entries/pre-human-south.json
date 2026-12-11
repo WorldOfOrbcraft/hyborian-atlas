@@ -1,0 +1,25 @@
+{
+  "id": "pre-human-south",
+  "summary": {
+    "en": "A mysterious civilization of the far south, apparently pre-human, which the Lemurian survivors later overthrew.",
+    "zh": "极南一个神秘的、显然属于前人类时代的文明；后来被利莫里亚的幸存者推翻。"
+  },
+  "body": {
+    "en": "The essay says that far to the south there was a mysterious civilization, unconnected with Thurian culture and apparently pre-human in nature. The site places it in the far south, following the essay (derived from the text).\n\nThe essay says the survivors of the eastern civilization, who had escaped the fury of their Lemurian slaves, came westward and overthrew this kingdom. They founded Stygia in its place, and the essay says remnants of the older nation were worshipped after its people had been destroyed. The texts do not say when the kingdom arose or what it was called.",
+    "zh": "随笔说在遥远的南方曾有一个神秘的文明，与图里安文化无关，显然属于前人类时代。本站依随笔（推断自原文）把它置于极南。\n\n随笔说，东方文明的幸存者逃离了利莫里亚奴隶，向西而来，推翻了这一王国，并在其地建立了斯提吉亚（Stygia）。随笔说旧民族的遗民在其全体覆灭之后仍被人供奉。原文没有说明这一王国何时兴起，也没有说它的名字。"
+  },
+  "facts": [
+    {
+      "en": "The essay says a mysterious pre-human civilization lay far to the south.",
+      "zh": "随笔说极南曾有一个神秘的、显然属于前人类时代的文明。",
+      "work": "hyborian-age",
+      "quote": "Far to the south there was a mysterious civilization, unconnected with the Thurian culture, and apparently pre-human in its nature"
+    },
+    {
+      "en": "The essay says the eastern survivors overthrew this kingdom.",
+      "zh": "随笔说东方的幸存者推翻了这一王国。",
+      "work": "hyborian-age",
+      "quote": "They fall upon that mysterious pre-human kingdom of the south and overthrow it"
+    }
+  ]
+}

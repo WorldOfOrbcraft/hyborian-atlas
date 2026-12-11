@@ -1,0 +1,12 @@
+{
+  "id": "galparan",
+  "summary": { "en": "Galparan is a town on the Shirki river to which Tarascus marched his army.", "zh": "加尔帕兰是希尔基河（Shirki）畔的城镇，塔拉斯库斯曾率军向此进发。" },
+  "body": {
+    "en": "The texts place Galparan on the river Shirki, which they describe as swift and turbulent. Tarascus is said to have marched thirty-one thousand men to the town.\n\nThe site places the town on the Shirki; the placement is derived from the text.",
+    "zh": "原文称加尔帕兰位于希尔基河（Shirki）畔，并把该河描述为湍急动荡。据说塔拉斯库斯率三万一千人向该镇进军。\n\n本站将其置于希尔基河畔，由原文推导而来。"
+  },
+  "facts": [
+    { "en": "The town is on the river Shirki.", "zh": "该镇位于希尔基河（Shirki）畔。", "work": "hour-of-the-dragon", "quote": "Galparan, on the river Shirki" },
+    { "en": "Tarascus is said to have marched thirty-one thousand men there.", "zh": "据称塔拉斯库斯率三万一千人向该镇进军。", "work": "hour-of-the-dragon", "quote": "Tarascus marched with thirty-one thousand men to Galparan" }
+  ]
+}

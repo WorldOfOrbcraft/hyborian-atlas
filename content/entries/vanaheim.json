@@ -1,0 +1,25 @@
+{
+  "id": "vanaheim",
+  "summary": {
+    "en": "Vanaheim is the land of the red-haired Vanir in Nordheim; the site places it west of Asgard.",
+    "zh": "瓦纳海姆是诺德海姆中红发瓦尼尔人（Vanir）的土地；本站将其置于阿斯加德以西。"
+  },
+  "body": {
+    "en": "The Hyborian essay says Nordheim is divided into the red-haired Vanir of Vanaheim and the yellow-haired Aesir of Asgard. The Phoenix on the Sword places Vanaheim to the north-west of Cimmeria, with continual war along the borders.\n\nThe site puts Vanaheim west of Asgard. That position is the site's choice; the texts give Vanaheim's direction from Cimmeria, not from Asgard.",
+    "zh": "原文称诺德海姆分为红发的瓦尼尔人（Vanir）所居的瓦纳海姆与金发的埃西尔人（Aesir）所居的阿斯加德。《剑上凤凰》把瓦纳海姆置于辛梅里亚西北，两地边境战事不断。\n\n本站将瓦纳海姆置于阿斯加德以西，这是本站的选择，原文并未直接说明与阿斯加德的方位。"
+  },
+  "facts": [
+    {
+      "en": "The essay places the red-haired Vanir of Vanaheim inside Nordheim, beside the yellow-haired Aesir of Asgard.",
+      "zh": "原文称红发的瓦尼尔人属于诺德海姆，与金发的阿斯加德埃西尔人并列。",
+      "work": "hyborian-age",
+      "quote": "Their country is called Nordheim, and they are divided into the red-haired Vanir of Vanaheim, and the yellow-haired Aesir of Asgard."
+    },
+    {
+      "en": "The Phoenix on the Sword places Vanaheim to the north-west of Cimmeria, with continual war on the borders.",
+      "zh": "《剑上凤凰》把瓦纳海姆置于辛梅里亚西北，边境战事不断。",
+      "work": "phoenix-on-the-sword",
+      "quote": "Asgard lies to the north, and Vanaheim to the northwest of Cimmeria, and there is continual war along the borders."
+    }
+  ]
+}

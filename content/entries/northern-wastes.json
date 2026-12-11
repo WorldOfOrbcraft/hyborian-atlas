@@ -1,0 +1,19 @@
+{
+  "id": "northern-wastes",
+  "summary": {
+    "en": "The northern wastes are a region of ice in the far north, which the Hyborian essay reports were thought deserted but are inhabited.",
+    "zh": "北方荒原是极北的冰原；原文称人们曾以为其无人居住，实际却有人居住。"
+  },
+  "body": {
+    "en": "The Hyborian essay reports that a wanderer returned from the far north with news that the supposedly deserted ice wastes were inhabited by an extensive tribe of ape-like men. The texts give no further detail about these people or the extent of the ice.",
+    "zh": "《海伯利亚时代》报告，一名旅人从极北归来，带回消息称，人们以为无人居住的冰原上实际住着一个庞大的类猿部族。原文没有给出更多关于他们或冰原范围的细节。"
+  },
+  "facts": [
+    {
+      "en": "The essay reports ice wastes in the far north, thought deserted, that were inhabited by ape-like men.",
+      "zh": "原文报告，极北的冰原曾被认为无人，实际住着类猿的人。",
+      "work": "hyborian-age",
+      "quote": "the supposedly deserted ice wastes were inhabited by an extensive tribe of ape-like men"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "vendhya",
+  "summary": {
+    "en": "Vendhya is a kingdom of the Conan stories, set beyond the Sea of Vilayet and the Himelian mountains; the site places it south of those mountains.",
+    "zh": "文迪亚是柯南故事中的王国，位于维拉耶特海与希梅利亚山之外；本站将其置于希梅利亚山以南。"
+  },
+  "body": {
+    "en": "The Hour of the Dragon says a character's ancestors came from Vendhya, beyond the Sea of Vilayet and the blue Himelian mountains. The Black Circle refers to the king of Vendhya, whom it describes as the subject of a portent.\n\nThe texts do not give Vendhya's capital or borders. The site places it south of the Himelian mountains, as the stories' journeys suggest; that is the site's choice rather than a stated direction.",
+    "zh": "《龙之时刻》称，某角色的祖先来自文迪亚，位于维拉耶特海与蓝色的希梅利亚山之外。《黑环之民》提到文迪亚国王，并说月象预示其将遭凶兆。\n\n原文没有给出文迪亚的都城或边界。本站据故事中的行程将其置于希梅利亚山以南，这是本站的选择，并非原文明言的方向。"
+  },
+  "facts": [
+    {
+      "en": "The Hour of the Dragon says a character's ancestors came from Vendhya, beyond the Sea of Vilayet and the Himelian mountains.",
+      "zh": "《龙之时刻》称，某角色的祖先来自维拉耶特海与希梅利亚山之外的文迪亚。",
+      "work": "hour-of-the-dragon",
+      "quote": "Our ancestors came from Vendhya, beyond the Sea of Vilayet and the blue Himelian mountains."
+    },
+    {
+      "en": "The Black Circle says the moon's position presaged evil for the king of Vendhya.",
+      "zh": "《黑环之民》称，月象预示文迪亚国王将有凶兆。",
+      "work": "people-of-the-black-circle",
+      "quote": "The slant of the moon presaged evil for the king of Vendhya"
+    },
+    {
+      "en": "A speaker says he travelled in Zamora, Vendhya and Stygia.",
+      "zh": "一名说话者称他曾游历扎莫拉、文迪亚和斯提吉亚。",
+      "work": "hour-of-the-dragon",
+      "quote": "I journeyed in Zamora, in Vendhya, in Stygia"
+    }
+  ]
+}

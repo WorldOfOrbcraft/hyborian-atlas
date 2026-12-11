@@ -1,0 +1,411 @@
+{
+  "work": "people-of-the-black-circle",
+  "places": [
+    {
+      "name": "Vendhya",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [
+        { "type": "borders", "of": "Himelians", "quote": "where the hot Vendhyan plains meet the crags of the Himelians" },
+        { "type": "south-of", "of": "Himelians", "quote": "The rulers of the golden kingdoms south of the Himelians were considered little short of divine" },
+        { "type": "south-of", "of": "Ghulistan", "quote": "I came into Ghulistan to raise a horde and plunder the kingdoms to the south—your own among them." }
+      ],
+      "facts": [
+        { "quote": "The king of Vendhya was dying.", "about": "Its king, Bunda Chand, is dying by sorcery; his sister is the Devi Yasmina." }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Ayodhya",
+      "kind": "city",
+      "within": "Vendhya",
+      "relations": [],
+      "facts": [
+        { "quote": "the wazam of Vendhya, at the royal court of Ayodhya", "about": "The royal court of Vendhya is at Ayodhya." },
+        { "quote": "I will collect it in your palace at Ayodhya", "about": "The Devi has a palace at Ayodhya." }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Himelians",
+      "kind": "mountains",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "The sun had risen over the white Himelian peaks", "about": "Its peaks are white with snow." }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Peshkhauri",
+      "kind": "city",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "Chunder shan, governor of Peshkhauri", "about": "Chunder Shan is governor of Peshkhauri." },
+        { "quote": "westward or northward and one crossed the border and was among the Hills", "about": "Lies on the frontier; the Hills begin about an hour's ride away, past the border." }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Zhaibar Pass",
+      "kind": "pass",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "It was as if a gigantic knife had cut the Zhaibar out of walls of solid rock", "about": "A deep pass cut through solid rock walls." },
+        { "quote": "the road that runs straight to the mouth of the Zhaibar", "about": "A road from Peshkhauri runs straight to the mouth of the Zhaibar." }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Afghulistan",
+      "kind": "people-land",
+      "within": null,
+      "relations": [
+        { "type": "west-of", "of": "Khurum", "quote": "Afghulistan lies a good many miles farther on to the west." }
+      ],
+      "facts": [
+        { "quote": "To the villages of Afghulistan", "about": "The Afghuli tribal villages lie here, Conan's destination." }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Khurum",
+      "kind": "village",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "In the hut of Yar Afzal, the chief of the Khurum Wazulis", "about": "Village of Yar Afzal, chief of the Khurum Wazulis." }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Jugra",
+      "kind": "village",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "So they rode to the nearest Wazuli village, which was the village of Jugra, and burnt it and slew many of the people", "about": "A Wazuli village burnt by the governor's riders." }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Khojur",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "But the men of Khojur came upon them in darkness and slew some of them, and wounded the governor", "about": "Men of Khojur fought the governor's riders in the hills." }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Gurashah",
+      "kind": "region",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "I will meet them in the valley of Gurashah with native guides", "about": "A rendezvous valley where Turanian riders were to meet guides." },
+        { "quote": "The road to Gurashah valley through Shalizah Pass was longer than the road that wound through Amir Jehun Pass", "about": "Reached by the Shalizah road, which is longer than the Amir Jehun road." }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Secunderam",
+      "kind": "city",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "the Turanians have established themselves in Secunderam and other northern cities", "about": "Held by the Turanians, among northern cities." },
+        { "quote": "To Khosru Khan, governor of Secunderam", "about": "Khosru Khan is governor of Secunderam." }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Turan",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "I serve King Yezdigerd of Turan", "about": "Ruled by King Yezdigerd." }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Khurusun",
+      "kind": "city",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "the suk of the goldsmiths in Khurusun", "about": "Has a goldsmiths' market." },
+        { "quote": "The Turanians fought their way through the Himelians once, but how many returned to Khurusun", "about": "Turanian forces once fought through the Himelians; few returned to Khurusun." }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Yimsha",
+      "kind": "mountains",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "His enemies were the Black Seers of Mount Yimsha", "about": "Home of the Black Seers, who were blamed for the king's death." },
+        { "quote": "The tribes build their villages as far from that mountain as they can", "about": "Hill tribes avoid building near it." }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Castle of the Black Seers",
+      "kind": "fort",
+      "within": "Yimsha",
+      "relations": [],
+      "facts": [
+        { "quote": "cut them off from the castle of the Black Seers", "about": "Stands on Yimsha, cut off from the approach by a mist-filled chasm." }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Ghor",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "they returned with all haste to Ghor", "about": "Afghuli scouts returned here; Conan is called Conan of Ghor." }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Ghulistan",
+      "kind": "region",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "hairy tribesmen who haunt the hills of Ghulistan", "about": "Its hills are home to hairy hill tribesmen." },
+        { "quote": "I came into Ghulistan to raise a horde and plunder the kingdoms to the south—your own among them.", "about": "Conan came into Ghulistan to raise a horde; Vendhya lies to the south." }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Iranistan",
+      "kind": "region",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "a prince from Iranistan", "about": "Kerim Shah is presented as a nobleman from here; Conan calls him a Hyrkanian spy." }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Cimmeria",
+      "kind": "region",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "I was born in the Cimmerian hills where the people are all barbarians", "about": "Conan's birthplace, the Cimmerian hills." },
+        { "quote": "Hypnotism was not even a myth in Cimmeria", "about": "Hypnotism is unknown there." }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Zamora",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "priests of Zamora perform their abominable rituals in their forbidden temples", "about": "Priests here perform rituals that turn victims into glassy-eyed followers." }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Yezud",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "the temple girls of Yezud wear when they dance before the black stone spider which is their god", "about": "Temple dancers here worship a black stone spider god." }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Khosala",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "the princess of Khosala, who loved Bhunda Chand vainly", "about": "A princess of Khosala loved the Vendhyan king." }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Khitai",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "as it grows in the haunted, forbidden jungles of Khitai", "about": "The black lotus grows in its jungles." }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Atlantis",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "delivered with an art forgotten of men before Atlantis sank", "about": "Named only as a land that sank in the distant past." }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Zaporoska River",
+      "kind": "river",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "make you a queen on the Zaporoska River", "about": "Conan proposes a kingdom on this river." }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Jhumda River",
+      "kind": "river",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "after the king, your brother, defeated their host on the Jhumda River", "about": "Site of a Vendhyan victory over the Turanian host." }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Khorbhul",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "We will take Khorbhul, oust the Turanians from the hills", "about": "A target Yasmina's plan would take from the Turanians." }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Shalizah Pass",
+      "kind": "pass",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "we were ambushed by enemies in Shalizah Pass", "about": "Kerim Shah's party was ambushed here." }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Amir Jehun Pass",
+      "kind": "pass",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "The road to Gurashah valley through Shalizah Pass was longer than the road that wound through Amir Jehun Pass", "about": "A shorter route than Shalizah, through Afghuli country." }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Tower of the Kites",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "Five skulls bleaching on the Tower of the Kites", "about": "Skulls of failed poisoners were displayed on it." }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Jhelai",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "talked with nameless hermits in the caves below Jhelai", "about": "Hermits live in caves below Jhelai." }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "kozak steppes",
+      "kind": "plain",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "hetman of the kozak steppes", "about": "Conan was a hetman here before he rode south." },
+        { "quote": "I will ride northward with you to the steppes of the kozaki", "about": "Conan proposes to ride north to these steppes." }
+      ],
+      "chapter": null
+    }
+  ],
+  "peoples": [
+    {
+      "name": "Afghulis",
+      "facts": [
+        { "quote": "These men are of the tribe of Afghulis", "about": "A hill tribe led by Conan as chief." }
+      ]
+    },
+    {
+      "name": "Wazulis",
+      "facts": [
+        { "quote": "the chief of the Khurum Wazulis", "about": "Khurum Wazulis, led by Yar Afzal." }
+      ]
+    },
+    {
+      "name": "Irakzai",
+      "facts": [
+        { "quote": "in the dialect of the Irakzai", "about": "Hill riders of the lower Zhaibar who follow Kerim Shah." },
+        { "quote": "thirty Irakzai of the lower villages", "about": "Thirty of them rode with Kerim Shah into the hills." }
+      ]
+    },
+    {
+      "name": "Dagozai",
+      "facts": [
+        { "quote": "I talked with a Dagozai who saw the riders last night", "about": "A hill people who watched the governor's riders." }
+      ]
+    },
+    {
+      "name": "Galzai",
+      "facts": [
+        { "quote": "A Galzai village is at one end of this trail", "about": "Galzai have a village reached by a trail, with women fetching water." }
+      ]
+    },
+    {
+      "name": "Khurakzai",
+      "facts": [
+        { "quote": "a chief of the Khurakzai who will keep you safely", "about": "A chief who Conan hopes will shelter Yasmina." }
+      ]
+    },
+    {
+      "name": "Kshatriyas",
+      "facts": [
+        { "quote": "A Kshatriya army, unaided, would never reach Yimsha", "about": "Vendhyan forces who pursue the abductors." }
+      ]
+    },
+    {
+      "name": "Turanians",
+      "facts": [
+        { "quote": "the Turanians have established themselves in Secunderam and other northern cities", "about": "Hold northern cities such as Secunderam." }
+      ]
+    },
+    {
+      "name": "Zhaibari",
+      "facts": [
+        { "quote": "We are not loved by the Zhaibari; they will help the Kshatriyas hunt us out", "about": "Hostile to the Afghulis and would aid the Kshatriyas." }
+      ]
+    },
+    {
+      "name": "Black Seers",
+      "facts": [
+        { "quote": "His enemies were the Black Seers of Mount Yimsha", "about": "Sorcerers of Yimsha, blamed for the king's death." }
+      ]
+    },
+    {
+      "name": "Hyrkanians",
+      "facts": [
+        { "quote": "an Hyrkanian, a spy of Yezdigerd", "about": "Conan's description of Kerim Shah." }
+      ]
+    }
+  ],
+  "notes": "Input has no chapter headings in the body (only a contents list), so chapter is null throughout. Spelling variants: Bunda/Bhunda Chand; Chunder Shan/Chundar Shan; Rakhsha/Rahksha; Zhaibar/Zhaibari. Kind for Khojur, Ghor, Khorbhul, Zamora, Yezud, Khosala, Khitai, Atlantis, Jhelai and Tower of the Kites is not stated and is set to other. Secunderam, Khurusun and Ghor are not placed within a larger place. Places mentioned only as a source of a name (Stygia, Hyrkania, the Hills, the Galzai village, Tarim, Yizil) are not listed. Most relations are not stated in the text."
+}

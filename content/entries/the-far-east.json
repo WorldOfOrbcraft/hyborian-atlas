@@ -1,0 +1,25 @@
+{
+  "id": "the-far-east",
+  "summary": {
+    "en": "The far east is a region the texts barely describe; the essay mentions only the Lemurians there, and the site leaves it largely blank.",
+    "zh": "东方是原文几乎未描述的地区，文中仅提到那里的利莫里亚人；本站将其留作空白占位。"
+  },
+  "body": {
+    "en": "The Hyborian essay says that far to the east the Lemurians are evolving into a strange semi-civilization of their own. The Hour of the Dragon says that far to the east the meadowlands give way to desert, with no cities and roaming nomads. The site leaves this eastern region unmapped as filler, because the texts say so little about it.",
+    "zh": "《海伯利亚时代》称，遥远东方的利莫里亚人正发展出一种自成一体的半文明。《龙之时刻》称，东方更远处草地转为荒漠，那里没有城市，只有游牧部落。本站把这一东方地区留作未绘制的占位区，因为原文所述极少。"
+  },
+  "facts": [
+    {
+      "en": "The essay says the Lemurians far to the east are evolving into a semi-civilization of their own.",
+      "zh": "原文称，遥远东方的利莫里亚人正发展出一种自成一体的半文明。",
+      "work": "hyborian-age",
+      "quote": "Far to the east, the Lemurians are evolving into a strange semi-civilization of their own."
+    },
+    {
+      "en": "The Hour of the Dragon says that far to the east the meadowlands give way to desert, with no cities.",
+      "zh": "《龙之时刻》称，远东方的草地转为荒漠，那里没有城市。",
+      "work": "hour-of-the-dragon",
+      "quote": "Far to the eastward, Conan knew, the meadowlands gave way to desert, where there were no cities and the nomadic tribes roamed unhindered."
+    }
+  ]
+}

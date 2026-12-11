@@ -1,0 +1,31 @@
+{
+  "id": "pictish-islands",
+  "summary": {
+    "en": "Islands far out on the western ocean, home of the Picts, which the Cataclysm heaved up into mountains of a new continent.",
+    "zh": "远在西方大洋中的群岛，是皮克特人的家园；大灾变将它们抬升为新大陆的山峰。"
+  },
+  "body": {
+    "en": "The essay says the Picts lived on islands far out on the western ocean. The site places the Pictish Islands in the western ocean, following the essay (derived from the text).\n\nIn the Cataclysm the Pictish Islands were heaved up to form the mountain peaks of a new continent. The essay says their inhabitants were destroyed, though a colony of them survived on the mainland.",
+    "zh": "随笔说皮克特人生活在远在西方大洋中的群岛上。本站依随笔（推断自原文）把皮克特群岛画在西方大洋。\n\n大灾变把皮克特群岛抬升为新大陆的山峰。随笔说岛上居民全部遇难，但有一大批同族在大陆上幸存。"
+  },
+  "facts": [
+    {
+      "en": "The essay says the Picts lived on islands far out on the western ocean.",
+      "zh": "随笔说皮克特人生活在远在西方大洋中的群岛上。",
+      "work": "hyborian-age",
+      "quote": "the Picts, who lived on islands far out on the western ocean"
+    },
+    {
+      "en": "The Cataclysm raised the Pictish Islands into the mountain peaks of a new continent.",
+      "zh": "大灾变把皮克特群岛抬升为新大陆的山峰。",
+      "work": "hyborian-age",
+      "quote": "the Pictish Islands were heaved up to form the mountain peaks of a new continent"
+    },
+    {
+      "en": "The essay says the islands' inhabitants were destroyed in the Cataclysm.",
+      "zh": "随笔说岛上居民在大灾变中全部遇难。",
+      "work": "hyborian-age",
+      "quote": "The inhabitants of the Pictish Islands were destroyed, but a great colony of them"
+    }
+  ]
+}

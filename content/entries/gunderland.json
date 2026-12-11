@@ -1,0 +1,31 @@
+{
+  "id": "gunderland",
+  "summary": {
+    "en": "Gunderland is a northern province of Aquilonia, and the Hyborian essay links its people to the oldest Hyborian stock.",
+    "zh": "冈德兰是阿奎罗尼亚北部的一个行省，原文认为其居民最接近古老的海伯利亚血统。"
+  },
+  "body": {
+    "en": "The Hyborian essay describes Gunderland as a northern province of Aquilonia. The site places it in the north of Aquilonia, a position derived from that statement.\n\nIn The Hour of the Dragon, Gunderland lies far to the north, and a speaker counts it among the provinces that are still not conquered. The texts do not describe its cities or rulers.",
+    "zh": "《海伯利亚时代》把冈德兰描述为阿奎罗尼亚北部的行省。本站按此将其置于阿奎罗尼亚北部，该位置由原文推出。\n\n《龙之时刻》中，冈德兰位于遥远的北方，故事里有人把它列为仍未被征服的省份。原文没有描述它的城市或统治者。"
+  },
+  "facts": [
+    {
+      "en": "The essay describes the Gundermen of Gunderland as the people nearest the ancient Hyborian stock, in a northern province of Aquilonia.",
+      "zh": "原文称冈德兰的冈德人最接近古老的海伯利亚血统，该地是阿奎罗尼亚北部的行省。",
+      "work": "hyborian-age",
+      "quote": "the nearest to the ancient rootstock are the Gundermen of Gunderland, a northern province of Aquilonia"
+    },
+    {
+      "en": "The Hour of the Dragon places Gunderland far to the north, opposite Poitain in the south.",
+      "zh": "《龙之时刻》把冈德兰置于遥远的北方，与南方的普瓦坦相对。",
+      "work": "hour-of-the-dragon",
+      "quote": "Gunderland is far to the north, Poitain far to the south."
+    },
+    {
+      "en": "A speaker says Gunderland, like Poitain, is still un-conquered.",
+      "zh": "有人说冈德兰与普瓦坦一样仍未被征服。",
+      "work": "hour-of-the-dragon",
+      "quote": "Gunderland in the north and Poitain in the south are yet un-conquered"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "stygia",
+  "summary": {
+    "en": "Stygia is the ancient kingdom of the far south, beyond the river Styx.",
+    "zh": "斯提吉亚是位于极南、冥河彼岸的古老王国。"
+  },
+  "body": {
+    "en": "The texts describe Stygia as an old and dark kingdom in the far south. The essay calls it the newer kingdom and says that remnants of an older nation survived, and were even worshipped, after the race as a whole had been destroyed. It also says the kingdom was untouched by foreign invasion, and that its dusky rulers had been driven south of the river Styx.\n\nIn The Hour of the Dragon the Styx is the real border of Stygia, and Khemi is the kingdom's greatest port and, at that time, its most important city. The king is said to dwell at the more ancient Luxur, and a black, giant-walled temple of Set stands in the hinterlands.\n\nThe site places Stygia in the far south, west of the northward course of the Styx. That is the site's derived reading of the essay's river directions, not a direct statement of the texts.",
+    "zh": "原文把斯提吉亚描写为极南方一个古老而黑暗的王国。随笔称它为较新的王国，并说旧民族的残余在整个种族灭绝后仍然存活，甚至受到崇拜。随笔还说，这个王国未受外族入侵，其黝黑的统治者曾被赶到冥河以南。\n\n在《龙之时刻》中，冥河是斯提吉亚的真正边界。凯米是该国最大的港口，当时也是最重要的城市。国王据称居于更古老的卢克苏尔，内陆还有一座黑色、巨墙环绕的塞特（Set）神庙。\n\n本站把斯提吉亚置于极南，位于冥河北流段以西。这是本站据随笔的河流方位推导出的位置，并非原文直接表述。"
+  },
+  "facts": [
+    {
+      "en": "The essay places the ancient kingdom far to the south and says it was untouched by foreign invasion.",
+      "zh": "随笔把这个古老王国置于遥远的南方，并称其未受外族入侵。",
+      "work": "hyborian-age",
+      "quote": "Far to the south sleeps Stygia, untouched by foreign invasion"
+    },
+    {
+      "en": "The Hour of the Dragon names the Styx as the real border of Stygia.",
+      "zh": "《龙之时刻》称冥河是斯提吉亚的真正边界。",
+      "work": "hour-of-the-dragon",
+      "quote": "The river was the Styx, the real border of Stygia."
+    },
+    {
+      "en": "Khemi is described as Stygia's greatest port and, at that time, its most important city.",
+      "zh": "凯米被称为斯提吉亚最大的港口，当时也是最重要的城市。",
+      "work": "hour-of-the-dragon",
+      "quote": "Khemi was Stygia's greatest port, and at the time her most important city."
+    },
+    {
+      "en": "The king is said to dwell at the more ancient Luxur.",
+      "zh": "据称国王居于更古老的卢克苏尔。",
+      "work": "hour-of-the-dragon",
+      "quote": "The king dwelt at more ancient Luxur"
+    },
+    {
+      "en": "The essay says the dusky masters were driven south of the river Styx, which it also calls the Nile.",
+      "zh": "随笔说，黝黑的统治者被赶到冥河（随笔亦称其为尼罗河）以南。",
+      "work": "hyborian-age",
+      "quote": "The dusky masters have been driven south of the great river Styx, Nilus, or Nile"
+    }
+  ]
+}

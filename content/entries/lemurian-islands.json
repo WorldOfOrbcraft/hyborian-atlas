@@ -1,0 +1,25 @@
+{
+  "id": "lemurian-islands",
+  "summary": {
+    "en": "A chain of large islands in the east, home of the Lemurians, which the essay says sank in the Cataclysm.",
+    "zh": "东方的一串大岛，是利莫里亚人的家园；随笔说它在大灾变中沉没。"
+  },
+  "body": {
+    "en": "The essay describes the Lemurians as the inhabitants of a chain of large islands in the eastern hemisphere. The site places the chain in the east, following the essay (derived from the text).\n\nThe essay says that Lemuria sank in the Cataclysm, and that many Lemurians escaped to the eastern coast of the Thurian Continent.",
+    "zh": "随笔说利莫里亚人居住在东半球的一串大岛上。本站依随笔（推断自原文）把这串岛屿画在东方。\n\n随笔说利莫里亚在大灾变中沉没，许多利莫里亚人逃到了图里安大陆的东岸。"
+  },
+  "facts": [
+    {
+      "en": "The essay describes the Lemurians as the people of a chain of large islands in the eastern hemisphere.",
+      "zh": "随笔说利莫里亚人居住在东半球的一串大岛上。",
+      "work": "hyborian-age",
+      "quote": "the Lemurians, who inhabited a chain of large islands in the eastern hemisphere"
+    },
+    {
+      "en": "The essay says Lemuria sank in the Cataclysm.",
+      "zh": "随笔说利莫里亚在大灾变中沉没。",
+      "work": "hyborian-age",
+      "quote": "Atlantis and Lemuria sank"
+    }
+  ]
+}

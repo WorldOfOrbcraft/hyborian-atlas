@@ -1,0 +1,257 @@
+{
+  "work": "jewels-of-gwahlur",
+  "places": [
+    {
+      "name": "Keshan",
+      "kind": "kingdom",
+      "within": "Kush",
+      "relations": [],
+      "facts": [
+        {
+          "quote": "Keshan was a barbaric kingdom lying in the eastern hinterlands of Kush where the broad grasslands merge with the forests that roll up from the south.",
+          "about": "A barbaric kingdom in the eastern hinterlands of Kush, where grasslands merge with southern forests."
+        },
+        {
+          "quote": "He had found Keshan, which in itself was considered mythical by many northern and western nations",
+          "about": "Considered mythical by many northern and western nations."
+        }
+      ],
+      "chapter": "Chapter I"
+    },
+    {
+      "name": "Keshia",
+      "kind": "city",
+      "within": "Keshan",
+      "relations": [],
+      "facts": [
+        {
+          "quote": "Keshia, the royal city, which was a swarm of thatched huts crowding about a mud wall that enclosed a palace of stone and mud and bamboo.",
+          "about": "Royal city of Keshan: thatched huts around a mud wall enclosing a palace."
+        }
+      ],
+      "chapter": "Chapter I"
+    },
+    {
+      "name": "Alkmeenon",
+      "kind": "city",
+      "within": "Keshan",
+      "relations": [
+        {
+          "type": "distance",
+          "of": "Keshia",
+          "value": "a night and a day and a night",
+          "quote": "Riding as hard as he dared for a night and a day and a night, he came in the early dawn to the cliffs of Alkmeenon"
+        }
+      ],
+      "facts": [
+        {
+          "quote": "to the cliffs of Alkmeenon, which stood in the southwestern corner of the kingdom, amidst uninhabited jungle which was taboo to the common men",
+          "about": "Its cliffs stood in the southwestern corner of Keshan, amid taboo jungle."
+        },
+        {
+          "quote": "This valley had been their citadel. There the palace stood, and there only the royal family and their court dwelt.",
+          "about": "A valley ringed by cliffs that was the citadel of the Alkmeenon royal family, with the palace inside."
+        },
+        {
+          "quote": "The real city stood outside the cliffs.",
+          "about": "The real city of Alkmeenon lay outside the cliffs; the valley held the palace."
+        }
+      ],
+      "chapter": "Chapter I"
+    },
+    {
+      "name": "Punt",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [
+        {
+          "type": "east-of",
+          "of": "Keshan",
+          "quote": "which kingdom, incidentally, lying east of Keshan, had recently expelled the Zembabwan traders and burned their fortresses"
+        }
+      ],
+      "facts": [
+        {
+          "quote": "Punt, their hereditary enemy, whose recent successes in the field had aroused the fury of Keshan's irascible king.",
+          "about": "Hereditary enemy of Keshan, with recent military successes."
+        },
+        {
+          "quote": "which kingdom, incidentally, lying east of Keshan, had recently expelled the Zembabwan traders and burned their fortresses",
+          "about": "Recently expelled the Zembabwan traders and burned their fortresses."
+        }
+      ],
+      "chapter": "Chapter I"
+    },
+    {
+      "name": "Zembabwei",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [
+        {
+          "type": "east-of",
+          "of": "Keshan",
+          "quote": "the great hybrid trading kingdom which lay many days' march to the east"
+        },
+        {
+          "type": "distance",
+          "of": "Keshan",
+          "value": "many days' march",
+          "quote": "the great hybrid trading kingdom which lay many days' march to the east"
+        }
+      ],
+      "facts": [
+        {
+          "quote": "the twin kings of the great hybrid trading kingdom which lay many days' march to the east",
+          "about": "A hybrid trading kingdom ruled by twin kings."
+        },
+        {
+          "quote": "The benevolent kings of Zembabwei desired only a monopoly of the trade of Keshan and her tributaries",
+          "about": "Sought a monopoly of trade with Keshan and its tributaries."
+        }
+      ],
+      "chapter": "Chapter I"
+    },
+    {
+      "name": "Koth",
+      "kind": "region",
+      "within": null,
+      "relations": [],
+      "facts": [
+        {
+          "quote": "a slave-trader who stole me out of a caravan bound through southern Koth",
+          "about": "A caravan travelling through southern Koth was raided by a slave-trader."
+        }
+      ],
+      "chapter": "Chapter II"
+    },
+    {
+      "name": "Kush",
+      "kind": "region",
+      "within": null,
+      "relations": [],
+      "facts": [
+        {
+          "quote": "the strange growth peculiar to the black lands of Kush",
+          "about": "Lotus trees are described as peculiar to the black lands of Kush."
+        }
+      ],
+      "chapter": "Chapter I"
+    },
+    {
+      "name": "Akbitana",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "facts": [
+        {
+          "quote": "A year ago I saw you in Akbitana with that swine, Zargheba",
+          "about": "Conan saw Muriela with Zargheba in Akbitana a year earlier."
+        },
+        {
+          "quote": "The blade bent, but it was of unbreakable Akbitanan steel.",
+          "about": "Its steel is described as unbreakable Akbitanan steel."
+        }
+      ],
+      "chapter": "Chapter II"
+    },
+    {
+      "name": "Asgalun",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "facts": [
+        {
+          "quote": "he had seen frescoes of identical characteristics on the walls of Asgalun",
+          "about": "Conan had seen Pelishti-style frescoes on the walls of Asgalun."
+        }
+      ],
+      "chapter": "Chapter III"
+    },
+    {
+      "name": "Cimmeria",
+      "kind": "region",
+      "within": null,
+      "relations": [],
+      "facts": [
+        {
+          "quote": "for a man born in the rugged hills of Cimmeria",
+          "about": "Rugged hill country where Conan was born."
+        }
+      ],
+      "chapter": "Chapter I"
+    },
+    {
+      "name": "Baracha Isles",
+      "kind": "island",
+      "within": null,
+      "relations": [],
+      "facts": [
+        {
+          "quote": "late of the Baracha Isles, of the Black Coast",
+          "about": "Conan had been there, listed alongside the Black Coast."
+        }
+      ],
+      "chapter": "Chapter I"
+    },
+    {
+      "name": "Black Coast",
+      "kind": "region",
+      "within": null,
+      "relations": [],
+      "facts": [
+        {
+          "quote": "late of the Baracha Isles, of the Black Coast",
+          "about": "Conan had been there, listed alongside the Baracha Isles."
+        }
+      ],
+      "chapter": "Chapter I"
+    }
+  ],
+  "peoples": [
+    {
+      "name": "Keshani",
+      "facts": [
+        {
+          "quote": "The people were a mixed race, a dusky nobility ruling a population that was largely pure Negro.",
+          "about": "A mixed race: a dusky nobility ruling a largely black population."
+        },
+        {
+          "quote": "The rulers — princes and high priests — claimed descent from a white race which, in a mythical age, had ruled a kingdom whose capital city was Alkmeenon.",
+          "about": "Keshan's rulers claimed descent from the white race that once ruled Alkmeenon."
+        }
+      ]
+    },
+    {
+      "name": "Pelishti",
+      "facts": [
+        {
+          "quote": "They were the characters of archaic Pelishtic, which possessed many points of difference from the modern script",
+          "about": "Used an archaic Pelishtic script that differed from the modern script."
+        },
+        {
+          "quote": "Bit-Yakin was a Pelishti who wandered into the valley with his servants after the people of Alkmeenon had deserted it.",
+          "about": "Bit-Yakin, a Pelishti, settled in the Alkmeenon valley after its people left."
+        }
+      ]
+    },
+    {
+      "name": "Stygian",
+      "facts": [
+        {
+          "quote": "Thutmekri was a Stygian, an adventurer and a rogue whose wits had recommended him to the twin kings",
+          "about": "Thutmekri, an adventurer and rogue, is a Stygian."
+        }
+      ]
+    },
+    {
+      "name": "Shemitish",
+      "facts": [
+        {
+          "quote": "a host of black spearmen, Shemitish archers, and mercenary swordsmen",
+          "about": "Shemitish archers are among the forces Thutmekri pledged for the invasion of Punt."
+        }
+      ]
+    }
+  ],
+  "notes": "Spelling variants: Zembabwei / Zimbabwei (line 97), Zembabwan / Zembabwans. Keshan (kingdom) and Keshia (its royal city) are distinct. Zembabwei is placed east of Keshan only by the phrase 'to the east' with no reference point stated; the reference is inferred from context and is flagged as uncertain. Akbitana and Asgalun have no stated location. Alkmeenon is treated as a city (its ruins and the valley palace). The unnamed lake of the Puntish highlands and the unnamed subterranean river are not listed. Teeth of Gwahlur is a treasure, not a place. Gorulga also appears as Gorluga (line 293)."
+}

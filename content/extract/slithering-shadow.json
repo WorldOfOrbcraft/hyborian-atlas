@@ -1,0 +1,178 @@
+{
+  "work": "slithering-shadow",
+  "places": [
+    {
+      "name": "Xuthal",
+      "kind": "city",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "This city is called Xuthal; it is very ancient. It is built over an oasis, which the founders of Xuthal found in their wanderings.", "about": "Xuthal is a very ancient city built over an oasis" },
+        { "quote": "The city is really one great palace, with every building inside the walls closely connected with the others.", "about": "Xuthal is one great palace, its buildings joined inside the walls" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "the oasis south of Xuthal",
+      "kind": "other",
+      "within": null,
+      "relations": [
+        { "type": "south-of", "of": "Xuthal", "quote": "There is an oasis a day's march to the south" }
+      ],
+      "facts": [
+        { "quote": "There is an oasis a day's march to the south", "about": "an oasis lies a day's march south of Xuthal, seen on old maps" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "the fertile grasslands",
+      "kind": "plain",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "the fertile grasslands which the maps show lying another day's march beyond it", "about": "fertile grasslands lie another day's march beyond the oasis, according to old maps" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "the sunken dome",
+      "kind": "other",
+      "within": "Xuthal",
+      "relations": [],
+      "facts": [
+        { "quote": "who dwells in the sunken dome in the center of the city", "about": "the sunken dome is in the center of Xuthal, where the god Thog dwells" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "the desert",
+      "kind": "desert",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "run dry at last in the sands of the naked desert", "about": "a Kothic army ran dry in the sands of the naked desert" },
+        { "quote": "only to be annihilated on the edge of the southern desert", "about": "the Kushite and Stygian pursuit ended at the edge of the southern desert" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Kush",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "the black kingdom of Kush", "about": "Kush is a black kingdom, where an army passed through" },
+        { "quote": "with an army of Kushite bowmen", "about": "a rebel prince led Kushite bowmen south into the wilderness" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "the Lands of Shem",
+      "kind": "region",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "swept through the Lands of Shem", "about": "Prince Almuric's horde swept through the Lands of Shem" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Stygia",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "drenched the outlands of Stygia with blood", "about": "Prince Almuric's horde drenched the outlands of Stygia with blood" },
+        { "quote": "When I was a child in Stygia", "about": "Thalis was raised in Stygia" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "the Kothic uplands",
+      "kind": "region",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "lay strewn from the Kothic uplands to the dunes of the wilderness", "about": "the bones of Almuric's horde lay from the Kothic uplands to the wilderness dunes" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Koth",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "the defeated rebel prince of Koth", "about": "Almuric was a defeated rebel prince of Koth" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Brythunia",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "a daughter of Brythunia", "about": "Natala is a daughter of Brythunia" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Aquilonia",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "would have shamed the toughest courtezan in Aquilonia", "about": "a courtezan of Aquilonia is a standard of coarse language" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Luxur",
+      "kind": "city",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "I am a daughter of Luxur", "about": "Thalis is a daughter of Luxur" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Andarra",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "From Andarra, or Tothra, or Kuth of the star-girdle?", "about": "named by a dreamer among dream-places, not stated as a real location" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Tothra",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "From Andarra, or Tothra, or Kuth of the star-girdle?", "about": "named by a dreamer among dream-places, not stated as a real location" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Kuth of the star-girdle",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "From Andarra, or Tothra, or Kuth of the star-girdle?", "about": "named by a dreamer among dream-places, not stated as a real location" }
+      ],
+      "chapter": null
+    }
+  ],
+  "peoples": [
+    { "name": "Brythunians", "facts": [ { "quote": "The girl was Brythunian, whom Conan had found in the slave-market of a stormed Shemite city", "about": "Natala is a Brythunian girl, taken in a Shemite slave-market" } ] },
+    { "name": "Hyborians", "facts": [ { "quote": "The Hyborians do not sacrifice humans to their god, Mitra", "about": "Hyborians do not sacrifice humans to Mitra" } ] },
+    { "name": "Kushites", "facts": [ { "quote": "with an army of Kushite bowmen", "about": "Kushite bowmen served a rebel prince in the wilderness" } ] },
+    { "name": "men of Xuthal", "facts": [ { "quote": "They are very quick and able of intellect; they learned my language long before I learned theirs.", "about": "the people of Xuthal are quick and able of intellect" } ] }
+  ],
+  "notes": "Chapter headings are present with no text between them, so chapter fields are null. The name 'the desert' is used for the desert around Xuthal, which the text does not name; the desert's name is not stated. Andarra, Tothra and Kuth are named only in a dreamer's speech and are not presented by the text as real places; they are listed as 'other' with that caveat. The text says the oasis is a day's march south of Xuthal, and that Xuthal lies in the desert with the desert to the south (where the fleeing pair choose to go). The 'Lands of Shem' and 'the Kothic uplands' are mentioned only as the route of Almuric's horde. Xuthal's 'sunken dome' is the centre of the city."
+}

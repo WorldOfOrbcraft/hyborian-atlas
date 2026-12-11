@@ -1,0 +1,316 @@
+{
+  "work": "beyond-the-black-river",
+  "places": [
+    {
+      "name": "Conajohara",
+      "kind": "province",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "Conajohara's just like a spear, with a point nineteen miles wide, thrust into the Pictish wilderness.", "about": "a narrow Aquilonian province thrust westward into the Pictish wilderness" },
+        { "quote": "But the dark-skinned people did not forget that once Conajohara had been theirs.", "about": "the land was once held by the Picts before the Hyborian settlers pushed them back" },
+        { "quote": "No; Conajohara is lost to Aquilonia.", "about": "at the end of the story the province is lost to Aquilonia and the frontier moves back to Thunder River" }
+      ],
+      "chapter": "Chapter II"
+    },
+    {
+      "name": "Fort Tuscelan",
+      "kind": "fort",
+      "within": "Conajohara",
+      "relations": [
+        { "type": "on-river", "of": "Black River", "quote": "Fort Tuscelan stood on the eastern bank of Black River" },
+        { "type": "distance", "of": "Velitrium", "value": "nineteen miles", "quote": "It was nineteen miles to Velitrium" }
+      ],
+      "facts": [
+        { "quote": "Fort Tuscelan was the last outpost of a civilized world", "about": "the westernmost Hyborian post on the frontier" },
+        { "quote": "the lives of all the people west of the marches depend on this fort", "about": "the fort guards the settlers beyond the Bossonian marches" },
+        { "quote": "Ashes. The Picts had piled them in the fort and set fire to the fort before they crossed the river.", "about": "after the siege the fort is burned by the Picts and reduced to ashes" }
+      ],
+      "chapter": "Chapter II"
+    },
+    {
+      "name": "Velitrium",
+      "kind": "town",
+      "within": null,
+      "relations": [
+        { "type": "on-river", "of": "Thunder River", "quote": "Velitrium, that raw, turbulent frontier town on the banks of Thunder River" }
+      ],
+      "facts": [
+        { "quote": "Velitrium, that raw, turbulent frontier town on the banks of Thunder River", "about": "a raw frontier town on the banks of Thunder River" },
+        { "quote": "They may cross Thunder River and take Velitrium before the people know what's happened.", "about": "the Picts are expected to cross Thunder River and threaten Velitrium" }
+      ],
+      "chapter": "Chapter I"
+    },
+    {
+      "name": "Gwawela",
+      "kind": "village",
+      "within": null,
+      "relations": [
+        { "type": "across", "of": "Black River", "quote": "He dwells in Gwawela, the nearest village across the river." },
+        { "type": "south-of", "of": "Fort Tuscelan", "quote": "remember Gwawela is south of the fort" }
+      ],
+      "facts": [
+        { "quote": "Zogar Sag's village stood girdled with thick woods.", "about": "the village of the Pictish wizard Zogar Sag, lying in woods on the far side of the river" }
+      ],
+      "chapter": "Chapter I"
+    },
+    {
+      "name": "Thunder River",
+      "kind": "river",
+      "within": null,
+      "relations": [
+        { "type": "borders", "of": "Bossonian marches", "quote": "the shores of that other river that bounds the Bossonian marches" }
+      ],
+      "facts": [
+        { "quote": "any man who ventures beyond Thunder River", "about": "the river marks the limit of the settled Hyborian country to the west" },
+        { "quote": "Thunder River will be the new border.", "about": "after the loss of Conajohara the river becomes the frontier" }
+      ],
+      "chapter": "Chapter I"
+    },
+    {
+      "name": "Black River",
+      "kind": "river",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "You're only four miles east of Black River", "about": "the river lies on the far western edge of the Conajohara settlements" },
+        { "quote": "Beyond that river lay a huge forest, which approached jungle-like density along the spongy shores.", "about": "the forest beyond the river is the Pictish country" }
+      ],
+      "chapter": "Chapter I"
+    },
+    {
+      "name": "South Creek",
+      "kind": "river",
+      "within": null,
+      "relations": [
+        { "type": "flows-into", "of": "Black River", "quote": "a creek which flowed into Black River from the east" },
+        { "type": "borders", "of": "Conajohara", "quote": "It's the southern boundary of Conajohara." },
+        { "type": "distance", "of": "Fort Tuscelan", "value": "ten miles", "quote": "That's South Creek; it's ten miles from its mouth to the fort." }
+      ],
+      "facts": [
+        { "quote": "Marshes miles wide south of it.", "about": "marshes lie south of South Creek, guarding the province from that side" }
+      ],
+      "chapter": "Chapter VI",
+      "notes": "Distance is from the creek's mouth on Black River to the fort."
+    },
+    {
+      "name": "North Creek",
+      "kind": "river",
+      "within": null,
+      "relations": [
+        { "type": "borders", "of": "Conajohara", "quote": "Nine miles above the fort North Creek forms the other boundary." },
+        { "type": "distance", "of": "Fort Tuscelan", "value": "Nine miles", "quote": "Nine miles above the fort North Creek forms the other boundary." }
+      ],
+      "facts": [
+        { "quote": "Marshes beyond that, too.", "about": "marshes lie beyond North Creek" }
+      ],
+      "chapter": "Chapter VI",
+      "notes": "Text says North Creek forms 'the other boundary' of Conajohara, with the fort at the river; read as the northern boundary, as the text implies by contrast with South Creek."
+    },
+    {
+      "name": "Scalp Creek",
+      "kind": "river",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "Plenty of good land between Scalp Creek — you crossed it a few miles back — and the fort", "about": "settled land lies between Scalp Creek and the fort, closer to the river than is safe" }
+      ],
+      "chapter": "Chapter I"
+    },
+    {
+      "name": "Bossonian marches",
+      "kind": "region",
+      "within": "Aquilonia",
+      "relations": [],
+      "facts": [
+        { "quote": "the Bossonian marches, with their fortified villages filled with determined bowmen, had long served Aquilonia as a buffer against the outlying barbarians", "about": "fortified marches that served as a buffer against the barbarians beyond the frontier" }
+      ],
+      "chapter": "Chapter I",
+      "notes": "Within Aquilonia is an inference from 'had long served Aquilonia as a buffer'; the text does not give a containment phrase."
+    },
+    {
+      "name": "Tauran",
+      "kind": "region",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "I'm from the Tauran.", "about": "the home region of Balthus, whose woodsmen hunt deer" }
+      ],
+      "chapter": "Chapter I"
+    },
+    {
+      "name": "Venarium",
+      "kind": "ruin",
+      "within": "Cimmeria",
+      "relations": [],
+      "facts": [
+        { "quote": "built a fort-town, Venarium", "about": "a fort-town built by the Gundermen in the southern marches of Cimmeria" },
+        { "quote": "Venarium was reduced to a mass of charred ruins, as it is to this day.", "about": "the town was sacked by the Cimmerians and left in ruins" }
+      ],
+      "chapter": "Chapter I"
+    },
+    {
+      "name": "Cimmeria",
+      "kind": "people-land",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "you have come from the far gray hills of Cimmeria", "about": "the far gray hills are the home of Conan" },
+        { "quote": "They tried to colonize the southern marches of Cimmeria", "about": "the Gundermen attempted to settle the southern marches of Cimmeria" }
+      ],
+      "chapter": "Chapter I"
+    },
+    {
+      "name": "Aquilonia",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "No; Conajohara is lost to Aquilonia.", "about": "the kingdom whose western frontier Conajohara belonged to, lost at the end of the story" }
+      ],
+      "chapter": "Chapter VIII"
+    },
+    {
+      "name": "Stygia",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "I've seen all the great cities of the Hyborians, the Shemites, the Stygians, and the Hyrkanians.", "about": "Stygia is one of the lands with great cities that Conan has visited" },
+        { "quote": "ostrich plumes they got from the Stygians", "about": "the Stygians trade ostrich plumes obtained from Kush" }
+      ],
+      "chapter": "Chapter V"
+    },
+    {
+      "name": "Kush",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [
+        { "type": "south-of", "of": "Stygia", "quote": "which lies south of Stygia" }
+      ],
+      "facts": [
+        { "quote": "the black kingdoms of Kush", "about": "Kush is one of the black kingdoms, home of the black tribes that supply ostrich plumes" },
+        { "quote": "They came from Kush", "about": "the ostrich plumes worn by Zogar Sag came from Kush" }
+      ],
+      "chapter": "Chapter V",
+      "notes": "Text calls Kush both 'black kingdoms' and 'black tribes'."
+    },
+    {
+      "name": "Zingara",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "Ships from Zingara occasionally come and trade weapons and ornaments and wine to the coastal tribes", "about": "Zingaran ships trade weapons, ornaments and wine with the coastal tribes" }
+      ],
+      "chapter": "Chapter V"
+    },
+    {
+      "name": "Barachan Isles",
+      "kind": "island",
+      "within": null,
+      "relations": [
+        { "type": "southwest-of", "of": "Zingara", "quote": "the pirates of the Barachan Isles, which lie southwest of Zingara" }
+      ],
+      "facts": [
+        { "quote": "I've sailed along it when I was with the pirates of the Barachan Isles", "about": "Conan sailed the coast with the pirates of the Barachan Isles" }
+      ],
+      "chapter": "Chapter V",
+      "notes": "Plural 'Isles'; one record for the group."
+    },
+    {
+      "name": "Sea of Vilayet",
+      "kind": "sea",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "in the uninhabited mountains beyond the Sea of Vilayet", "about": "the mountains beyond the Sea of Vilayet, where Conan saw a carving in a cave" }
+      ],
+      "chapter": "Chapter V"
+    },
+    {
+      "name": "Mountains of the Dead",
+      "kind": "mountains",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "a bat has flown over the Mountains of the Dead", "about": "a supernatural place over which a bat is said to fly, drawing Conan's image in blood" }
+      ],
+      "chapter": "Chapter VII"
+    },
+    {
+      "name": "Gulf of Ghosts",
+      "kind": "sea",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "the altar-hut of Gullah was thrown down by a wind from the Gulf of Ghosts.", "about": "a gulf from which winds blow, named in the sorcerer's threat" }
+      ],
+      "chapter": "Chapter VII"
+    },
+    {
+      "name": "Dark Land",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "the black ghosts that haunt the uplands of the Dark Land", "about": "the realm of the dead, with uplands haunted by ghosts" }
+      ],
+      "chapter": "Chapter VII",
+      "notes": "Named as a realm of the dead rather than a place with a stated location."
+    },
+    {
+      "name": "Misty Lands",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "Zogar Sag summoned me out of the Misty Lands", "about": "the far realm from which the fire-being was summoned" }
+      ],
+      "chapter": "Chapter VII"
+    },
+    {
+      "name": "swamps beyond Black River",
+      "kind": "other",
+      "within": null,
+      "relations": [
+        { "type": "across", "of": "Black River", "quote": "they're thick as bats in the swamps beyond Black River" }
+      ],
+      "facts": [
+        { "quote": "they're thick as bats in the swamps beyond Black River", "about": "swamps beyond Black River home to swamp demons" }
+      ],
+      "chapter": "Chapter I",
+      "notes": "Named descriptively in the text, not as a proper name; relation 'across' is used for 'beyond Black River' and is approximate."
+    },
+    {
+      "name": "western ocean",
+      "kind": "sea",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "end at last on the shores of the western ocean", "about": "the great forest is said to end on the shores of the western ocean" }
+      ],
+      "chapter": "Chapter II",
+      "notes": "Valannus's speculation about unexplored country; the sea is named only as a far boundary."
+    },
+    {
+      "name": "Pictish wilderness",
+      "kind": "people-land",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "thrust into the Pictish wilderness", "about": "the forest beyond the frontier, held by the Picts" }
+      ],
+      "chapter": "Chapter II"
+    }
+  ],
+  "peoples": [
+    { "name": "Picts", "facts": [ { "quote": "The Picts steal over to burn and murder", "about": "the Picts raid across the border to burn settlements" } ] },
+    { "name": "Cimmerians", "facts": [ { "quote": "a Cimmerian.", "about": "Conan is a Cimmerian, and the Cimmerians sacked Venarium" } ] },
+    { "name": "Bossonian archers", "facts": [ { "quote": "Bossonian archers", "about": "archers from the Bossonian marches who serve at the fort" } ] },
+    { "name": "Gundermen", "facts": [ { "quote": "when the Gundermen tried to push the border northward", "about": "the Gundermen tried to colonize the southern marches of Cimmeria" } ] },
+    { "name": "Stygians", "facts": [ { "quote": "the Stygians, who in turn got them from the black tribes of Kush", "about": "the Stygians traded ostrich plumes from Kush" } ] },
+    { "name": "Hyborians", "facts": [ { "quote": "the dominant Hyborian races", "about": "the dominant races of the civilized world, whose westernmost thrust is Fort Tuscelan" } ] }
+  ],
+  "notes": "Text is a Wikisource transcription. Gullah appears only as the name of a deity-like figure and as a 'gorilla-god' and is omitted as a place; the Dark Land and Misty Lands are named realms without stated positions. 'South Creek' and 'North Creek' are rivers in the text's own terms but are creeks, recorded as river. Spelling of Conajohara, Gwawela, Velitrium, Tuscelan is as in the text. Relations 'across' for Gwawela and swamps are read from 'across the river' and 'beyond Black River'. The 'Hyborians' and 'Shemites' names occur in a catalogue of cities; no places are created for them beyond Stygia."
+}

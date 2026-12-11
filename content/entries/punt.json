@@ -1,0 +1,25 @@
+{
+  "id": "punt",
+  "summary": {
+    "en": "A kingdom east of Keshan, described as its hereditary enemy.",
+    "zh": "位于凯山以东的王国，文中称其为凯山的世仇。"
+  },
+  "body": {
+    "en": "Punt is named in Jewels of Gwahlur as a kingdom lying east of Keshan. The text calls it Keshan's hereditary enemy, and says its recent military successes angered Keshan's king.\n\nThe story also says Punt had recently expelled Zembabwan traders and burned their fortresses.\n\nThe site derives Punt's position from its placement east of Keshan. The texts do not give a distance.",
+    "zh": "蓬特在《瓜卢尔之珠》中是位于凯山以东的王国。原文称它是凯山世代的敌人，其近来在战场上的胜利激怒了凯山的国王。\n\n故事还说，蓬特近来驱逐了赞巴布韦的商人，并焚毁了他们的堡垒。\n\n本站依据其位于凯山以东推导其位置。原文没有给出距离。"
+  },
+  "facts": [
+    {
+      "en": "Punt, lying east of Keshan, is called Keshan's hereditary enemy.",
+      "zh": "蓬特位于凯山以东，被称为凯山的世代之敌。",
+      "work": "jewels-of-gwahlur",
+      "quote": "Punt, their hereditary enemy, whose recent successes in the field had aroused the fury of Keshan's irascible king."
+    },
+    {
+      "en": "Punt had recently expelled Zembabwan traders and burned their fortresses.",
+      "zh": "蓬特近来驱逐了赞巴布韦的商人，并焚毁了他们的堡垒。",
+      "work": "jewels-of-gwahlur",
+      "quote": "which kingdom, incidentally, lying east of Keshan, had recently expelled the Zembabwan traders and burned their fortresses"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "work": "pool-of-the-black-one",
+  "places": [
+    {
+      "name": "Zingara",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "the outlaws who infested the Baracha Islands off the southern coast of Zingara", "about": "Zingara has a southern coast, off which lie the Baracha Islands" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "the Baracha Islands",
+      "kind": "island",
+      "within": null,
+      "relations": [
+        { "type": "on-coast", "of": "Zingara", "quote": "the outlaws who infested the Baracha Islands off the southern coast of Zingara" }
+      ],
+      "facts": [
+        { "quote": "These men were mostly sailors from Argos, with a sprinkling of other nationalities.", "about": "the Barachan outlaws were mostly sailors from Argos" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Tortage",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "I found it necessary to leave the rendezvous at Tortage before moonrise last night", "about": "Tortage was a rendezvous for the Barachan outlaws" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Argos",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "These men were mostly sailors from Argos, with a sprinkling of other nationalities.", "about": "the Barachan outlaws were mostly sailors from Argos" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Kordava",
+      "kind": "city",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "No great length of time lay between her and the palaces of Kordava", "about": "Sancha's former home, the palaces of Kordava" },
+        { "quote": "the spoiled and petted daughter of the Duke of Kordava", "about": "Sancha was the daughter of the Duke of Kordava" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Shadizar",
+      "kind": "city",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "known the women of Shadizar the Wicked", "about": "Shadizar is a city known as the Wicked" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Zamora",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "He had roamed the cities of Zamora", "about": "Conan had roamed the cities of Zamora" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "the island",
+      "kind": "island",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "He desired to learn if this island were indeed that mentioned in the mysterious Book of Skelos", "about": "the island where the Freebooters landed is not named, and may be the island of the Book of Skelos" }
+      ],
+      "chapter": null
+    }
+  ],
+  "peoples": [
+    { "name": "Zingarans", "facts": [ { "quote": "the crew thronged about him Zingarans, all of them, half naked", "about": "the crew of the Wastrel were Zingarans" } ] },
+    { "name": "Barachans", "facts": [ { "quote": "So you are one of those dogs of the Barachans.", "about": "the Barachans are outlaws of the Baracha Islands" } ] },
+    { "name": "Argoseans", "facts": [ { "quote": "features typical of Zingarans, Argoseans, Ophireans and Kushite corsairs", "about": "Argoseans are one of the races represented among the dwarfish idols" } ] },
+    { "name": "Ophireans", "facts": [ { "quote": "features typical of Zingarans, Argoseans, Ophireans and Kushite corsairs", "about": "Ophireans are one of the races represented among the dwarfish idols" } ] },
+    { "name": "Kushite corsairs", "facts": [ { "quote": "features typical of Zingarans, Argoseans, Ophireans and Kushite corsairs", "about": "Kushite corsairs are one of the races represented among the dwarfish idols" } ] },
+    { "name": "Cimmerians", "facts": [ { "quote": "one of those barbaric tribesmen who dwelt in the gray hills of the far North", "about": "Cimmerians are barbaric tribesmen of the gray hills of the far North" } ] }
+  ],
+  "notes": "Chapter headings are present with no text between them, so chapter fields are null. The island where the crew lands is not named in the text; it is listed as 'the island' with no relations. The text mentions the castle of the black men and its court as unnamed structures; they are not listed as named places. 'Zamora' and 'Zingara' are the only kingdoms named. The Barachan outlaws are called 'Barachan', and the islands are called both 'the Baracha Islands' and 'Barachas' in the text. Quotes that cover Argos, Argoseans, Ophireans and Kushite corsairs are the same sentence."
+}

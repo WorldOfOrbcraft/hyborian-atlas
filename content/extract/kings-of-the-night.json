@@ -1,0 +1,198 @@
+{
+  "work": "kings-of-the-night",
+  "places": [
+    {
+      "name": "Caledon",
+      "kind": "region",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "claimed kingship over all Caledon", "about": "Bran Mak Morn claimed kingship over all Caledon, though his rule was loose" },
+        { "quote": "the smoke of burning villages hung like a cloud over the shores of Caledon", "about": "Its coasts were raided by Northmen, whose galleys came down from the northern sea" },
+        { "quote": "Caledon, or Alba, as the Gaels call it.", "about": "The Gaels call Caledon by the name Alba" }
+      ],
+      "chapter": "1",
+      "notes": "Also spelled 'Caledonia' in the text (line 25: 'the western coast of Caledonia'). 'Alba' is the Gaelic name given in the text."
+    },
+    {
+      "name": "Dalriadia",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [
+        { "type": "on-coast", "of": "Caledon", "quote": "a foothold on the western coast of Caledonia" }
+      ],
+      "facts": [{ "quote": "the nucleus of what was later to become the kingdom of Dalriadia", "about": "A later kingdom that grew from a band of Gaels first landing on Caledon's western coast" }],
+      "chapter": "1",
+      "notes": "The relation is stated for the Gaelic band, which the text calls the nucleus of Dalriadia."
+    },
+    {
+      "name": "Erin",
+      "kind": "island",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "The Druids of his own isle of Erin had strange dark rites of worship", "about": "Cormac's home is the isle of Erin, whose Druids had their own dark rites" },
+        { "quote": "Not many centuries ago my own Gaelic ancestors wrested Erin from the Cymric Danaans", "about": "Gaelic ancestors took Erin from the Cymric Danaans" }
+      ],
+      "chapter": "1"
+    },
+    {
+      "name": "Ireland",
+      "kind": "island",
+      "within": null,
+      "relations": [],
+      "facts": [{ "quote": "much of what they learned they brought into Ireland with them", "about": "The Gaels brought their learning of war into Ireland" }],
+      "chapter": "1",
+      "notes": "The text names Ireland once, and otherwise uses Erin."
+    },
+    {
+      "name": "Scythia",
+      "kind": "region",
+      "within": null,
+      "relations": [],
+      "facts": [{ "quote": "learned the arts of war on the vast plains of Scythia", "about": "The Gaels' ancestors learned war on the plains of Scythia" }],
+      "chapter": "1"
+    },
+    {
+      "name": "Egypt",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [],
+      "facts": [{ "quote": "where they had fought as mercenaries of Egypt", "about": "The Gaels' ancestors fought as mercenaries of Egypt" }],
+      "chapter": "1"
+    },
+    {
+      "name": "Rome",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "the empire that rules the world", "about": "Rome is the empire that rules the world, from Bran's view" },
+        { "quote": "Rome is as a village compared to the splendor of the cities of Valusia.", "about": "The wizard says Rome is small beside Valusia's cities" }
+      ],
+      "chapter": "1",
+      "notes": "Called an empire in the text; 'other' is used because no listed kind fits."
+    },
+    {
+      "name": "Roman Wall",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "facts": [{ "quote": "The Wall built by Rome to keep the people of the heather out of Britain.", "about": "A wall built by Rome to keep the people of the heather out of Britain" }],
+      "chapter": "1",
+      "notes": "The text also calls it 'the Roman Wall' and 'the Wall'."
+    },
+    {
+      "name": "Britain",
+      "kind": "region",
+      "within": null,
+      "relations": [],
+      "facts": [{ "quote": "to keep the people of the heather out of Britain", "about": "Rome's wall lay between Britain and the people of the heather" }],
+      "chapter": "1"
+    },
+    {
+      "name": "Ceanntish beaches",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "facts": [{ "quote": "Powerfully built men they were, with blazing blue eyes and shocks of tousled yellow hair, such men as had thronged the Ceanntish beaches", "about": "Its beaches were where the Britons of the Cymric type had gathered" }],
+      "chapter": "1",
+      "notes": "A beach name. The text's passage continues with a reference to Caesar and the Isles that is not quoted here."
+    },
+    {
+      "name": "Gaul",
+      "kind": "region",
+      "within": null,
+      "relations": [],
+      "facts": [{ "quote": "Caesar conquered Gaul by playing one tribe against another.", "about": "Caesar conquered Gaul by playing tribes against each other" }],
+      "chapter": "1"
+    },
+    {
+      "name": "Europe",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "when the Picts ruled all Europe", "about": "The Picts once ruled all Europe" },
+        { "quote": "the new lands flung up by the sea and now called Europe", "about": "Lands raised by the sea, now called Europe, were ruled by the Picts" }
+      ],
+      "chapter": "1",
+      "notes": "A continent. The first fact is Cormac's thought; the second is the wizard's account."
+    },
+    {
+      "name": "Valusia",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "Valusia—Land of Enchantment", "about": "Its name in the wizard's account is Land of Enchantment" },
+        { "quote": "the sea waves have rolled above the spires of Valusia for untold centuries", "about": "Its spires have been under the sea for untold centuries, according to Bran" }
+      ],
+      "chapter": "1"
+    },
+    {
+      "name": "Atlantis",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "It was old when Atlantis and Lemuria sank into the sea.", "about": "The jewel was old when Atlantis sank" },
+        { "quote": "who came from the land of Atlantis to wrest the crown of Valusia", "about": "Kull came from Atlantis to take Valusia's crown" }
+      ],
+      "chapter": "1"
+    },
+    {
+      "name": "Lemuria",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "facts": [{ "quote": "when Atlantis and Lemuria sank into the sea", "about": "Lemuria sank into the sea with Atlantis" }],
+      "chapter": "1"
+    },
+    {
+      "name": "Thule",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "facts": [{ "quote": "From an ultimate dim Thule;", "about": "In Kull's verse, he has come to these lands from an ultimate dim Thule" }],
+      "chapter": "2",
+      "notes": "Named only in a verse spoken by Kull; the text gives no location."
+    },
+    {
+      "name": "Western Ocean",
+      "kind": "sea",
+      "within": null,
+      "relations": [],
+      "facts": [{ "quote": "the isles which now form the mountain peaks of a strange land upon the Western Ocean", "about": "Isles now forming mountain peaks in a strange land lie upon the Western Ocean" }],
+      "chapter": "1",
+      "notes": "The text says the Picts once dwelt in these isles on the Western Ocean."
+    },
+    {
+      "name": "western sea",
+      "kind": "sea",
+      "within": null,
+      "relations": [],
+      "facts": [{ "quote": "The sun was sinking into the western sea", "about": "The sun sets into the western sea over the battlefield" }],
+      "chapter": "3",
+      "notes": "The text does not say whether this is the same body of water as the Western Ocean."
+    },
+    {
+      "name": "Valhalla",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "facts": [{ "quote": "whether the trail lead to Rome or Valhalla", "about": "A mythic hall Northmen mention as a possible destination" }],
+      "chapter": "2",
+      "notes": "A mythic afterlife hall; not a location on the map."
+    }
+  ],
+  "peoples": [
+    { "name": "Picts", "facts": [{ "quote": "when the Picts ruled all Europe", "about": "Once ruled all Europe before the Gauls' bronze swords" }] },
+    { "name": "Gaels", "facts": [{ "quote": "learned the arts of war on the vast plains of Scythia", "about": "Ancestors learned war on the plains of Scythia and fought for Egypt" }] },
+    { "name": "Britons (Cymry)", "facts": [{ "quote": "Cymry from south of the Wall", "about": "Britons from south of the Roman Wall, a Cymric people" }] },
+    { "name": "Northmen (vikings)", "facts": [{ "quote": "They are men such as my own Red Slayers, my picked regiment", "about": "Kull's description of the Northmen, as picked men" }] },
+    { "name": "Gauls", "facts": [{ "quote": "before their primitive empire fell before the bronze swords of the Gauls", "about": "Gauls with bronze swords brought down the older Pictish empire" }] },
+    { "name": "Cymric Danaans", "facts": [{ "quote": "wrested Erin from the Cymric Danaans", "about": "Gaelic ancestors took Erin from them" }] }
+  ],
+  "notes": "Story text (Bran Mak Morn and Kull). The text has section numbers 2 and 3 and no title for the opening section, so chapter values are '1' (opening), '2' and '3'. Spatial relations are stated only once. The Caesar and Cæsar spellings are both present in the text; the quotes avoid the ligature. The text says 'Piets' and 'Pia' as typos for Picts, which are not used as names here. The battle valley, gorge and ridges are not named in the text, so are not listed."
+}

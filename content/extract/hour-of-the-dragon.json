@@ -1,0 +1,851 @@
+{
+  "work": "hour-of-the-dragon",
+  "places": [
+    {
+      "name": "Nemedia",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [],
+      "facts": [
+        {"quote": "here is Belverus, the capital of Nemedia, in which we now are.", "about": "Belverus is the capital of Nemedia"},
+        {"quote": "this other is Tarascus, younger brother of the king of Nemedia", "about": "Tarascus is the younger brother of Nemedia's king"}
+      ],
+      "chapter": "Chapter 1"
+    },
+    {
+      "name": "Belverus",
+      "kind": "city",
+      "within": "Nemedia",
+      "relations": [
+        {"type": "near", "of": "the border", "quote": "Belverus, the capital, was at the same time the largest Nemedian city so near the border."}
+      ],
+      "facts": [
+        {"quote": "Gardens and pleasure villas surrounded the walls of Belverus.", "about": "Gardens and villas lie around Belverus's walls"},
+        {"quote": "I escaped from the devil-haunted pits of Belverus", "about": "Conan was held in pits beneath Belverus"}
+      ],
+      "chapter": "Chapter 1"
+    },
+    {
+      "name": "Aquilonia",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [
+        {"type": "west-of", "of": "Nemedia", "quote": "to the west Aquilonia"}
+      ],
+      "facts": [
+        {"quote": "rightful heir of the throne of Aquilonia", "about": "Valerius is the claimed heir to Aquilonia's throne"},
+        {"quote": "Its people are a hardy, war-like race, toughened by continual wars with the Picts, Zingarians and Cimmerians.", "about": "Aquilonians are a hardy, war-like people"}
+      ],
+      "chapter": "Chapter 1"
+    },
+    {
+      "name": "Ophir",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [
+        {"type": "south-of", "of": "Nemedia", "quote": "To the south and southeast are Ophir and Corinthia"},
+        {"type": "east-of", "of": "Argos", "quote": "To the east lay Argos and beyond that Ophir"}
+      ],
+      "facts": [
+        {"quote": "The older kingdoms of Ophir, Corinthia and western Koth, which had been subject to the kings of Acheron", "about": "Ophir was an older kingdom that regained independence after Acheron fell"},
+        {"quote": "proud kingdoms and avaricious", "about": "Ophir is described as a proud, avaricious kingdom"},
+        {"quote": "Pallantides is back from exile in Ophir", "about": "Pallantides went into exile in Ophir"}
+      ],
+      "chapter": "Chapter 1"
+    },
+    {
+      "name": "Corinthia",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [
+        {"type": "southeast-of", "of": "Nemedia", "quote": "To the south and southeast are Ophir and Corinthia"}
+      ],
+      "facts": [
+        {"quote": "The older kingdoms of Ophir, Corinthia and western Koth, which had been subject to the kings of Acheron", "about": "Corinthia was an older kingdom that regained independence after Acheron fell"}
+      ],
+      "chapter": "Chapter 1"
+    },
+    {
+      "name": "Brythunia",
+      "kind": "region",
+      "within": null,
+      "relations": [
+        {"type": "east-of", "of": "Nemedia", "quote": "to the east Brythunia"}
+      ],
+      "facts": [
+        {"quote": "to the east Brythunia", "about": "Brythunia lies east of Nemedia"}
+      ],
+      "chapter": "Chapter 1"
+    },
+    {
+      "name": "Koth",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [],
+      "facts": [
+        {"quote": "western Koth", "about": "Western Koth is named as an older kingdom"},
+        {"quote": "the fertile uplands now inhabited by the peoples of Koth and Ophir and Argos", "about": "Koth is among the fertile uplands once ruled by Stygia"}
+      ],
+      "chapter": "Chapter 1"
+    },
+    {
+      "name": "Argos",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [
+        {"type": "east-of", "of": "Poitain", "quote": "To the east lay Argos"},
+        {"type": "borders", "of": "Zingara", "quote": "the hills that mark the Zingaran-Argossean border"}
+      ],
+      "facts": [
+        {"quote": "realms called Aquilonia, and Nemedia, and Argos", "about": "Argos is one of the realms that rose after Acheron fell"},
+        {"quote": "merchants riding Poitain to Messantia in Argos", "about": "Messantia is a city in Argos"},
+        {"quote": "I dare not show my head in Argos", "about": "Conan's past crimes make Argos unsafe for him"}
+      ],
+      "chapter": "Chapter 1"
+    },
+    {
+      "name": "Acheron",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [],
+      "facts": [
+        {"quote": "So Acheron ceased to be, and purple-towered Python became a memory of forgotten days.", "about": "Acheron fell and its city Python was ruined"},
+        {"quote": "an empire of black magicians", "about": "Acheron was an empire of black magicians"}
+      ],
+      "chapter": "Chapter 1"
+    },
+    {
+      "name": "Python",
+      "kind": "city",
+      "within": "Acheron",
+      "relations": [],
+      "facts": [
+        {"quote": "You are Xaltotun of Python, in Acheron.", "about": "Xaltotun was of Python, in Acheron"},
+        {"quote": "in the great square in Python when the kings returned", "about": "Python had a great square where captives' heads were piled"}
+      ],
+      "chapter": "Chapter 1"
+    },
+    {
+      "name": "Stygia",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [],
+      "facts": [
+        {"quote": "In Stygia, that ancient and evil kingdom that lay far to the south", "about": "Stygia is an ancient, evil kingdom far to the south"},
+        {"quote": "Prince Almuric's army that invaded Stygia", "about": "Almuric's army invaded Stygia; Conan served in it"}
+      ],
+      "chapter": "Chapter 1"
+    },
+    {
+      "name": "Khemi",
+      "kind": "city",
+      "within": "Stygia",
+      "relations": [],
+      "facts": [
+        {"quote": "Khemi was Stygia's greatest port, and at the time her most important city.", "about": "Khemi is Stygia's greatest port and most important city"},
+        {"quote": "saw the great black walls and towers of Khemi rise against the southern horizon", "about": "Khemi's black walls and towers are seen from the sea"},
+        {"quote": "In my house in Khemi, in Stygia, there I died.", "about": "Xaltotun died in his house in Khemi"}
+      ],
+      "chapter": "Chapter 1"
+    },
+    {
+      "name": "Tarantia",
+      "kind": "city",
+      "within": "Aquilonia",
+      "relations": [],
+      "facts": [
+        {"quote": "show you your capital city", "about": "Tarantia is Aquilonia's capital (said by Zelata)"},
+        {"quote": "hidden in a cavern below the temple of Mitra, in Tarantia", "about": "The Heart of Ahriman was once hidden below the temple of Mitra in Tarantia"}
+      ],
+      "chapter": "Chapter 1"
+    },
+    {
+      "name": "temple of Mitra",
+      "kind": "other",
+      "within": "Tarantia",
+      "relations": [],
+      "facts": [
+        {"quote": "the Heart of Ahriman shall go back into the cavern below the temple of Mitra", "about": "A cavern below the temple of Mitra once held the Heart of Ahriman"}
+      ],
+      "chapter": "Chapter 1"
+    },
+    {
+      "name": "Zamora",
+      "kind": "region",
+      "within": null,
+      "relations": [],
+      "facts": [
+        {"quote": "I journeyed in Zamora, in Vendhya, in Stygia, and among the haunted jungles of Khitai.", "about": "Orastes travelled in Zamora"},
+        {"quote": "The thieves of Zamora are the most faithful of men to their trust.", "about": "Zamorian thieves stole the mummy case and the Heart"},
+        {"quote": "I was a thief in Zamora in my early youth", "about": "Conan was a thief in Zamora as a youth"}
+      ],
+      "chapter": "Chapter 1"
+    },
+    {
+      "name": "Vendhya",
+      "kind": "region",
+      "within": null,
+      "relations": [
+        {"type": "across", "of": "the Sea of Vilayet", "quote": "Our ancestors came from Vendhya, beyond the Sea of Vilayet and the blue Himelian mountains."}
+      ],
+      "facts": [
+        {"quote": "in the glamorous and mysterious land of Vendhya where the dead came home at last", "about": "Vendhya is a mysterious land where the dead are said to go"}
+      ],
+      "chapter": "Chapter 1"
+    },
+    {
+      "name": "Khitai",
+      "kind": "region",
+      "within": null,
+      "relations": [],
+      "facts": [
+        {"quote": "the haunted jungles of Khitai", "about": "Khitai has haunted jungles"},
+        {"quote": "In Khitai we have heard of it.", "about": "Khitai's priests have heard of the Heart of Ahriman"}
+      ],
+      "chapter": "Chapter 1"
+    },
+    {
+      "name": "temple of Set",
+      "kind": "other",
+      "within": "Stygia",
+      "relations": [],
+      "facts": [
+        {"quote": "the black giant-walled temple of Set in the hinterlands of Stygia", "about": "A black temple of Set stands in Stygia's hinterlands"},
+        {"quote": "making toward the temple of Set", "about": "Khemi also has a temple of Set in the city"}
+      ],
+      "chapter": "Chapter 1"
+    },
+    {
+      "name": "Atlantis",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "facts": [
+        {"quote": "an incantation that was old when Atlantis sank", "about": "Atlantis is named only as a sunken land (no location given)"}
+      ],
+      "chapter": "Chapter 1"
+    },
+    {
+      "name": "Poitain",
+      "kind": "province",
+      "within": "Aquilonia",
+      "relations": [
+        {"type": "southwest-of", "of": "Aquilonia", "quote": "they had far to ride up from the southwestern comer of the kingdom"},
+        {"type": "south-of", "of": "Gunderland", "quote": "Gunderland is far to the north, Poitain far to the south."}
+      ],
+      "facts": [
+        {"quote": "Only the knights of Poitain, under Prospero, had not yet arrived", "about": "Prospero led Poitain's knights to the battle"},
+        {"quote": "Poitain had not formally declared her separation from Aquilonia, but she was now, to all intents, a self-contained kingdom", "about": "Poitain was in revolt and acted as a self-contained kingdom under Trocero"},
+        {"quote": "the blue mountains of Poitain rose above them", "about": "Blue mountains rise above Poitain"}
+      ],
+      "chapter": "Chapter 2"
+    },
+    {
+      "name": "Valkia",
+      "kind": "other",
+      "within": null,
+      "relations": [
+        {"type": "west-of", "of": "the boundary line", "quote": "ten miles west of the boundary line"},
+        {"type": "distance", "of": "the boundary line", "value": "ten miles", "quote": "ten miles west of the boundary line"}
+      ],
+      "facts": [
+        {"quote": "in the valley of the Valkia, ten miles west of the boundary line", "about": "The valley of the Valkia is where the Aquilonian and Nemedian hosts met"},
+        {"quote": "Men say King Conan died beneath the stones and dirt when the cliffs crumbled by Valkia", "about": "Rumour said Conan died when cliffs fell at Valkia"}
+      ],
+      "chapter": "Chapter 2"
+    },
+    {
+      "name": "Barachan Isles",
+      "kind": "island",
+      "within": null,
+      "relations": [
+        {"type": "southwest-of", "of": "Zingara", "quote": "small islands on the southwestern coast of Zingara"}
+      ],
+      "facts": [
+        {"quote": "a pirate of the Barachan Isles", "about": "Conan once sailed as a pirate of the Barachan Isles"}
+      ],
+      "chapter": "Chapter 2"
+    },
+    {
+      "name": "Kush",
+      "kind": "region",
+      "within": null,
+      "relations": [],
+      "facts": [
+        {"quote": "a corsair looting the coasts of Kush", "about": "In Conan's dream he raided the coasts of Kush"},
+        {"quote": "from the coast of Kush", "about": "Goods traded by Publio came from the coast of Kush"}
+      ],
+      "chapter": "Chapter 2"
+    },
+    {
+      "name": "Zaporoska River",
+      "kind": "river",
+      "within": null,
+      "relations": [],
+      "facts": [
+        {"quote": "a het-man of the kozaki who dwell along the Zaporoska River", "about": "In Conan's dream the kozaki live along the Zaporoska River"}
+      ],
+      "chapter": "Chapter 2"
+    },
+    {
+      "name": "Cimmerian hills",
+      "kind": "mountains",
+      "within": null,
+      "relations": [],
+      "facts": [
+        {"quote": "as barbaric as any tribesmen in the Cimmerian hills", "about": "The Cimmerian hills are home to barbaric tribesmen"},
+        {"quote": "one of those wild tribesmen who dwell in the gray hills of the north", "about": "Cimmerians dwell in the gray hills of the north"}
+      ],
+      "chapter": "Chapter 2"
+    },
+    {
+      "name": "Gunderland",
+      "kind": "province",
+      "within": "Aquilonia",
+      "relations": [
+        {"type": "north-of", "of": "Poitain", "quote": "Gunderland is far to the north, Poitain far to the south."}
+      ],
+      "facts": [
+        {"quote": "Gunderland in the north and Poitain in the south are yet un-conquered", "about": "Gunderland in the north was still unconquered"},
+        {"quote": "the still defiant provinces of Gunderland and Poitain and the Bossonian marches", "about": "Gunderland was a defiant province against Nemedian rule"}
+      ],
+      "chapter": "Chapter 8"
+    },
+    {
+      "name": "Shem",
+      "kind": "people-land",
+      "within": null,
+      "relations": [],
+      "facts": [
+        {"quote": "This was the shore of the lands of Shem, where there was no law save as each city-state could enforce its own.", "about": "Shem's coast is a land of city-states with no common law"},
+        {"quote": "the green plain was dotted with the cities of the Shemites", "about": "The Shemites have cities on the green plain"},
+        {"quote": "In the palaces of Shem and of Turan they will live out the lives of slaves.", "about": "Enslaved people are sent to the palaces of Shem and Turan"}
+      ],
+      "chapter": "Chapter 8"
+    },
+    {
+      "name": "Turan",
+      "kind": "region",
+      "within": null,
+      "relations": [],
+      "facts": [
+        {"quote": "In the palaces of Shem and of Turan they will live out the lives of slaves.", "about": "Enslaved people are sent to the palaces of Turan"}
+      ],
+      "chapter": "Chapter 8"
+    },
+    {
+      "name": "Attains",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "facts": [
+        {"quote": "now lies in his castle in Attains", "about": "Pallantides has a castle in Attains"}
+      ],
+      "chapter": "Chapter 8"
+    },
+    {
+      "name": "Iron Tower",
+      "kind": "fort",
+      "within": "Tarantia",
+      "relations": [],
+      "facts": [
+        {"quote": "The grim Iron Tower stood apart from the citadel", "about": "The Iron Tower is an old castle apart from the citadel"},
+        {"quote": "in the Iron Tower, her head must fall", "about": "Countess Albiona was to be beheaded in the Iron Tower"}
+      ],
+      "chapter": "Chapter 8"
+    },
+    {
+      "name": "citadel",
+      "kind": "fort",
+      "within": "Tarantia",
+      "relations": [],
+      "facts": [
+        {"quote": "a large garrison of them occupy the citadel", "about": "Nemedian garrisons hold the citadel of Tarantia"}
+      ],
+      "chapter": "Chapter 8"
+    },
+    {
+      "name": "Emilius Scavonus's plantation",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "facts": [
+        {"quote": "You saw the ruins of Emilius Scavonus's plantation?", "about": "Emilius Scavonus's plantation was burned in ruins by the Nemedians"}
+      ],
+      "chapter": "Chapter 8"
+    },
+    {
+      "name": "Bossonian marches",
+      "kind": "region",
+      "within": null,
+      "relations": [],
+      "facts": [
+        {"quote": "The Bossonians have retired to their marches far to the west.", "about": "The Bossonian marches lie far to the west"}
+      ],
+      "chapter": "Chapter 8"
+    },
+    {
+      "name": "Sabatea",
+      "kind": "region",
+      "within": null,
+      "relations": [],
+      "facts": [
+        {"quote": "the nighted domes of accursed Sabatea", "about": "Sabatea has nighted domes where black sorcerers work"}
+      ],
+      "chapter": "Chapter 4"
+    },
+    {
+      "name": "Sea of Vilayet",
+      "kind": "sea",
+      "within": null,
+      "relations": [],
+      "facts": [
+        {"quote": "the mountainous eastern shores of the Sea of Vilayet", "about": "Man-eating gray apes lived in forests on the sea's eastern shores"}
+      ],
+      "chapter": "Chapter 5"
+    },
+    {
+      "name": "the pits",
+      "kind": "other",
+      "within": "Belverus",
+      "relations": [],
+      "facts": [
+        {"quote": "in the pits below the palace", "about": "Conan was held in pits below the palace"}
+      ],
+      "chapter": "Chapter 5"
+    },
+    {
+      "name": "fountain of Thrallos",
+      "kind": "other",
+      "within": null,
+      "relations": [
+        {"type": "distance", "of": "the walls of the city", "value": "a mile", "quote": "beside the road a mile from the walls of the city"}
+      ],
+      "facts": [
+        {"quote": "a few hundred paces to the south of the fountain of Thrallos", "about": "Conan's hidden horse was a few hundred paces south of the fountain"}
+      ],
+      "chapter": "Chapter 6"
+    },
+    {
+      "name": "Kordava",
+      "kind": "town",
+      "within": null,
+      "relations": [],
+      "facts": [
+        {"quote": "I'll ride for Zingara and take ship from Kordava", "about": "A thief planned to ride for Zingara and sail from Kordava"},
+        {"quote": "Then to Kordava, and to the sea beyond", "about": "Conan planned to go to Kordava and the sea beyond"}
+      ],
+      "chapter": "Chapter 6"
+    },
+    {
+      "name": "Zingara",
+      "kind": "region",
+      "within": null,
+      "relations": [
+        {"type": "south-of", "of": "Poitain", "quote": "to the south only the Alimane separated the plains of Poitain from the plains of Zingara"},
+        {"type": "across", "of": "the Alimane", "quote": "beyond the river lay the land of Zingara"}
+      ],
+      "facts": [
+        {"quote": "Half a dozen princes strive against each other, and the country is torn asunder by civil wars.", "about": "Zingara is divided among half a dozen warring princes"},
+        {"quote": "he has struck straight across eastern Zingara", "about": "A traveller struck straight across eastern Zingara toward Messantia"}
+      ],
+      "chapter": "Chapter 6"
+    },
+    {
+      "name": "plains of Aquilonia",
+      "kind": "plain",
+      "within": "Aquilonia",
+      "relations": [],
+      "facts": [
+        {"quote": "the broad plains of Aquilonia spread out beneath him", "about": "The broad plains of Aquilonia lie below the western hills"}
+      ],
+      "chapter": "Chapter 7"
+    },
+    {
+      "name": "plantation of Servius Galannus",
+      "kind": "other",
+      "within": null,
+      "relations": [
+        {"type": "distance", "of": "Tarantia", "value": "only a few miles", "quote": "which lay only a few miles from the city"}
+      ],
+      "facts": [
+        {"quote": "It was dusk when he reached the plantation of Servius Galannus.", "about": "Conan reached Servius Galannus's plantation at dusk"}
+      ],
+      "chapter": "Chapter 7"
+    },
+    {
+      "name": "Khorotas",
+      "kind": "river",
+      "within": null,
+      "relations": [
+        {"type": "distance", "of": "the walls of Tarantia", "value": "within a mile", "quote": "the river which curves to within a mile of the walls of Tarantia"},
+        {"type": "near", "of": "the Poitanian mountains", "quote": "where the Khorotas swings eastward, skirting the Poitanian mountains"}
+      ],
+      "facts": [
+        {"quote": "ordinary craft plying the broad Khorotas", "about": "The broad Khorotas carries fishing and merchant barges"},
+        {"quote": "stretches eastward with the Khorotas", "about": "The priests of Asura's sect follows the Khorotas eastward"}
+      ],
+      "chapter": "Chapter 11"
+    },
+    {
+      "name": "Alimane",
+      "kind": "river",
+      "within": null,
+      "relations": [],
+      "facts": [
+        {"quote": "South of the ranges the rich and beautiful plains of Poitain stretched to the river Alimane", "about": "Poitain's plains run south to the Alimane river"}
+      ],
+      "chapter": "Chapter 11"
+    },
+    {
+      "name": "Poitanian mountains",
+      "kind": "mountains",
+      "within": "Poitain",
+      "relations": [],
+      "facts": [
+        {"quote": "far beyond the Poitanian mountains, a river flowed at last into the blue ocean", "about": "A river runs to the ocean beyond the Poitanian mountains"}
+      ],
+      "chapter": "Chapter 11"
+    },
+    {
+      "name": "Messantia",
+      "kind": "city",
+      "within": "Argos",
+      "relations": [],
+      "facts": [
+        {"quote": "the great southern trading city", "about": "Messantia is a great southern trading city"},
+        {"quote": "No walls surrounded Messantia.", "about": "Messantia had no city walls"},
+        {"quote": "Messantia was the most polyglot of all.", "about": "Messantia was the most cosmopolitan of the Argossean ports"}
+      ],
+      "chapter": "Chapter 11"
+    },
+    {
+      "name": "Valbroso castle",
+      "kind": "fort",
+      "within": null,
+      "relations": [],
+      "facts": [
+        {"quote": "came to the castle of Count Valbroso, perched like a vulture's eyrie on a bare hill overlooking the road", "about": "Count Valbroso's castle is perched on a bare hill above the road"}
+      ],
+      "chapter": "Chapter 12"
+    },
+    {
+      "name": "Khrosha",
+      "kind": "mountains",
+      "within": null,
+      "relations": [],
+      "facts": [
+        {"quote": "among the flaming mountains of Khrosha", "about": "The iron chest was forged in the flaming mountains of Khrosha"}
+      ],
+      "chapter": "Chapter 12"
+    },
+    {
+      "name": "Zingaran forest",
+      "kind": "forest",
+      "within": "Zingara",
+      "relations": [],
+      "facts": [
+        {"quote": "the grim man-eaters of the Zingaran forest", "about": "Man-eating ghouls or apes haunt the Zingaran forest"}
+      ],
+      "chapter": "Chapter 13"
+    },
+    {
+      "name": "Black Coast",
+      "kind": "region",
+      "within": null,
+      "relations": [],
+      "facts": [
+        {"quote": "I took them from the tribes of the Black Coast", "about": "Ivory and skins were taken from the tribes of the Black Coast"}
+      ],
+      "chapter": "Chapter 13"
+    },
+    {
+      "name": "Styx",
+      "kind": "river",
+      "within": null,
+      "relations": [
+        {"type": "borders", "of": "Stygia", "quote": "The river was the Styx, the real border of Stygia."},
+        {"type": "flows-into", "of": "the ocean", "quote": "to empty at last into the ocean"}
+      ],
+      "facts": [
+        {"quote": "ran northward for a thousand miles before it turned and flowed westward for some hundreds of miles", "about": "The Styx runs north a thousand miles, then west some hundreds of miles"}
+      ],
+      "chapter": "Chapter 16"
+    },
+    {
+      "name": "Luxur",
+      "kind": "city",
+      "within": "Stygia",
+      "relations": [],
+      "facts": [
+        {"quote": "The king dwelt at more ancient Luxur", "about": "The Stygian king lived at Luxur"},
+        {"quote": "who is the master of all priests of Set, and dwells in Luxur", "about": "Thoth-Amon, master of Set's priests, lives in Luxur"},
+        {"quote": "amid the black halls of ancient Luxur", "about": "Akivasha reveled in the halls of Luxur"}
+      ],
+      "chapter": "Chapter 16"
+    },
+    {
+      "name": "desert",
+      "kind": "desert",
+      "within": null,
+      "relations": [
+        {"type": "east-of", "of": "the meadowlands of Shem", "quote": "Far to the eastward, Conan knew, the meadowlands gave way to desert"}
+      ],
+      "facts": [
+        {"quote": "where there were no cities and the nomadic tribes roamed unhindered", "about": "The desert beyond the meadowlands has no cities and is roamed by nomads"}
+      ],
+      "chapter": "Chapter 16"
+    },
+    {
+      "name": "Khitan jungles",
+      "kind": "forest",
+      "within": null,
+      "relations": [],
+      "facts": [
+        {"quote": "When I found you starving in the Khitan jungles", "about": "Valerius found the four Khitans starving in the Khitan jungles"}
+      ],
+      "chapter": "Chapter 10"
+    },
+    {
+      "name": "temple of Asura",
+      "kind": "other",
+      "within": "Tarantia",
+      "relations": [],
+      "facts": [
+        {"quote": "had not certainly known that there was such a temple in Tarantia", "about": "The temple of Asura is hidden within Tarantia"}
+      ],
+      "chapter": "Chapter 10"
+    },
+    {
+      "name": "Himelian mountains",
+      "kind": "mountains",
+      "within": null,
+      "relations": [],
+      "facts": [
+        {"quote": "beyond the Sea of Vilayet and the blue Himelian mountains", "about": "The blue Himelian mountains lie beyond the Sea of Vilayet"}
+      ],
+      "chapter": "Chapter 10"
+    },
+    {
+      "name": "Galparan",
+      "kind": "town",
+      "within": null,
+      "relations": [
+        {"type": "on-river", "of": "Shirki", "quote": "Galparan, on the river Shirki"}
+      ],
+      "facts": [
+        {"quote": "Tarascus marched with thirty-one thousand men to Galparan", "about": "Tarascus took his army to Galparan to hold the Shirki crossing"}
+      ],
+      "chapter": "Chapter 21"
+    },
+    {
+      "name": "Shirki",
+      "kind": "river",
+      "within": null,
+      "relations": [],
+      "facts": [
+        {"quote": "The Shirki was a swift, turbulent river rushing southwestward through rocky gorges and canyons", "about": "The Shirki is a swift river flowing southwest through gorges"}
+      ],
+      "chapter": "Chapter 21"
+    },
+    {
+      "name": "Tanasul",
+      "kind": "village",
+      "within": null,
+      "relations": [
+        {"type": "south-of", "of": "Galparan", "quote": "Tanasul, which lay to the south of Galparan"},
+        {"type": "on-river", "of": "Shirki", "quote": "a small fortified village at the spot where a reef of rocks made a natural bridge across the river"}
+      ],
+      "facts": [
+        {"quote": "a small fortified village", "about": "Tanasul is a small fortified village with a rock bridge over the river"}
+      ],
+      "chapter": "Chapter 21"
+    },
+    {
+      "name": "Goralian hills",
+      "kind": "mountains",
+      "within": null,
+      "relations": [
+        {"type": "distance", "of": "the river", "value": "a few miles", "quote": "which began to rise a few miles beyond the river"}
+      ],
+      "facts": [
+        {"quote": "Conan had taken up his position in the Goralian hills", "about": "Conan's army took up a position in the Goralian hills"}
+      ],
+      "chapter": "Chapter 21"
+    },
+    {
+      "name": "Valley of Lions",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "facts": [
+        {"quote": "It is shaped like a fan, with steep hills on either side.", "about": "The Valley of Lions is fan-shaped with steep hills on each side"}
+      ],
+      "chapter": "Chapter 21"
+    },
+    {
+      "name": "King's Altar",
+      "kind": "other",
+      "within": "Valley of Lions",
+      "relations": [],
+      "facts": [
+        {"quote": "was known as the King's Altar, for a reason long forgotten", "about": "A hill on the left side of the valley is called the King's Altar"}
+      ],
+      "chapter": "Chapter 22"
+    },
+    {
+      "name": "Hall of the Dead",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "facts": [
+        {"quote": "It was a hall of the dead, which few ever see but the silent priests of Stygia.", "about": "A vast hall of sarcophagi is seen only by Stygian priests"}
+      ],
+      "chapter": "Chapter 19"
+    },
+    {
+      "name": "hills of Argos",
+      "kind": "mountains",
+      "within": "Argos",
+      "relations": [],
+      "facts": [
+        {"quote": "through the hills of Argos and down the coast", "about": "A Khitan party travelled through the hills of Argos on the way south"}
+      ],
+      "chapter": "Chapter 19"
+    }
+  ],
+  "peoples": [
+    {
+      "name": "Nemedians",
+      "facts": [
+        {"quote": "Nemedians swagger like lords through the streets.", "about": "Nemedian soldiers occupy and swagger through Tarantia"},
+        {"quote": "the Nemedians were falling back from the river", "about": "The Nemedian army fell back from the river at Valkia"}
+      ]
+    },
+    {
+      "name": "Aquilonians",
+      "facts": [
+        {"quote": "Its people are a hardy, war-like race, toughened by continual wars with the Picts, Zingarians and Cimmerians.", "about": "Aquilonia's people are a hardy, war-like race"}
+      ]
+    },
+    {
+      "name": "Cimmerians",
+      "facts": [
+        {"quote": "one of those wild tribesmen who dwell in the gray hills of the north", "about": "Cimmerians dwell in the gray hills of the north"}
+      ]
+    },
+    {
+      "name": "Bossonians",
+      "facts": [
+        {"quote": "The latter were Bossonians from the western marches", "about": "Bossonians come from the western marches and serve as archers"},
+        {"quote": "The Bossonians have retired to their marches far to the west.", "about": "Bossonians retired to their marches far to the west"}
+      ]
+    },
+    {
+      "name": "Zingarans",
+      "facts": [
+        {"quote": "Then with the aid of the Zingarans we will conquer Argos and Ophir.", "about": "Zingarans are the people of Zingara"}
+      ]
+    },
+    {
+      "name": "Poitanians",
+      "facts": [
+        {"quote": "The king and his Poitanians had crossed the mountains", "about": "Poitanian knights follow Conan from Poitain"}
+      ]
+    },
+    {
+      "name": "Gundermen",
+      "facts": [
+        {"quote": "Gunderland is far to the north, Poitain far to the south.", "about": "The Gundermen come from Gunderland, in the north"},
+        {"quote": "a host of Gundermen was moving southward", "about": "A host of Gundermen moved south to join Conan"}
+      ]
+    },
+    {
+      "name": "Stygians",
+      "facts": [
+        {"quote": "The Stygians were an ancient race, a dark, inscrutable people, powerful and merciless.", "about": "The Stygians are an ancient, powerful people"}
+      ]
+    },
+    {
+      "name": "Shemites",
+      "facts": [
+        {"quote": "the green plain was dotted with the cities of the Shemites", "about": "The Shemites live in cities on the green plain of Shem"}
+      ]
+    },
+    {
+      "name": "Kushites",
+      "facts": [
+        {"quote": "Most of these were Kushites", "about": "Kushites make up most of the galley's rowers"},
+        {"quote": "the black dogs of Kush will howl", "about": "The Kushites raid and are linked to Kush"}
+      ]
+    },
+    {
+      "name": "Argosseans",
+      "facts": [
+        {"quote": "stocky, bearded Argosseans to a man", "about": "Argossean sailors are stocky and bearded"}
+      ]
+    },
+    {
+      "name": "Khitans",
+      "facts": [
+        {"quote": "When I found you starving in the Khitan jungles", "about": "Khitans were found starving in the Khitan jungles"},
+        {"quote": "In Khitai we have heard of it.", "about": "Khitans come from Khitai"}
+      ]
+    },
+    {
+      "name": "kozaki",
+      "facts": [
+        {"quote": "a het-man of the kozaki who dwell along the Zaporoska River", "about": "In Conan's dream the kozaki dwell along the Zaporoska River"}
+      ]
+    },
+    {
+      "name": "Himelian hillmen",
+      "facts": [
+        {"quote": "a chief of the Himelian hillmen", "about": "In Conan's dream he was a chief of the Himelian hillmen"}
+      ]
+    },
+    {
+      "name": "tribes of the Black Coast",
+      "facts": [
+        {"quote": "I took them from the tribes of the Black Coast", "about": "The tribes of the Black Coast traded goods such as ivory and skins"}
+      ]
+    },
+    {
+      "name": "followers of Asura",
+      "facts": [
+        {"quote": "Our ancestors came from Vendhya, beyond the Sea of Vilayet and the blue Himelian mountains.", "about": "The priests of Asura say their ancestors came from Vendhya"}
+      ]
+    },
+    {
+      "name": "Kothic slave-traders",
+      "facts": [
+        {"quote": "sold to the Kothic slave-traders", "about": "Kothic slave-traders bought people sold from Aquilonia"}
+      ]
+    },
+    {
+      "name": "Hyborians",
+      "facts": [
+        {"quote": "It was finally overthrown by the Hyborian tribes of the west.", "about": "The Hyborian tribes of the west overthrew Acheron"}
+      ]
+    },
+    {
+      "name": "Adventurers",
+      "facts": [
+        {"quote": "one of the Adventurers, a class of warriors peculiar to Nemedia", "about": "The Adventurers are a class of warriors peculiar to Nemedia"}
+      ]
+    },
+    {
+      "name": "Zamorian thieves",
+      "facts": [
+        {"quote": "The thieves of Zamora are the most faithful of men to their trust.", "about": "Zamorian thieves stole the mummy case and the Heart from Xaltotun's enemies"}
+      ]
+    },
+    {
+      "name": "descendants of Acheron",
+      "facts": [
+        {"quote": "In the hills small groups of folk still boast descent from Acheron", "about": "Small groups in the hills claim descent from Acheron"}
+      ]
+    }
+  ],
+  "notes": "Chapter numbers are where the place is first named in the text (the Contents list was ignored). Uncertain or thin entries: Brythunia (kind assumed region); Zingara (kind assumed region; the text does not name it a kingdom); Kordava and Galparan (kind town, the text only calls them places); Tanasul (village per 'small fortified village'); Attains and the Valley of Lions and King's Altar (kind other); Valkia (a valley, kind other); Atlantis, Skelos (only in a 'books of Skelos' phrase, not included as a place) and Kyros (named only as a wine, 'wine of Kyros', not included); Hall of the Dead (its location is not stated). Relations drawn from direction words in sentences that do not name the other place directly: Zingara south-of Poitain and Gunderland north-of Poitain are inferred from 'far to the north / far to the south' and 'to the south only the Alimane'; Shirki is taken as the river at Tanasul and Galparan; 'the river' in the Goralian hills and fountain-of-Thrallos entries is interpreted from context; the fountain of Thrallos 'walls of the city' is taken to be Belverus. Bossonian marches are not stated to be inside Aquilonia (placed within null). Unnamed places left out but noted: the pyramid near Khemi, the desert-side walled stronghold, the watchtower in Tarantia, the gorge where Valerius was trapped, the ruins of an accursed city in the Zingaran forest, the hills near Belverus where Xaltotun held conclaves, the defile at Valkia, the frontier castle and three mountain villages in chapter 2, the Argossean coast route, the southern isles of the corsairs, the far southern desert men of the Ghanta knife, the Pellian spearmen and the Hyrkanians (no land stated or only a people name), and the central provinces (generic). OCR and spelling: 'comer' for 'corner' (Poitain, 'southwestern comer of the kingdom'); 'Gundennan' for Gunderland (valley of Lions chapter); 'Zingaran-Argossean' written with hyphens; 'Zingarians' and 'Zingarans' are both used for the same people; 'Kothic' is used for Koth's people without a stated link to the land; 'Gunderland' and 'Gundermen' are both spelled as in the text. The Heart of Ahriman and Asura, Mitra, Set, Crom are gods or objects and were not treated as places."
+}

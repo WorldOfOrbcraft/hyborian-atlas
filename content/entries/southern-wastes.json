@@ -1,0 +1,25 @@
+{
+  "id": "southern-wastes",
+  "summary": {
+    "en": "Filler land in the far south, where the essay says the land is still veiled in mystery.",
+    "zh": "极南的占位区域，随笔说那里仍笼罩在神秘之中。"
+  },
+  "body": {
+    "en": "The essay says the far south is still veiled in mystery and that the ancient kingdom of Stygia lies far to the south. The essay gives no description of the land itself. The site uses this area as filler, which is the site's choice.",
+    "zh": "随笔说极南仍笼罩在神秘之中，古老的斯提吉亚（Stygia）位于遥远的南方。随笔没有描述这片土地本身。本站把这一地区作为占位区域使用，这是本站的选择。"
+  },
+  "facts": [
+    {
+      "en": "The essay says the far south is still veiled in mystery.",
+      "zh": "随笔说极南仍笼罩在神秘之中。",
+      "work": "hyborian-age",
+      "quote": "The far south is still veiled in mystery"
+    },
+    {
+      "en": "The essay places the ancient kingdom of Stygia far to the south.",
+      "zh": "随笔把古老的斯提吉亚置于遥远的南方。",
+      "work": "hyborian-age",
+      "quote": "Far to the south dreams the ancient mysterious kingdom of Stygia"
+    }
+  ]
+}

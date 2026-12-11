@@ -1,0 +1,19 @@
+{
+  "id": "pictish-colony",
+  "summary": {
+    "en": "A colony of Picts the essay settled in the mountains of Valusia's southern frontier as a buffer against invasion.",
+    "zh": "随笔中安置在瓦卢西亚南部边境山区、用以抵御外敌的皮克特人殖民地。"
+  },
+  "body": {
+    "en": "The essay says a great colony of Picts from the islands was settled among the mountains of Valusia's southern frontier, to serve as a buffer against foreign invasion. The essay adds that this colony was untouched by the Cataclysm. The site places it in those mountains, as stated.",
+    "zh": "随笔说，来自群岛的一大批皮克特人被安置在瓦卢西亚南部边境的山区，用以抵御外来入侵。随笔还说这一殖民地未受大灾变波及。本站依原文把它画在那些山区。"
+  },
+  "facts": [
+    {
+      "en": "The essay says the Pictish colony was settled among the mountains of Valusia's southern frontier as a buffer.",
+      "zh": "随笔说皮克特殖民地被安置在瓦卢西亚南部边境的山区，作为缓冲。",
+      "work": "hyborian-age",
+      "quote": "settled among the mountains of Valusia's southern frontier, to serve as a buffer against foreign invasion"
+    }
+  ]
+}

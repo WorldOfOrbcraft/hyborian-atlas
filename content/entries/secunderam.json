@@ -1,0 +1,12 @@
+{
+  "id": "secunderam",
+  "summary": { "en": "Secunderam is a northern city that the texts say the Turanians hold.", "zh": "塞昆德拉姆是北方城市，原文称图兰人控制着它。" },
+  "body": {
+    "en": "The texts say that the Turanians have taken hold of Secunderam and other northern cities. A governor of Secunderam, Khosru Khan, is named in the text.\n\nThe site places the city north-west of the Himelian mountains. That is the site's choice, not a location the texts state.",
+    "zh": "原文称图兰人已控制塞昆德拉姆及其他北方城市。原文还提到塞昆德拉姆的总督科斯鲁汗（Khosru Khan）。\n\n本站把该城置于希梅利亚山西北，这是本站的选择，并非原文明确给出的位置。"
+  },
+  "facts": [
+    { "en": "The Turanians are said to hold Secunderam and other northern cities.", "zh": "据称图兰人控制着塞昆德拉姆及其他北方城市。", "work": "people-of-the-black-circle", "quote": "the Turanians have established themselves in Secunderam and other northern cities" },
+    { "en": "Khosru Khan is named as governor of Secunderam.", "zh": "科斯鲁汗（Khosru Khan）被称为塞昆德拉姆的总督。", "work": "people-of-the-black-circle", "quote": "To Khosru Khan, governor of Secunderam" }
+  ]
+}

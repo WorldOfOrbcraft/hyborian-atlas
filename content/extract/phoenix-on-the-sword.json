@@ -1,0 +1,208 @@
+{
+  "work": "phoenix-on-the-sword",
+  "places": [
+    {
+      "name": "Aquilonia",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "the proudest kingdom of the world was Aquilonia, reigning supreme in the dreaming west", "about": "The proudest kingdom of the world, reigning in the dreaming west (Nemedian Chronicles epigraph)" },
+        { "quote": "the king who sits throned in the sun", "about": "Its ruler, Conan, sits on the throne; the conspirators aim to topple him" }
+      ],
+      "chapter": null,
+      "notes": "The second fact is Ascalante's speech about the throne of Aquilonia."
+    },
+    {
+      "name": "Nemedia",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "Nemedia, Ophir, Brythunia, Hyperborea, Zamora", "about": "Listed among the shining kingdoms of the Age" },
+        { "quote": "Through his princely kin in Nemedia, it was easy to persuade King Numa", "about": "Reached through Volmana's princely kin; a King Numa is asked to request the Count of Poitain's presence" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Ophir",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [],
+      "facts": [{ "quote": "Nemedia, Ophir, Brythunia, Hyperborea, Zamora", "about": "Listed among the shining kingdoms of the Age" }],
+      "chapter": null
+    },
+    {
+      "name": "Brythunia",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [],
+      "facts": [{ "quote": "Nemedia, Ophir, Brythunia, Hyperborea, Zamora", "about": "Listed among the shining kingdoms of the Age" }],
+      "chapter": null
+    },
+    {
+      "name": "Hyperborea",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [],
+      "facts": [{ "quote": "Nemedia, Ophir, Brythunia, Hyperborea, Zamora", "about": "Listed among the shining kingdoms of the Age" }],
+      "chapter": null
+    },
+    {
+      "name": "Zamora",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [],
+      "facts": [{ "quote": "Zamora with its dark-haired women and towers of spider-haunted mystery", "about": "Known for its dark-haired women and spider-haunted towers" }],
+      "chapter": null
+    },
+    {
+      "name": "Zingara",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [],
+      "facts": [{ "quote": "Zingara with its chivalry", "about": "Known for its chivalry" }],
+      "chapter": null
+    },
+    {
+      "name": "Koth",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [
+        { "type": "borders", "of": "Shem", "quote": "Koth that bordered on the pastoral lands of Shem" }
+      ],
+      "facts": [{ "quote": "travelling in a caravan in the land of Koth", "about": "Thoth-amon was caught in a caravan in Koth, where Ascalante's reavers attacked" }],
+      "chapter": null
+    },
+    {
+      "name": "Shem",
+      "kind": "people-land",
+      "within": null,
+      "relations": [],
+      "facts": [{ "quote": "Koth that bordered on the pastoral lands of Shem", "about": "Its pastoral lands lie beside Koth" }],
+      "chapter": null,
+      "notes": "The text calls them 'the pastoral lands of Shem'."
+    },
+    {
+      "name": "Stygia",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "Stygia with its shadow-guarded tombs", "about": "Known for its shadow-guarded tombs" },
+        { "quote": "King Ctesphon of Stygia gave me great honor", "about": "Ruled by King Ctesphon, who honoured Thoth-amon as a sorcerer" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Hyrkania",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [],
+      "facts": [{ "quote": "Hyrkania whose riders wore steel and silk and gold", "about": "Its riders wore steel, silk and gold" }],
+      "chapter": null
+    },
+    {
+      "name": "Cimmeria",
+      "kind": "region",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "Here is Cimmeria, where I was born", "about": "Conan's birthplace" },
+        { "quote": "all of hills, darkly wooded, under skies nearly always gray", "about": "A gloomy land of wooded hills under grey skies" }
+      ],
+      "chapter": null,
+      "notes": "The second fact is Conan's description of the land of Cimmeria."
+    },
+    {
+      "name": "Asgard",
+      "kind": "people-land",
+      "within": null,
+      "relations": [
+        { "type": "north-of", "of": "Cimmeria", "quote": "Asgard lies to the north, and Vanaheim to the northwest of Cimmeria" }
+      ],
+      "facts": [{ "quote": "Asgard and Vanaheim", "about": "Named by Conan as northern lands he is adding to the map" }],
+      "chapter": null
+    },
+    {
+      "name": "Vanaheim",
+      "kind": "people-land",
+      "within": null,
+      "relations": [
+        { "type": "northwest-of", "of": "Cimmeria", "quote": "Vanaheim to the northwest of Cimmeria" }
+      ],
+      "facts": [{ "quote": "Asgard and Vanaheim", "about": "Named by Conan as northern lands he is adding to the map" }],
+      "chapter": null
+    },
+    {
+      "name": "Poitain",
+      "kind": "province",
+      "within": "Aquilonia",
+      "relations": [],
+      "facts": [
+        { "quote": "Aquilonia's southernmost province", "about": "The sun-washed southern province of Aquilonia" },
+        { "quote": "Count Trocero of Poitain, seneschal of Aquilonia", "about": "Its count, Trocero, is seneschal of Aquilonia" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Attalus",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "facts": [{ "quote": "Dion, the fat baron of Attalus", "about": "Dion's barony; he is its lord" }],
+      "chapter": null,
+      "notes": "A barony named in the text; the kind is not stated."
+    },
+    {
+      "name": "Karaban",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "facts": [{ "quote": "Volmana, the dwarfish count of Karaban", "about": "Volmana's county" }],
+      "chapter": null,
+      "notes": "A county named in the text; the kind is not stated."
+    },
+    {
+      "name": "Thune",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "facts": [{ "quote": "Ascalante, once count of Thune", "about": "Ascalante was once count of Thune" }],
+      "chapter": null,
+      "notes": "A county named in the text; the kind is not stated."
+    },
+    {
+      "name": "Mount Golamira",
+      "kind": "mountains",
+      "within": null,
+      "relations": [],
+      "facts": [{ "quote": "the black heart of Mount Golamira", "about": "Epemitreus's resting-place lies in a corridor in the black heart of Mount Golamira" }],
+      "chapter": null
+    },
+    {
+      "name": "southern desert",
+      "kind": "desert",
+      "within": null,
+      "relations": [],
+      "facts": [{ "quote": "summoned me from the southern desert", "about": "Ascalante was summoned from the southern desert by the Rebel Four" }],
+      "chapter": null,
+      "notes": "Ascalante also places a hermit priest 'in the southern desert'. The text does not name the desert further."
+    },
+    {
+      "name": "Atlantis",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "facts": [{ "quote": "between the years when the oceans drank Atlantis", "about": "Atlantis was drunk by the oceans in a remote age" }],
+      "chapter": null
+    }
+  ],
+  "peoples": [
+    { "name": "Stygians", "facts": [{ "quote": "He was a somber giant, whose dusky skin revealed his Stygian blood.", "about": "A Stygian slave of dusky skin" }] },
+    { "name": "Picts", "facts": [{ "quote": "the frontier which the heathen Picts assail", "about": "Raid the frontier of Aquilonia" }] },
+    { "name": "Cimmerians", "facts": [{ "quote": "Hither came Conan, the Cimmerian", "about": "Conan is a Cimmerian" }] },
+    { "name": "Sons of Aryas", "facts": [{ "quote": "the years of the rise of the Sons of Aryas", "about": "A people whose rise came after the drowning of Atlantis" }] }
+  ],
+  "notes": "Story text (Conan of Aquilonia). The text's chapter headings (Chapter I to Chapter V) appear only as a list at the top with no section text under them, so 'chapter' is null. The opening epigraph is from 'The Nemedian Chronicles'. Relations are stated only for Cimmeria's northern neighbours and Koth's border with Shem. Words in the source with soft hyphens or Æ/œ ligatures are avoided in the quotes."
+}

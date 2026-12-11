@@ -1,0 +1,1861 @@
+{
+ "places": [
+  {
+   "id": "tamar",
+   "kind": "city",
+   "name": {
+    "en": "Tamar",
+    "zh": "塔玛"
+   },
+   "slice": "ac4000",
+   "point": [
+    2.4,
+    47.4
+   ],
+   "basis": "assumed",
+   "rank": 1,
+   "works": [
+    "scarlet-citadel"
+   ],
+   "evidence": [
+    {
+     "work": "scarlet-citadel",
+     "quote": "From Shamar to Tamar is five days' ride, even if you kill your horses on the road."
+    },
+    {
+     "work": "scarlet-citadel",
+     "quote": "your palace in Tamar"
+    },
+    {
+     "work": "scarlet-citadel",
+     "quote": "his own capital of Tamar"
+    }
+   ],
+   "note": {
+    "en": "Called the king’s capital in The Scarlet Citadel as first printed (The Hour of the Dragon names Tarantia); no position is given, so the site sets it north-west of Tarantia.",
+    "zh": "初刊版《猩红城堡》称其为国王的都城（《龙之时刻》中都城为塔兰提亚）；原文未给方位，本站置于塔兰提亚西北。"
+   }
+  },
+  {
+   "id": "shamar",
+   "kind": "city",
+   "name": {
+    "en": "Shamar",
+    "zh": "沙马尔"
+   },
+   "slice": "ac4000",
+   "point": [
+    7.2,
+    44.1
+   ],
+   "basis": "derived",
+   "rank": 2,
+   "works": [
+    "scarlet-citadel"
+   ],
+   "evidence": [
+    {
+     "work": "scarlet-citadel",
+     "quote": "The midafternoon sun glinted on the placid waters of the Tybor, washing the southern bastions of Shamar"
+    },
+    {
+     "work": "scarlet-citadel",
+     "quote": "march at dawn to the Aquilonian border, and invest the city of Shamar"
+    },
+    {
+     "work": "scarlet-citadel",
+     "quote": "The people of Shamar had not been able successfully to dispute the crossing of the river"
+    }
+   ],
+   "note": {
+    "en": "A city on the Aquilonian border whose southern walls the Tybor washes; invaders from Koth cross the river to besiege it.",
+    "zh": "阿奎罗尼亚边境城市，提伯河冲刷其南墙；科斯军渡河围城。"
+   }
+  },
+  {
+   "id": "khorshemish",
+   "kind": "city",
+   "name": {
+    "en": "Khorshemish",
+    "zh": "科尔谢米什"
+   },
+   "slice": "ac4000",
+   "point": [
+    17.0,
+    39.4
+   ],
+   "basis": "assumed",
+   "rank": 1,
+   "works": [
+    "scarlet-citadel"
+   ],
+   "evidence": [
+    {
+     "work": "scarlet-citadel",
+     "quote": "this city which men called the Queen of the South"
+    },
+    {
+     "work": "scarlet-citadel",
+     "quote": "We return to Khorshemish with the wounded."
+    }
+   ],
+   "note": {
+    "en": "The capital of Koth’s king in The Scarlet Citadel, “the Queen of the South”; placed in the middle of Koth.",
+    "zh": "《猩红城堡》中科斯国王的都城，“南方女王”；置于科斯中部。"
+   }
+  },
+  {
+   "id": "shadizar",
+   "kind": "city",
+   "name": {
+    "en": "Shadizar",
+    "zh": "沙迪扎尔"
+   },
+   "slice": "ac4000",
+   "point": [
+    31.0,
+    45.2
+   ],
+   "basis": "assumed",
+   "rank": 2,
+   "works": [
+    "pool-of-the-black-one",
+    "scarlet-citadel"
+   ],
+   "evidence": [
+    {
+     "work": "pool-of-the-black-one",
+     "quote": "known the women of Shadizar the Wicked"
+    },
+    {
+     "work": "scarlet-citadel",
+     "quote": "the salacious women of Shadizar, City of Wickedness"
+    },
+    {
+     "work": "scarlet-citadel",
+     "quote": "from that unholy union was spawned an accursed hybrid men call Tsotha-lanti"
+    }
+   ],
+   "note": {
+    "en": "“The Wicked”, a city of Zamora by its reputation in the stories; placed in Zamora.",
+    "zh": "故事中称“邪恶之城”，属扎莫拉；置于扎莫拉境内。"
+   }
+  },
+  {
+   "id": "kordava",
+   "kind": "city",
+   "name": {
+    "en": "Kordava",
+    "zh": "科尔达瓦"
+   },
+   "slice": "ac4000",
+   "point": [
+    -6.2,
+    39.0
+   ],
+   "basis": "assumed",
+   "rank": 2,
+   "works": [
+    "hour-of-the-dragon",
+    "pool-of-the-black-one"
+   ],
+   "evidence": [
+    {
+     "work": "hour-of-the-dragon",
+     "quote": "I'll ride for Zingara and take ship from Kordava"
+    },
+    {
+     "work": "hour-of-the-dragon",
+     "quote": "Then to Kordava, and to the sea beyond"
+    },
+    {
+     "work": "pool-of-the-black-one",
+     "quote": "No great length of time lay between her and the palaces of Kordava"
+    }
+   ],
+   "note": {
+    "en": "Seat of a duke of Zingara; placed on Zingara’s coast.",
+    "zh": "辛加拉一位公爵的驻地；置于辛加拉海岸。"
+   }
+  },
+  {
+   "id": "tortage",
+   "kind": "town",
+   "name": {
+    "en": "Tortage",
+    "zh": "托塔吉"
+   },
+   "slice": "ac4000",
+   "point": [
+    -9.1,
+    34.7
+   ],
+   "basis": "derived",
+   "rank": 3,
+   "works": [
+    "pool-of-the-black-one"
+   ],
+   "evidence": [
+    {
+     "work": "pool-of-the-black-one",
+     "quote": "I found it necessary to leave the rendezvous at Tortage before moonrise last night"
+    },
+    {
+     "work": "pool-of-the-black-one",
+     "quote": "the outlaws who infested the Baracha Islands off the southern coast of Zingara"
+    },
+    {
+     "work": "pool-of-the-black-one",
+     "quote": "These men were mostly sailors from Argos, with a sprinkling of other nationalities."
+    }
+   ],
+   "note": {
+    "en": "The outlaws’ rendezvous in the Baracha Islands, which lie off Zingara’s southern coast.",
+    "zh": "巴拉查群岛上海盗的聚集地，群岛位于辛加拉南岸外海。"
+   }
+  },
+  {
+   "id": "khemi",
+   "kind": "city",
+   "name": {
+    "en": "Khemi",
+    "zh": "凯米"
+   },
+   "slice": "ac4000",
+   "point": [
+    -2.3,
+    29.9
+   ],
+   "basis": "derived",
+   "rank": 1,
+   "works": [
+    "hour-of-the-dragon"
+   ],
+   "evidence": [
+    {
+     "work": "hour-of-the-dragon",
+     "quote": "Khemi was Stygia's greatest port, and at the time her most important city."
+    },
+    {
+     "work": "hour-of-the-dragon",
+     "quote": "saw the great black walls and towers of Khemi rise against the southern horizon"
+    },
+    {
+     "work": "hour-of-the-dragon",
+     "quote": "In my house in Khemi, in Stygia, there I died."
+    }
+   ],
+   "note": {
+    "en": "Stygia’s port, where “the Styx river emptied its gigantic flood into the ocean”.",
+    "zh": "斯提吉亚的港口，位于冥河入海的大海湾。"
+   }
+  },
+  {
+   "id": "luxur",
+   "kind": "city",
+   "name": {
+    "en": "Luxur",
+    "zh": "卢克苏尔"
+   },
+   "slice": "ac4000",
+   "point": [
+    5.0,
+    25.0
+   ],
+   "basis": "assumed",
+   "rank": 2,
+   "works": [
+    "hour-of-the-dragon"
+   ],
+   "evidence": [
+    {
+     "work": "hour-of-the-dragon",
+     "quote": "The king dwelt at more ancient Luxur"
+    },
+    {
+     "work": "hour-of-the-dragon",
+     "quote": "who is the master of all priests of Set, and dwells in Luxur"
+    },
+    {
+     "work": "hour-of-the-dragon",
+     "quote": "amid the black halls of ancient Luxur"
+    }
+   ],
+   "note": {
+    "en": "A Stygian city (a woman of Xuthal calls herself its daughter); placed inland south of the Styx.",
+    "zh": "斯提吉亚城市（苏塔尔的一名女子自称其女）；置于冥河以南的内陆。"
+   }
+  },
+  {
+   "id": "sukhmet",
+   "kind": "town",
+   "name": {
+    "en": "Sukhmet",
+    "zh": "苏赫梅特"
+   },
+   "slice": "ac4000",
+   "point": [
+    8.0,
+    15.6
+   ],
+   "basis": "derived",
+   "rank": 3,
+   "works": [
+    "red-nails"
+   ],
+   "evidence": [
+    {
+     "work": "red-nails",
+     "quote": "the border town of Sukhmet amidst the level grasslands, where desperate adventurers of many races guard the Stygian frontier against the raids that come up like a red wave from Darfar"
+    },
+    {
+     "work": "red-nails",
+     "quote": "Sukhmet's a long way from salt water."
+    }
+   ],
+   "note": {
+    "en": "A border town on the grasslands guarding the Stygian frontier against raids from Darfar.",
+    "zh": "草原上的边境镇，守卫斯提吉亚边界，防备来自达尔法的袭掠。"
+   }
+  },
+  {
+   "id": "darfar",
+   "kind": "people-land",
+   "name": {
+    "en": "Darfar",
+    "zh": "达尔法"
+   },
+   "slice": "ac4000",
+   "point": [
+    9.0,
+    12.2
+   ],
+   "basis": "derived",
+   "rank": 3,
+   "works": [
+    "red-nails",
+    "shadows-in-zamboula"
+   ],
+   "evidence": [
+    {
+     "work": "red-nails",
+     "quote": "Zarallo had brought his Free Companies south to guard the Darfar border."
+    },
+    {
+     "work": "red-nails",
+     "quote": "the raids that come up like a red wave from Darfar"
+    },
+    {
+     "work": "shadows-in-zamboula",
+     "quote": "The man on the floor was a cannibal slave from Darfar."
+    }
+   ],
+   "note": {
+    "en": "The land beyond Stygia’s southern frontier from which raids come north.",
+    "zh": "斯提吉亚南部边界以外的地区，袭掠由此北上。"
+   }
+  },
+  {
+   "id": "xuchotl",
+   "kind": "city",
+   "name": {
+    "en": "Xuchotl",
+    "zh": "苏霍特尔"
+   },
+   "slice": "ac4000",
+   "point": [
+    6.2,
+    8.6
+   ],
+   "basis": "assumed",
+   "rank": 2,
+   "works": [
+    "red-nails"
+   ],
+   "evidence": [
+    {
+     "work": "red-nails",
+     "quote": "in the midst of that plain rose the walls and towers of a city"
+    },
+    {
+     "work": "red-nails",
+     "quote": "Xuchotl is built in the shape of an oval."
+    },
+    {
+     "work": "red-nails",
+     "quote": "The whole city is built like one giant palace under one great roof."
+    }
+   ],
+   "note": {
+    "en": "A walled city on a plain ringed by forest, reached from the Darfar border; the site places it south of Darfar.",
+    "zh": "位于森林环绕的平原上的城，从达尔法边界出发可抵；本站置于达尔法以南。"
+   }
+  },
+  {
+   "id": "lake-zuad",
+   "kind": "lake",
+   "name": {
+    "en": "Lake Zuad",
+    "zh": "祖阿德湖"
+   },
+   "slice": "ac4000",
+   "point": [
+    2.2,
+    11.0
+   ],
+   "basis": "derived",
+   "rank": 3,
+   "works": [
+    "red-nails"
+   ],
+   "evidence": [
+    {
+     "work": "red-nails",
+     "quote": "They live on the shores of Lake Zuad, near the border of Kush."
+    },
+    {
+     "work": "red-nails",
+     "quote": "I dwelt in my palace by the shores of Lake Zuad"
+    },
+    {
+     "work": "red-nails",
+     "quote": "Your people came from Lake Zuad?"
+    }
+   ],
+   "note": {
+    "en": "“Near the border of Kush”; the people of Xuchotl came from its shores.",
+    "zh": "“靠近库什边界”；苏霍特尔人来自其湖岸。"
+   }
+  },
+  {
+   "id": "keshan",
+   "kind": "kingdom",
+   "name": {
+    "en": "Keshan",
+    "zh": "凯山"
+   },
+   "slice": "ac4000",
+   "point": [
+    13.0,
+    6.2
+   ],
+   "basis": "derived",
+   "rank": 2,
+   "works": [
+    "jewels-of-gwahlur"
+   ],
+   "evidence": [
+    {
+     "work": "jewels-of-gwahlur",
+     "quote": "Keshan was a barbaric kingdom lying in the eastern hinterlands of Kush where the broad grasslands merge with the forests that roll up from the south."
+    },
+    {
+     "work": "jewels-of-gwahlur",
+     "quote": "He had found Keshan, which in itself was considered mythical by many northern and western nations"
+    }
+   ],
+   "note": {
+    "en": "A barbaric kingdom “in the eastern hinterlands of Kush where the broad grasslands merge with the forests”.",
+    "zh": "“位于库什东部腹地、草原与森林交汇处”的蛮族王国。"
+   }
+  },
+  {
+   "id": "keshia",
+   "kind": "city",
+   "name": {
+    "en": "Keshia",
+    "zh": "凯希亚"
+   },
+   "slice": "ac4000",
+   "point": [
+    13.8,
+    6.5
+   ],
+   "basis": "assumed",
+   "rank": 3,
+   "works": [
+    "jewels-of-gwahlur"
+   ],
+   "evidence": [
+    {
+     "work": "jewels-of-gwahlur",
+     "quote": "Keshia, the royal city, which was a swarm of thatched huts crowding about a mud wall that enclosed a palace of stone and mud and bamboo."
+    }
+   ],
+   "note": {
+    "en": "The royal city of Keshan.",
+    "zh": "凯山的王城。"
+   }
+  },
+  {
+   "id": "alkmeenon",
+   "kind": "ruin",
+   "name": {
+    "en": "Alkmeenon",
+    "zh": "阿尔克米农"
+   },
+   "slice": "ac4000",
+   "point": [
+    11.6,
+    4.9
+   ],
+   "basis": "derived",
+   "rank": 3,
+   "works": [
+    "jewels-of-gwahlur"
+   ],
+   "evidence": [
+    {
+     "work": "jewels-of-gwahlur",
+     "quote": "Riding as hard as he dared for a night and a day and a night, he came in the early dawn to the cliffs of Alkmeenon"
+    },
+    {
+     "work": "jewels-of-gwahlur",
+     "quote": "to the cliffs of Alkmeenon, which stood in the southwestern corner of the kingdom, amidst uninhabited jungle which was taboo to the common men"
+    },
+    {
+     "work": "jewels-of-gwahlur",
+     "quote": "This valley had been their citadel. There the palace stood, and there only the royal family and their court dwelt."
+    }
+   ],
+   "note": {
+    "en": "Cliffs and a ruined city in the south-western corner of Keshan.",
+    "zh": "位于凯山西南角的悬崖与废城。"
+   }
+  },
+  {
+   "id": "punt",
+   "kind": "kingdom",
+   "name": {
+    "en": "Punt",
+    "zh": "蓬特"
+   },
+   "slice": "ac4000",
+   "point": [
+    20.0,
+    5.6
+   ],
+   "basis": "derived",
+   "rank": 3,
+   "works": [
+    "jewels-of-gwahlur",
+    "red-nails"
+   ],
+   "evidence": [
+    {
+     "work": "jewels-of-gwahlur",
+     "quote": "which kingdom, incidentally, lying east of Keshan, had recently expelled the Zembabwan traders and burned their fortresses"
+    },
+    {
+     "work": "jewels-of-gwahlur",
+     "quote": "Punt, their hereditary enemy, whose recent successes in the field had aroused the fury of Keshan's irascible king."
+    },
+    {
+     "work": "red-nails",
+     "quote": "That's what the people of Punt call them."
+    }
+   ],
+   "note": {
+    "en": "Keshan’s hereditary enemy, lying east of it.",
+    "zh": "凯山的世仇，位于其东。"
+   }
+  },
+  {
+   "id": "zembabwei",
+   "kind": "kingdom",
+   "name": {
+    "en": "Zembabwei",
+    "zh": "赞巴布韦"
+   },
+   "slice": "ac4000",
+   "point": [
+    29.0,
+    6.6
+   ],
+   "basis": "derived",
+   "rank": 3,
+   "works": [
+    "jewels-of-gwahlur"
+   ],
+   "evidence": [
+    {
+     "work": "jewels-of-gwahlur",
+     "quote": "the great hybrid trading kingdom which lay many days' march to the east"
+    },
+    {
+     "work": "jewels-of-gwahlur",
+     "quote": "the twin kings of the great hybrid trading kingdom which lay many days' march to the east"
+    },
+    {
+     "work": "jewels-of-gwahlur",
+     "quote": "The benevolent kings of Zembabwei desired only a monopoly of the trade of Keshan and her tributaries"
+    }
+   ],
+   "note": {
+    "en": "A trading kingdom of twin kings “many days’ march to the east” of Keshan.",
+    "zh": "由双王统治的商业王国，在凯山以东“许多天行程之外”。"
+   }
+  },
+  {
+   "id": "kuthchemes",
+   "kind": "ruin",
+   "name": {
+    "en": "Kuthchemes",
+    "zh": "库特切梅斯"
+   },
+   "slice": "ac4000",
+   "point": [
+    20.0,
+    27.0
+   ],
+   "basis": "derived",
+   "rank": 2,
+   "works": [
+    "black-colossus"
+   ],
+   "evidence": [
+    {
+     "work": "black-colossus",
+     "quote": "rising from what had once been a terraced eminence on the banks of the ancient river"
+    },
+    {
+     "work": "black-colossus",
+     "quote": "the dark sorcerer who had reigned in Kuthchemes three thousand years ago"
+    },
+    {
+     "work": "black-colossus",
+     "quote": "the ruins of mysterious Kuthchemes"
+    }
+   ],
+   "note": {
+    "en": "Ruins in the desert “east of Stygia, far south of the Kothian hills”, on the bank of a vanished river; here east of the Styx’s northward course.",
+    "zh": "位于“斯提吉亚以东、科斯丘陵以南远处”的荒漠中，建在已消失的古河岸边；本图画在冥河北流段以东。"
+   }
+  },
+  {
+   "id": "pass-of-shamla",
+   "kind": "pass",
+   "name": {
+    "en": "Pass of Shamla",
+    "zh": "沙姆拉隘口"
+   },
+   "slice": "ac4000",
+   "point": [
+    23.0,
+    35.6
+   ],
+   "basis": "derived",
+   "rank": 3,
+   "works": [
+    "black-colossus"
+   ],
+   "evidence": [
+    {
+     "work": "black-colossus",
+     "quote": "marking a distinct geographical division between the Kothian uplands and the southern desert"
+    },
+    {
+     "work": "black-colossus",
+     "quote": "The army looked down on the Pass of Shamla, through which flowed the wealth of the north and the south"
+    }
+   ],
+   "note": {
+    "en": "The pass between the Kothian uplands and the southern desert, Khoraja’s gate.",
+    "zh": "科斯高地与南方荒漠之间的隘口，科拉贾的门户。"
+   }
+  },
+  {
+   "id": "khauran-city",
+   "kind": "city",
+   "name": {
+    "en": "Khauran (city)",
+    "zh": "考兰城"
+   },
+   "slice": "ac4000",
+   "point": [
+    25.8,
+    36.8
+   ],
+   "basis": "derived",
+   "rank": 2,
+   "works": [
+    "witch-shall-be-born"
+   ],
+   "evidence": [
+    {
+     "work": "witch-shall-be-born",
+     "quote": "The city of Khauran is the only city of any magnitude in the realm"
+    },
+    {
+     "work": "witch-shall-be-born",
+     "quote": "Nearly a mile behind, the walls and towers of Khauran rose sheer out of the meadowlands."
+    },
+    {
+     "work": "witch-shall-be-born",
+     "quote": "bordering on the very deserts of eastern Shem"
+    }
+   ],
+   "note": {
+    "en": "The only city of size in Khauran, the most south-easterly of the old Kothian principalities, on the edge of the deserts of eastern Shem.",
+    "zh": "考兰唯一的大城；考兰是科斯旧日诸公国中最东南的一个，紧邻东闪的荒漠。"
+   }
+  },
+  {
+   "id": "shumir",
+   "kind": "city",
+   "name": {
+    "en": "Shumir",
+    "zh": "舒米尔"
+   },
+   "slice": "ac4000",
+   "point": [
+    3.6,
+    32.4
+   ],
+   "basis": "assumed",
+   "rank": 3,
+   "works": [
+    "black-colossus",
+    "queen-of-the-black-coast"
+   ],
+   "evidence": [
+    {
+     "work": "black-colossus",
+     "quote": "the asshuri of Nippr, Shumir and Eruk and their sister cities"
+    },
+    {
+     "work": "black-colossus",
+     "quote": "I am a thief of Shumir"
+    },
+    {
+     "work": "queen-of-the-black-coast",
+     "quote": "he was born in ancient Shumir"
+    }
+   ],
+   "note": {
+    "en": "A Shemite city of the asshuri, with Nippr and Eruk; placed in Shem.",
+    "zh": "与尼普尔、埃鲁克同为闪族阿舒里骑兵的城市；置于闪之地。"
+   }
+  },
+  {
+   "id": "eruk",
+   "kind": "city",
+   "name": {
+    "en": "Eruk",
+    "zh": "埃鲁克"
+   },
+   "slice": "ac4000",
+   "point": [
+    6.6,
+    33.4
+   ],
+   "basis": "assumed",
+   "rank": 3,
+   "works": [
+    "black-colossus"
+   ],
+   "evidence": [
+    {
+     "work": "black-colossus",
+     "quote": "the asshuri of Nippr, Shumir and Eruk and their sister cities"
+    }
+   ],
+   "note": {
+    "en": "A Shemite city of the asshuri; placed in Shem.",
+    "zh": "闪族阿舒里骑兵的城市；置于闪之地。"
+   }
+  },
+  {
+   "id": "nippr",
+   "kind": "city",
+   "name": {
+    "en": "Nippr",
+    "zh": "尼普尔"
+   },
+   "slice": "ac4000",
+   "point": [
+    9.6,
+    32.6
+   ],
+   "basis": "assumed",
+   "rank": 3,
+   "works": [
+    "black-colossus"
+   ],
+   "evidence": [
+    {
+     "work": "black-colossus",
+     "quote": "the asshuri of Nippr, Shumir and Eruk and their sister cities"
+    }
+   ],
+   "note": {
+    "en": "A Shemite city of the asshuri; placed in Shem.",
+    "zh": "闪族阿舒里骑兵的城市；置于闪之地。"
+   }
+  },
+  {
+   "id": "akbatana",
+   "kind": "city",
+   "name": {
+    "en": "Akbatana",
+    "zh": "阿克巴塔纳"
+   },
+   "slice": "ac4000",
+   "point": [
+    12.6,
+    34.2
+   ],
+   "basis": "assumed",
+   "rank": 3,
+   "works": [
+    "black-colossus"
+   ],
+   "evidence": [
+    {
+     "work": "black-colossus",
+     "quote": "I sleep in the palace chamber of Akbatana"
+    }
+   ],
+   "note": {
+    "en": "A city with a palace, named in Black Colossus; placed in Shem by the site.",
+    "zh": "《黑色巨像》中提到的有宫殿的城市；本站置于闪之地。"
+   }
+  },
+  {
+   "id": "asgalun",
+   "kind": "city",
+   "name": {
+    "en": "Asgalun",
+    "zh": "阿斯加伦"
+   },
+   "slice": "ac4000",
+   "point": [
+    1.4,
+    33.4
+   ],
+   "basis": "assumed",
+   "rank": 3,
+   "works": [
+    "jewels-of-gwahlur"
+   ],
+   "evidence": [
+    {
+     "work": "jewels-of-gwahlur",
+     "quote": "he had seen frescoes of identical characteristics on the walls of Asgalun"
+    }
+   ],
+   "note": {
+    "en": "A city whose frescoes Conan remembers; placed on the Shemite coast by the site.",
+    "zh": "柯南记得其壁画的城市；本站置于闪的海岸。"
+   }
+  },
+  {
+   "id": "shushan",
+   "kind": "city",
+   "name": {
+    "en": "Shushan",
+    "zh": "舒山"
+   },
+   "slice": "ac4000",
+   "point": [
+    17.2,
+    31.6
+   ],
+   "basis": "derived",
+   "rank": 3,
+   "works": [
+    "black-colossus",
+    "devil-in-iron",
+    "queen-of-the-black-coast"
+   ],
+   "evidence": [
+    {
+     "work": "black-colossus",
+     "quote": "I will show you an image of what I saw that day by Shushan when the wind blew aside his veil"
+    },
+    {
+     "work": "devil-in-iron",
+     "quote": "The Shemites bowed to his rule as far west as Shushan."
+    },
+    {
+     "work": "queen-of-the-black-coast",
+     "quote": "a sated emperor of Shushan"
+    }
+   ],
+   "note": {
+    "en": "Turan’s rule over the Shemites reaches “as far west as Shushan”: an eastern Shemite city.",
+    "zh": "图兰对闪族的统治“西至舒山”，可见它是东闪的城市。"
+   }
+  },
+  {
+   "id": "zamboula",
+   "kind": "city",
+   "name": {
+    "en": "Zamboula",
+    "zh": "赞布拉"
+   },
+   "slice": "ac4000",
+   "point": [
+    31.0,
+    31.0
+   ],
+   "basis": "derived",
+   "rank": 2,
+   "works": [
+    "shadows-in-zamboula"
+   ],
+   "evidence": [
+    {
+     "work": "shadows-in-zamboula",
+     "quote": "Zamboula was but a small trading town then, lying amidst a ring of oases, and inhabited by descendants of nomads."
+    },
+    {
+     "work": "shadows-in-zamboula",
+     "quote": "The Stygians built it into a city and settled it with their own people, and with Shemite and Kushite slaves."
+    },
+    {
+     "work": "shadows-in-zamboula",
+     "quote": "now for a generation Zamboula had been Turan's westernmost outpost, ruled by a Turanian satrap."
+    }
+   ],
+   "note": {
+    "en": "Turan’s westernmost outpost, a city among oases in the sands of the Kharamun.",
+    "zh": "图兰最西的前哨，位于卡拉蒙沙漠中的绿洲之间。"
+   }
+  },
+  {
+   "id": "aghrapur",
+   "kind": "city",
+   "name": {
+    "en": "Aghrapur",
+    "zh": "阿格拉普尔"
+   },
+   "slice": "ac4000",
+   "point": [
+    44.6,
+    39.1
+   ],
+   "basis": "derived",
+   "rank": 1,
+   "works": [
+    "devil-in-iron",
+    "shadows-in-zamboula"
+   ],
+   "evidence": [
+    {
+     "work": "devil-in-iron",
+     "quote": "In his palace in the great port city of Aghrapur was heaped the plunder of empires."
+    },
+    {
+     "work": "shadows-in-zamboula",
+     "quote": "the king who controlled their destinies dwelt in dark Khemi or gleaming Aghrapur"
+    }
+   ],
+   "note": {
+    "en": "“The great port city” of Turan’s king; Turan lies on the south-western shore of Vilayet.",
+    "zh": "图兰国王的“大港城”；图兰位于维拉耶特海西南岸。"
+   }
+  },
+  {
+   "id": "akif",
+   "kind": "city",
+   "name": {
+    "en": "Akif",
+    "zh": "阿基夫"
+   },
+   "slice": "ac4000",
+   "point": [
+    44.4,
+    44.6
+   ],
+   "basis": "assumed",
+   "rank": 3,
+   "works": [
+    "shadows-in-the-moonlight"
+   ],
+   "evidence": [
+    {
+     "work": "shadows-in-the-moonlight",
+     "quote": "Akif of the purple gardens"
+    }
+   ],
+   "note": {
+    "en": "“Akif of the purple gardens”, seat of a Turanian lord near Vilayet; placed on the western shore.",
+    "zh": "“紫色花园的阿基夫”，维拉耶特海附近一位图兰领主的驻地；置于西岸。"
+   }
+  },
+  {
+   "id": "xapur",
+   "kind": "island",
+   "name": {
+    "en": "Xapur",
+    "zh": "夏普尔"
+   },
+   "slice": "ac4000",
+   "point": [
+    46.8,
+    41.2
+   ],
+   "basis": "assumed",
+   "rank": 3,
+   "works": [
+    "devil-in-iron"
+   ],
+   "evidence": [
+    {
+     "work": "devil-in-iron",
+     "quote": "There is an uninhabited island near the mainland"
+    },
+    {
+     "work": "devil-in-iron",
+     "quote": "Men called it Xapur, the Fortified, because of its ruins, remnants of some prehistoric kingdom"
+    },
+    {
+     "work": "devil-in-iron",
+     "quote": "one among the myriad isles which dotted the great inland sea"
+    }
+   ],
+   "note": {
+    "en": "An uninhabited island in Vilayet “near the mainland”.",
+    "zh": "维拉耶特海中“靠近大陆”的无人岛。"
+   }
+  },
+  {
+   "id": "fort-ghori",
+   "kind": "fort",
+   "name": {
+    "en": "Fort Ghori",
+    "zh": "戈里堡"
+   },
+   "slice": "ac4000",
+   "point": [
+    38.6,
+    48.4
+   ],
+   "basis": "assumed",
+   "rank": 3,
+   "works": [
+    "devil-in-iron"
+   ],
+   "evidence": [
+    {
+     "work": "devil-in-iron",
+     "quote": "at the edge of the steppes by Fort Ghori"
+    },
+    {
+     "work": "devil-in-iron",
+     "quote": "the camp by Fort Ghori, where the Hyrkanian lords had parleyed with the warriors of the steppes"
+    }
+   ],
+   "note": {
+    "en": "A fort at the edge of the steppes where Hyrkanian lords parley with the kozaks.",
+    "zh": "草原边缘的要塞，希尔卡尼亚领主在此与哥萨克谈判。"
+   }
+  },
+  {
+   "id": "ayodhya",
+   "kind": "city",
+   "name": {
+    "en": "Ayodhya",
+    "zh": "阿约提亚"
+   },
+   "slice": "ac4000",
+   "point": [
+    78.0,
+    21.0
+   ],
+   "basis": "assumed",
+   "rank": 1,
+   "works": [
+    "people-of-the-black-circle"
+   ],
+   "evidence": [
+    {
+     "work": "people-of-the-black-circle",
+     "quote": "the wazam of Vendhya, at the royal court of Ayodhya"
+    },
+    {
+     "work": "people-of-the-black-circle",
+     "quote": "I will collect it in your palace at Ayodhya"
+    }
+   ],
+   "note": {
+    "en": "The royal court of Vendhya.",
+    "zh": "文迪亚的王廷所在。"
+   }
+  },
+  {
+   "id": "peshkhauri",
+   "kind": "city",
+   "name": {
+    "en": "Peshkhauri",
+    "zh": "佩什考里"
+   },
+   "slice": "ac4000",
+   "point": [
+    66.6,
+    30.6
+   ],
+   "basis": "derived",
+   "rank": 2,
+   "works": [
+    "people-of-the-black-circle"
+   ],
+   "evidence": [
+    {
+     "work": "people-of-the-black-circle",
+     "quote": "Chunder shan, governor of Peshkhauri"
+    },
+    {
+     "work": "people-of-the-black-circle",
+     "quote": "westward or northward and one crossed the border and was among the Hills"
+    }
+   ],
+   "note": {
+    "en": "A Vendhyan frontier city an hour’s ride from the Hills.",
+    "zh": "文迪亚边境城市，距山地一小时马程。"
+   }
+  },
+  {
+   "id": "zhaibar-pass",
+   "kind": "pass",
+   "name": {
+    "en": "Zhaibar Pass",
+    "zh": "扎伊巴尔山口"
+   },
+   "slice": "ac4000",
+   "point": [
+    65.3,
+    32.0
+   ],
+   "basis": "derived",
+   "rank": 3,
+   "works": [
+    "people-of-the-black-circle"
+   ],
+   "evidence": [
+    {
+     "work": "people-of-the-black-circle",
+     "quote": "It was as if a gigantic knife had cut the Zhaibar out of walls of solid rock"
+    },
+    {
+     "work": "people-of-the-black-circle",
+     "quote": "the road that runs straight to the mouth of the Zhaibar"
+    }
+   ],
+   "note": {
+    "en": "A pass cut through rock, at the end of the road from Peshkhauri.",
+    "zh": "劈开岩壁的山口，在佩什考里大路的尽头。"
+   }
+  },
+  {
+   "id": "ghulistan",
+   "kind": "people-land",
+   "name": {
+    "en": "Ghulistan",
+    "zh": "古利斯坦"
+   },
+   "slice": "ac4000",
+   "point": [
+    64.0,
+    34.0
+   ],
+   "basis": "derived",
+   "rank": 3,
+   "works": [
+    "people-of-the-black-circle"
+   ],
+   "evidence": [
+    {
+     "work": "people-of-the-black-circle",
+     "quote": "hairy tribesmen who haunt the hills of Ghulistan"
+    },
+    {
+     "work": "people-of-the-black-circle",
+     "quote": "I came into Ghulistan to raise a horde and plunder the kingdoms to the south—your own among them."
+    }
+   ],
+   "note": {
+    "en": "Hill country of tribesmen, with Vendhya to the south.",
+    "zh": "山地部落之地，文迪亚在其南。"
+   }
+  },
+  {
+   "id": "afghulistan",
+   "kind": "people-land",
+   "name": {
+    "en": "Afghulistan",
+    "zh": "阿夫古利斯坦"
+   },
+   "slice": "ac4000",
+   "point": [
+    61.8,
+    33.6
+   ],
+   "basis": "derived",
+   "rank": 3,
+   "works": [
+    "people-of-the-black-circle"
+   ],
+   "evidence": [
+    {
+     "work": "people-of-the-black-circle",
+     "quote": "Afghulistan lies a good many miles farther on to the west."
+    },
+    {
+     "work": "people-of-the-black-circle",
+     "quote": "To the villages of Afghulistan"
+    }
+   ],
+   "note": {
+    "en": "The villages of the Afghuli, west of Khurum in the hills.",
+    "zh": "阿夫古利人的村落，在山中库鲁姆以西。"
+   }
+  },
+  {
+   "id": "yimsha",
+   "kind": "mountain",
+   "name": {
+    "en": "Mount Yimsha",
+    "zh": "伊姆沙山"
+   },
+   "slice": "ac4000",
+   "point": [
+    68.6,
+    34.6
+   ],
+   "basis": "assumed",
+   "rank": 2,
+   "works": [
+    "people-of-the-black-circle"
+   ],
+   "evidence": [
+    {
+     "work": "people-of-the-black-circle",
+     "quote": "His enemies were the Black Seers of Mount Yimsha"
+    },
+    {
+     "work": "people-of-the-black-circle",
+     "quote": "The tribes build their villages as far from that mountain as they can"
+    }
+   ],
+   "note": {
+    "en": "Mountain of the Black Seers; the hill tribes avoid it.",
+    "zh": "黑色先知的山；山地部落远远避开它。"
+   }
+  },
+  {
+   "id": "secunderam",
+   "kind": "city",
+   "name": {
+    "en": "Secunderam",
+    "zh": "塞昆德拉姆"
+   },
+   "slice": "ac4000",
+   "point": [
+    57.0,
+    37.0
+   ],
+   "basis": "assumed",
+   "rank": 3,
+   "works": [
+    "people-of-the-black-circle"
+   ],
+   "evidence": [
+    {
+     "work": "people-of-the-black-circle",
+     "quote": "the Turanians have established themselves in Secunderam and other northern cities"
+    },
+    {
+     "work": "people-of-the-black-circle",
+     "quote": "To Khosru Khan, governor of Secunderam"
+    }
+   ],
+   "note": {
+    "en": "A northern city held by the Turanians; placed north-west of the Himelians.",
+    "zh": "被图兰人占据的北方城市；置于希梅利亚山西北。"
+   }
+  },
+  {
+   "id": "fort-tuscelan",
+   "kind": "fort",
+   "name": {
+    "en": "Fort Tuscelan",
+    "zh": "图塞兰堡"
+   },
+   "slice": "ac4000",
+   "point": [
+    -7.4,
+    48.2
+   ],
+   "basis": "derived",
+   "rank": 2,
+   "works": [
+    "beyond-the-black-river"
+   ],
+   "evidence": [
+    {
+     "work": "beyond-the-black-river",
+     "quote": "Fort Tuscelan stood on the eastern bank of Black River"
+    },
+    {
+     "work": "beyond-the-black-river",
+     "quote": "It was nineteen miles to Velitrium"
+    },
+    {
+     "work": "beyond-the-black-river",
+     "quote": "Fort Tuscelan was the last outpost of a civilized world"
+    }
+   ],
+   "note": {
+    "en": "On the eastern bank of Black River, nineteen miles from Velitrium; the miles are converted to degrees on the frame’s sphere.",
+    "zh": "位于黑河东岸，距维利特里乌姆十九英里；英里按本图球面换算为度。"
+   }
+  },
+  {
+   "id": "velitrium",
+   "kind": "town",
+   "name": {
+    "en": "Velitrium",
+    "zh": "维利特里乌姆"
+   },
+   "slice": "ac4000",
+   "point": [
+    -6.99,
+    48.25
+   ],
+   "basis": "derived",
+   "rank": 2,
+   "works": [
+    "beyond-the-black-river"
+   ],
+   "evidence": [
+    {
+     "work": "beyond-the-black-river",
+     "quote": "Velitrium, that raw, turbulent frontier town on the banks of Thunder River"
+    },
+    {
+     "work": "beyond-the-black-river",
+     "quote": "They may cross Thunder River and take Velitrium before the people know what's happened."
+    }
+   ],
+   "note": {
+    "en": "A frontier town on Thunder River, nineteen miles east of Fort Tuscelan.",
+    "zh": "雷河岸边的边境镇，在图塞兰堡以东十九英里。"
+   }
+  },
+  {
+   "id": "gwawela",
+   "kind": "village",
+   "name": {
+    "en": "Gwawela",
+    "zh": "格瓦维拉"
+   },
+   "slice": "ac4000",
+   "point": [
+    -7.6,
+    48.05
+   ],
+   "basis": "derived",
+   "rank": 3,
+   "works": [
+    "beyond-the-black-river"
+   ],
+   "evidence": [
+    {
+     "work": "beyond-the-black-river",
+     "quote": "He dwells in Gwawela, the nearest village across the river."
+    },
+    {
+     "work": "beyond-the-black-river",
+     "quote": "remember Gwawela is south of the fort"
+    },
+    {
+     "work": "beyond-the-black-river",
+     "quote": "Zogar Sag's village stood girdled with thick woods."
+    }
+   ],
+   "note": {
+    "en": "The nearest Pictish village across Black River, south of the fort.",
+    "zh": "黑河对岸最近的皮克特村落，在要塞以南。"
+   }
+  },
+  {
+   "id": "conajohara",
+   "kind": "province",
+   "name": {
+    "en": "Conajohara",
+    "zh": "科纳约哈拉"
+   },
+   "slice": "ac4000",
+   "point": [
+    -7.2,
+    48.18
+   ],
+   "basis": "derived",
+   "rank": 2,
+   "works": [
+    "beyond-the-black-river"
+   ],
+   "evidence": [
+    {
+     "work": "beyond-the-black-river",
+     "quote": "Conajohara's just like a spear, with a point nineteen miles wide, thrust into the Pictish wilderness."
+    },
+    {
+     "work": "beyond-the-black-river",
+     "quote": "But the dark-skinned people did not forget that once Conajohara had been theirs."
+    },
+    {
+     "work": "beyond-the-black-river",
+     "quote": "No; Conajohara is lost to Aquilonia."
+    }
+   ],
+   "note": {
+    "en": "A spear-shaped Aquilonian province “nineteen miles wide” thrust into the Pictish wilderness between Thunder River and Black River; lost at the end of the story.",
+    "zh": "楔入皮克特荒野的阿奎罗尼亚行省，“十九英里宽”，夹在雷河与黑河之间；故事结尾失守。"
+   }
+  },
+  {
+   "id": "venarium",
+   "kind": "ruin",
+   "name": {
+    "en": "Venarium",
+    "zh": "维纳留姆"
+   },
+   "slice": "ac4000",
+   "point": [
+    3.6,
+    54.2
+   ],
+   "basis": "derived",
+   "rank": 2,
+   "works": [
+    "beyond-the-black-river"
+   ],
+   "evidence": [
+    {
+     "work": "beyond-the-black-river",
+     "quote": "built a fort-town, Venarium"
+    },
+    {
+     "work": "beyond-the-black-river",
+     "quote": "Venarium was reduced to a mass of charred ruins, as it is to this day."
+    }
+   ],
+   "note": {
+    "en": "A fort-town the Gundermen built in the southern marches of Cimmeria, burned by the Cimmerians.",
+    "zh": "冈德兰人在辛梅里亚南部边地修建的堡镇，被辛梅里亚人焚毁。"
+   }
+  },
+  {
+   "id": "golamira",
+   "kind": "mountain",
+   "name": {
+    "en": "Mount Golamira",
+    "zh": "戈拉米拉山"
+   },
+   "slice": "ac4000",
+   "point": [
+    5.0,
+    48.6
+   ],
+   "basis": "assumed",
+   "rank": 3,
+   "works": [
+    "phoenix-on-the-sword"
+   ],
+   "evidence": [
+    {
+     "work": "phoenix-on-the-sword",
+     "quote": "the black heart of Mount Golamira"
+    }
+   ],
+   "note": {
+    "en": "The mountain where the sage Epemitreus lies; placed in Aquilonia by the site.",
+    "zh": "贤者埃佩米特雷乌斯长眠之山；本站置于阿奎罗尼亚。"
+   }
+  },
+  {
+   "id": "kharamun",
+   "kind": "desert",
+   "name": {
+    "en": "Kharamun",
+    "zh": "卡拉蒙沙漠"
+   },
+   "slice": "ac4000",
+   "point": [
+    30.0,
+    30.2
+   ],
+   "basis": "derived",
+   "rank": 3,
+   "works": [
+    "shadows-in-zamboula"
+   ],
+   "evidence": [
+    {
+     "work": "shadows-in-zamboula",
+     "quote": "as the people of Zamboula have done for all the centuries its towers and minarets have lifted over the sands of the Kharamun."
+    }
+   ],
+   "note": {
+    "en": "The sands over which Zamboula’s towers rise.",
+    "zh": "赞布拉塔楼所矗立的沙漠。"
+   }
+  },
+  {
+   "id": "kosala",
+   "kind": "people-land",
+   "name": {
+    "en": "Kosala",
+    "zh": "科萨拉"
+   },
+   "slice": "ac4000",
+   "point": [
+    83.0,
+    16.0
+   ],
+   "basis": "assumed",
+   "rank": 3,
+   "works": [
+    "red-nails",
+    "shadows-in-zamboula"
+   ],
+   "evidence": [
+    {
+     "work": "red-nails",
+     "quote": "they came from the east, long ago, from Old Kosala"
+    },
+    {
+     "work": "red-nails",
+     "quote": "These people favor the Kosalans."
+    },
+    {
+     "work": "shadows-in-zamboula",
+     "quote": "Thus the sons of Kosala offer sacrifice to Yajur."
+    }
+   ],
+   "note": {
+    "en": "A land of the far south-east named in two stories; placed beyond Vendhya.",
+    "zh": "两篇故事提到的东南远方之地；置于文迪亚以东南。"
+   }
+  },
+  {
+   "id": "tarantia",
+   "kind": "city",
+   "name": {
+    "en": "Tarantia",
+    "zh": "塔兰提亚"
+   },
+   "slice": "ac4000",
+   "point": [
+    3.5,
+    46.5
+   ],
+   "basis": "derived",
+   "rank": 1,
+   "works": [
+    "hour-of-the-dragon"
+   ],
+   "evidence": [
+    {
+     "work": "hour-of-the-dragon",
+     "quote": "show you your capital city"
+    },
+    {
+     "work": "hour-of-the-dragon",
+     "quote": "hidden in a cavern below the temple of Mitra, in Tarantia"
+    },
+    {
+     "work": "hour-of-the-dragon",
+     "quote": "the river which curves to within a mile of the walls of Tarantia"
+    }
+   ],
+   "note": {
+    "en": "Aquilonia’s capital in The Hour of the Dragon; the Khorotas “curves to within a mile of the walls”.",
+    "zh": "《龙之时刻》中阿奎罗尼亚的都城；霍罗塔斯河“弯到离城墙不到一英里处”。"
+   }
+  },
+  {
+   "id": "belverus",
+   "kind": "city",
+   "name": {
+    "en": "Belverus",
+    "zh": "贝尔维鲁斯"
+   },
+   "slice": "ac4000",
+   "point": [
+    12.2,
+    49.6
+   ],
+   "basis": "derived",
+   "rank": 1,
+   "works": [
+    "hour-of-the-dragon"
+   ],
+   "evidence": [
+    {
+     "work": "hour-of-the-dragon",
+     "quote": "Belverus, the capital, was at the same time the largest Nemedian city so near the border."
+    },
+    {
+     "work": "hour-of-the-dragon",
+     "quote": "Gardens and pleasure villas surrounded the walls of Belverus."
+    },
+    {
+     "work": "hour-of-the-dragon",
+     "quote": "I escaped from the devil-haunted pits of Belverus"
+    }
+   ],
+   "note": {
+    "en": "Nemedia’s capital and its largest city “so near the border” with Aquilonia.",
+    "zh": "尼米迪亚的都城，也是“如此靠近边境”的最大城市。"
+   }
+  },
+  {
+   "id": "galparan",
+   "kind": "town",
+   "name": {
+    "en": "Galparan",
+    "zh": "加尔帕兰"
+   },
+   "slice": "ac4000",
+   "point": [
+    9.5,
+    48.7
+   ],
+   "basis": "derived",
+   "rank": 3,
+   "works": [
+    "hour-of-the-dragon"
+   ],
+   "evidence": [
+    {
+     "work": "hour-of-the-dragon",
+     "quote": "Galparan, on the river Shirki"
+    },
+    {
+     "work": "hour-of-the-dragon",
+     "quote": "Tarascus marched with thirty-one thousand men to Galparan"
+    }
+   ],
+   "note": {
+    "en": "A town on the Shirki where the Nemedian army gathered.",
+    "zh": "希尔基河畔的城镇，尼米迪亚大军在此集结。"
+   }
+  },
+  {
+   "id": "tanasul",
+   "kind": "village",
+   "name": {
+    "en": "Tanasul",
+    "zh": "塔纳苏尔"
+   },
+   "slice": "ac4000",
+   "point": [
+    9.0,
+    48.0
+   ],
+   "basis": "derived",
+   "rank": 3,
+   "works": [
+    "hour-of-the-dragon"
+   ],
+   "evidence": [
+    {
+     "work": "hour-of-the-dragon",
+     "quote": "Tanasul, which lay to the south of Galparan"
+    },
+    {
+     "work": "hour-of-the-dragon",
+     "quote": "a small fortified village at the spot where a reef of rocks made a natural bridge across the river"
+    },
+    {
+     "work": "hour-of-the-dragon",
+     "quote": "a small fortified village"
+    }
+   ],
+   "note": {
+    "en": "A small fortified village south of Galparan, where a reef of rocks bridges the Shirki.",
+    "zh": "加尔帕兰以南的设防小村，一道礁石在此横跨希尔基河。"
+   }
+  },
+  {
+   "id": "valley-of-lions",
+   "kind": "other",
+   "name": {
+    "en": "Valley of Lions",
+    "zh": "狮谷"
+   },
+   "slice": "ac4000",
+   "point": [
+    8.55,
+    47.9
+   ],
+   "basis": "derived",
+   "rank": 3,
+   "works": [
+    "hour-of-the-dragon"
+   ],
+   "evidence": [
+    {
+     "work": "hour-of-the-dragon",
+     "quote": "It is shaped like a fan, with steep hills on either side."
+    },
+    {
+     "work": "hour-of-the-dragon",
+     "quote": "which began to rise a few miles beyond the river"
+    },
+    {
+     "work": "hour-of-the-dragon",
+     "quote": "Conan had taken up his position in the Goralian hills"
+    }
+   ],
+   "note": {
+    "en": "A fan-shaped valley in the Goralian hills, which rise a few miles beyond the Shirki.",
+    "zh": "戈拉利亚丘陵中的扇形山谷，丘陵在希尔基河对岸几英里处升起。"
+   }
+  },
+  {
+   "id": "valkia",
+   "kind": "other",
+   "name": {
+    "en": "Valley of the Valkia",
+    "zh": "瓦尔基亚河谷"
+   },
+   "slice": "ac4000",
+   "point": [
+    10.75,
+    49.4
+   ],
+   "basis": "derived",
+   "rank": 3,
+   "works": [
+    "hour-of-the-dragon"
+   ],
+   "evidence": [
+    {
+     "work": "hour-of-the-dragon",
+     "quote": "ten miles west of the boundary line"
+    },
+    {
+     "work": "hour-of-the-dragon",
+     "quote": "in the valley of the Valkia, ten miles west of the boundary line"
+    },
+    {
+     "work": "hour-of-the-dragon",
+     "quote": "Men say King Conan died beneath the stones and dirt when the cliffs crumbled by Valkia"
+    }
+   ],
+   "note": {
+    "en": "“Ten miles west of the boundary line” between Nemedia and Aquilonia (about 0.2° of longitude here).",
+    "zh": "在尼米迪亚与阿奎罗尼亚边界线“以西十英里”（本图约合 0.2 经度）。"
+   }
+  },
+  {
+   "id": "messantia",
+   "kind": "city",
+   "name": {
+    "en": "Messantia",
+    "zh": "梅桑提亚"
+   },
+   "slice": "ac4000",
+   "point": [
+    4.7,
+    38.9
+   ],
+   "basis": "assumed",
+   "rank": 1,
+   "works": [
+    "hour-of-the-dragon"
+   ],
+   "evidence": [
+    {
+     "work": "hour-of-the-dragon",
+     "quote": "the great southern trading city"
+    },
+    {
+     "work": "hour-of-the-dragon",
+     "quote": "No walls surrounded Messantia."
+    },
+    {
+     "work": "hour-of-the-dragon",
+     "quote": "Messantia was the most polyglot of all."
+    }
+   ],
+   "note": {
+    "en": "“The great southern trading city” of Argos; placed at the mouth of the Khorotas on the coast.",
+    "zh": "阿尔戈斯“南方的大商城”；置于海岸的霍罗塔斯河口。"
+   }
+  },
+  {
+   "id": "poitanian-mountains",
+   "kind": "mountain",
+   "name": {
+    "en": "Poitanian mountains",
+    "zh": "普瓦坦山脉"
+   },
+   "slice": "ac4000",
+   "point": [
+    2.0,
+    43.4
+   ],
+   "basis": "derived",
+   "rank": 3,
+   "works": [
+    "hour-of-the-dragon"
+   ],
+   "evidence": [
+    {
+     "work": "hour-of-the-dragon",
+     "quote": "far beyond the Poitanian mountains, a river flowed at last into the blue ocean"
+    },
+    {
+     "work": "hour-of-the-dragon",
+     "quote": "South of the ranges the rich and beautiful plains of Poitain stretched to the river Alimane"
+    }
+   ],
+   "note": {
+    "en": "Ranges in Poitain skirted by the Khorotas; south of them the plains of Poitain run to the Alimane.",
+    "zh": "普瓦坦境内的山脉，霍罗塔斯河绕其而行；山南的普瓦坦平原一直延伸到阿利曼河。"
+   }
+  },
+  {
+   "id": "python",
+   "kind": "ruin",
+   "name": {
+    "en": "Python (Acheron)",
+    "zh": "皮同（阿刻戎）"
+   },
+   "slice": "ac4000",
+   "point": [
+    8.0,
+    45.6
+   ],
+   "basis": "assumed",
+   "rank": 3,
+   "works": [
+    "hour-of-the-dragon"
+   ],
+   "evidence": [
+    {
+     "work": "hour-of-the-dragon",
+     "quote": "You are Xaltotun of Python, in Acheron."
+    },
+    {
+     "work": "hour-of-the-dragon",
+     "quote": "in the great square in Python when the kings returned"
+    },
+    {
+     "work": "hour-of-the-dragon",
+     "quote": "So Acheron ceased to be, and purple-towered Python became a memory of forgotten days."
+    }
+   ],
+   "note": {
+    "en": "Capital of the fallen empire of Acheron, which once ruled Ophir, Corinthia and western Koth; marked as a ruin in the Hyborian west.",
+    "zh": "已覆灭的阿刻戎帝国的都城，阿刻戎曾统治俄斐、科林西亚与科斯西部；标为海伯利亚西部的遗址。"
+   }
+  }
+ ]
+}

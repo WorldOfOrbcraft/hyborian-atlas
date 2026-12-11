@@ -1,0 +1,13 @@
+{
+  "id": "messantia",
+  "summary": { "en": "Messantia is the great southern trading city of Argos, a port with no walls and many nationalities.", "zh": "梅桑提亚是阿尔戈斯（Argos）南方的大型贸易城市，是一座没有城墙、人口来自许多国家的港口。" },
+  "body": {
+    "en": "The texts call Messantia the great southern trading city, and say the sea and its ships guard it, since no walls surround it. Of the cosmopolitan sea-ports of Argos, Messantia is described as the most polyglot.\n\nThe site places it on the coast at the mouth of the Khorotas. That is the site's choice; the texts do not give that location.",
+    "zh": "原文称梅桑提亚是南方的大型贸易城市，由大海与海上船只守卫，城外没有城墙。阿尔戈斯的海港都很国际化，而梅桑提亚被描述为其中语言最杂的一座。\n\n本站把它置于海岸上霍罗塔斯河（Khorotas）的河口，这是本站的选择；原文没有给出该位置。"
+  },
+  "facts": [
+    { "en": "The texts call Messantia the great southern trading city.", "zh": "原文称梅桑提亚为南方的大型贸易城市。", "work": "hour-of-the-dragon", "quote": "the great southern trading city" },
+    { "en": "No walls surround Messantia.", "zh": "梅桑提亚没有城墙环绕。", "work": "hour-of-the-dragon", "quote": "No walls surrounded Messantia." },
+    { "en": "Messantia is the most polyglot of the sea-ports of Argos.", "zh": "梅桑提亚是阿尔戈斯海港中语言最杂的一座。", "work": "hour-of-the-dragon", "quote": "Messantia was the most polyglot of all." }
+  ]
+}

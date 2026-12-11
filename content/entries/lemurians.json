@@ -1,0 +1,31 @@
+{
+  "id": "lemurians",
+  "summary": {
+    "en": "The people of the eastern islands, enslaved on the eastern coast after the Cataclysm, who later return to history as the Hyrkanians.",
+    "zh": "东方诸岛的民族，大灾变后在东岸被奴役，后来以希尔卡尼亚人（Hyrkanians）之名重新进入历史。"
+  },
+  "body": {
+    "en": "The essay says the Lemurians lived on a chain of large islands in the eastern hemisphere. After the Cataclysm, many escaped to the eastern coast of the Thurian Continent, where they were enslaved by the ancient race already living there.\n\nThe essay says the Lemurians later rose against their masters and enter history again as the Hyrkanians. The site places them in the far east, following the essay (derived from the text).",
+    "zh": "随笔说利莫里亚人居住在东半球的一串大岛上。大灾变之后，许多人逃到图里安大陆东岸，被当地原有的古老种族奴役。\n\n随笔说，利莫里亚人后来推翻了主人，并以希尔卡尼亚人（Hyrkanians）之名重新进入历史。本站依随笔（推断自原文）把他们置于极东。"
+  },
+  "facts": [
+    {
+      "en": "The essay describes the Lemurians as the people of a chain of large islands in the eastern hemisphere.",
+      "zh": "随笔说利莫里亚人居住在东半球的一串大岛上。",
+      "work": "hyborian-age",
+      "quote": "the Lemurians, who inhabited a chain of large islands in the eastern hemisphere"
+    },
+    {
+      "en": "The essay says many Lemurians escaped to the eastern coast of the Thurian Continent.",
+      "zh": "随笔说许多利莫里亚人逃到了图里安大陆的东岸。",
+      "work": "hyborian-age",
+      "quote": "Many Lemurians escaped to the eastern coast of the Thurian Continent"
+    },
+    {
+      "en": "The essay says the Lemurians enter history again as the Hyrkanians.",
+      "zh": "随笔说利莫里亚人以希尔卡尼亚人之名重新进入历史。",
+      "work": "hyborian-age",
+      "quote": "Now the Lemurians enter history again as Hyrkanians."
+    }
+  ]
+}

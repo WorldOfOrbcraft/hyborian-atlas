@@ -1,0 +1,277 @@
+{
+  "work": "devil-in-iron",
+  "places": [
+    {
+      "name": "Xapur",
+      "kind": "island",
+      "within": "the great inland sea",
+      "relations": [
+        { "type": "near", "of": "the mainland", "quote": "There is an uninhabited island near the mainland" }
+      ],
+      "facts": [
+        { "quote": "Men called it Xapur, the Fortified, because of its ruins, remnants of some prehistoric kingdom", "about": "Named Xapur, the Fortified, for its ruins of a prehistoric kingdom" },
+        { "quote": "one among the myriad isles which dotted the great inland sea", "about": "One of many isles in the great inland sea" },
+        { "quote": "It has no shoreline but rises sheer out of the sea in cliffs a hundred and fifty feet tall.", "about": "Rises sheer from the sea in cliffs about 150 feet tall, with no shoreline" },
+        { "quote": "a narrow path on the western side that has the appearance of a worn stair", "about": "The only landing place is a narrow path on the western side" }
+      ],
+      "chapter": "Chapter I"
+    },
+    {
+      "name": "Sea of Vilayet",
+      "kind": "sea",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "along the southern shore of the Sea of Vilayet", "about": "The Yuetshi dwell along its southern shore" },
+        { "quote": "His fleets of purple-sailed war galleys had made Vilayet an Hyrkanian lake.", "about": "Turan's fleets had made Vilayet a sea under Hyrkanian control" }
+      ],
+      "chapter": "Chapter I"
+    },
+    {
+      "name": "Khawarizm",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "Jehungir Agha, lord of Khawarizm and keeper of the costal border", "about": "Jehungir is lord of Khawarizm and keeper of the coastal border (spelled costal in text)" },
+        { "quote": "In the glutted slave markets of Aghrapur, Sultanapur, Khawarizm, Shahpur, and Khorusun", "about": "Has a slave market" }
+      ],
+      "chapter": "Chapter II"
+    },
+    {
+      "name": "Aghrapur",
+      "kind": "city",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "In his palace in the great port city of Aghrapur was heaped the plunder of empires.", "about": "Described as a great port city and the palace seat of Yezdigerd" }
+      ],
+      "chapter": "Chapter II"
+    },
+    {
+      "name": "Turan",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "Yezdigerd, king of Turan, was the mightiest monarch in the world.", "about": "Ruled by King Yezdigerd" },
+        { "quote": "Ceaselessly they raided the Turanian frontier", "about": "Has a frontier raided by the kozaks" }
+      ],
+      "chapter": "Chapter II"
+    },
+    {
+      "name": "Zamora",
+      "kind": "people-land",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "The dark-skinned people of Zamora paid him tribute", "about": "Its dark-skinned people paid tribute to Yezdigerd" }
+      ],
+      "chapter": "Chapter II"
+    },
+    {
+      "name": "Koth",
+      "kind": "region",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "as did the eastern provinces of Koth", "about": "Its eastern provinces paid tribute to Yezdigerd" }
+      ],
+      "chapter": "Chapter II"
+    },
+    {
+      "name": "Shushan",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "The Shemites bowed to his rule as far west as Shushan.", "about": "Named as the western extent of Yezdigerd's rule over the Shemites" }
+      ],
+      "chapter": "Chapter II"
+    },
+    {
+      "name": "Stygia",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [
+        { "type": "south-of", "of": "Turan", "quote": "His armies ravaged the borders of Stygia in the south" }
+      ],
+      "facts": [],
+      "chapter": "Chapter II"
+    },
+    {
+      "name": "Hyperboreans",
+      "kind": "people-land",
+      "within": null,
+      "relations": [
+        { "type": "north-of", "of": "Turan", "quote": "the snowy lands of the Hyperboreans in the north" }
+      ],
+      "facts": [],
+      "chapter": "Chapter II"
+    },
+    {
+      "name": "Brythunia",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [
+        { "type": "west-of", "of": "Turan", "quote": "His riders bore torch and sword westward into Brythunia" }
+      ],
+      "facts": [],
+      "chapter": "Chapter II"
+    },
+    {
+      "name": "Ophir",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [
+        { "type": "west-of", "of": "Turan", "quote": "His riders bore torch and sword westward into Brythunia and Ophir and Corinthia" }
+      ],
+      "facts": [],
+      "chapter": "Chapter II"
+    },
+    {
+      "name": "Corinthia",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [
+        { "type": "west-of", "of": "Turan", "quote": "His riders bore torch and sword westward into Brythunia and Ophir and Corinthia" }
+      ],
+      "facts": [],
+      "chapter": "Chapter II"
+    },
+    {
+      "name": "Nemedia",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "even to the borders of Nemedia", "about": "Yezdigerd's riders reached the borders of Nemedia" }
+      ],
+      "chapter": "Chapter II"
+    },
+    {
+      "name": "steppes",
+      "kind": "plain",
+      "within": null,
+      "relations": [
+        { "type": "between", "of": "Sea of Vilayet", "quote": "On the broad steppes between the Sea of Vilayet and the borders of the easternmost Hyborian kingdoms" }
+      ],
+      "facts": [
+        { "quote": "a new race had sprung up in the past half-century", "about": "Home of the kozaks, a new people formed of fugitives" }
+      ],
+      "chapter": "Chapter II"
+    },
+    {
+      "name": "Zaporoska River",
+      "kind": "river",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "Their war camp is at present pitched somewhere on the lower reaches of the Zaporoska River", "about": "The kozak war camp lies somewhere on its lower reaches, a reed wilderness" }
+      ],
+      "chapter": "Chapter II"
+    },
+    {
+      "name": "Fort Ghori",
+      "kind": "fort",
+      "within": null,
+      "relations": [
+        { "type": "borders", "of": "the steppes", "quote": "at the edge of the steppes by Fort Ghori" }
+      ],
+      "facts": [
+        { "quote": "the camp by Fort Ghori, where the Hyrkanian lords had parleyed with the warriors of the steppes", "about": "Site of parleys between the Hyrkanian lords and the kozaks" }
+      ],
+      "chapter": "Chapter II"
+    },
+    {
+      "name": "Sultanapur",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "In the glutted slave markets of Aghrapur, Sultanapur, Khawarizm, Shahpur, and Khorusun", "about": "Has a slave market" }
+      ],
+      "chapter": "Chapter II"
+    },
+    {
+      "name": "Shahpur",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "In the glutted slave markets of Aghrapur, Sultanapur, Khawarizm, Shahpur, and Khorusun", "about": "Has a slave market" }
+      ],
+      "chapter": "Chapter II"
+    },
+    {
+      "name": "Khorusun",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "In the glutted slave markets of Aghrapur, Sultanapur, Khawarizm, Shahpur, and Khorusun", "about": "Has a slave market" }
+      ],
+      "chapter": "Chapter II"
+    },
+    {
+      "name": "Dagonia",
+      "kind": "island",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "came upon a primitive people inhabiting the island of Dagonia", "about": "An island whose primitive people were given culture by the god Khosatral" }
+      ],
+      "chapter": "Chapter V"
+    },
+    {
+      "name": "Dagon",
+      "kind": "city",
+      "within": "Dagonia",
+      "relations": [],
+      "facts": [
+        { "quote": "by his aid they built the city of Dagon", "about": "Built by the people of Dagonia under Khosatral" },
+        { "quote": "the pinnacles of Dagon no longer glimmered through the trees", "about": "Its towers were seen through the trees on Xapur, after Khosatral's death" }
+      ],
+      "chapter": "Chapter V"
+    }
+  ],
+  "peoples": [
+    {
+      "name": "Yuetshi",
+      "facts": [
+        { "quote": "who have dwelt in their rude fishing huts along the southern shore of the Sea of Vilayet", "about": "Fishers living along the southern shore of the Sea of Vilayet" }
+      ]
+    },
+    {
+      "name": "Kozaks",
+      "facts": [
+        { "quote": "They were called kozak, which means wastrel.", "about": "A people of fugitives and deserters on the steppes" }
+      ]
+    },
+    {
+      "name": "Shemites",
+      "facts": [
+        { "quote": "The Shemites bowed to his rule as far west as Shushan.", "about": "Under Yezdigerd's rule" }
+      ]
+    },
+    {
+      "name": "Hyborians",
+      "facts": [
+        { "quote": "lost and forgotten before the conquering Hyborians had ridden southward", "about": "Conquerors who rode southward in the past" }
+      ]
+    },
+    {
+      "name": "Dagonians",
+      "facts": [
+        { "quote": "came upon a primitive people inhabiting the island of Dagonia", "about": "A primitive people on the island of Dagonia, later given culture by Khosatral" }
+      ]
+    },
+    {
+      "name": "Hyrkanian",
+      "facts": [
+        { "quote": "His fleets of purple-sailed war galleys had made Vilayet an Hyrkanian lake.", "about": "Used as an adjective for the lords and prisoners of Turan's side; no separate location given" }
+      ]
+    }
+  ],
+  "notes": "Spellings: Vilayet also appears as Vilyet (Chapter III) and Yuetshi as Yuetishi (Chapter II). Zaporoska is spelled as in the text. 'costal' is the text's spelling. The text does not name 'the great inland sea' as the Sea of Vilayet in the same sentence; it is listed as Xapur's within only as the text's own words, and the identity is not stated. Dagonia is named as an island where Dagon was built, and Dagon's pinnacles are later seen on Xapur; the text does not say outright that Dagonia is Xapur, so that identity is not recorded. Types not stated by the text: Khawarizm, Shushan, Sultanapur, Shahpur, Khorusun are 'other'; Koth is 'region'. Hyrkanian occurs only as an adjective; it is listed under peoples. Jelal Khan's castle (no name, no location), the Abyss (mythic, not a location) and the pavilions and camps (no names) were skipped. Hyperboreans is taken from 'the snowy lands of the Hyperboreans' as a people-land name."
+}

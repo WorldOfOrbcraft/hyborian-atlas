@@ -1,0 +1,12 @@
+{
+  "id": "tanasul",
+  "summary": { "en": "Tanasul is a small fortified village south of Galparan, where a reef of rocks forms a natural bridge over the river.", "zh": "塔纳苏尔是加尔帕兰以南的一座小型设防村落，一道礁石在此形成横跨河流的天然桥梁。" },
+  "body": {
+    "en": "The texts place Tanasul south of Galparan, as a small fortified village where rocks form a natural bridge across the river. The bridge is passable except in the greatest floods.\n\nThe site places it south of Galparan; the placement is derived from the text.",
+    "zh": "原文称塔纳苏尔位于加尔帕兰以南，是一座小型设防村落，所在处礁石形成横跨河流的天然桥梁，除最大洪水时均可通行。\n\n本站将其置于加尔帕兰以南，由原文推导而来。"
+  },
+  "facts": [
+    { "en": "Tanasul lies south of Galparan.", "zh": "塔纳苏尔位于加尔帕兰以南。", "work": "hour-of-the-dragon", "quote": "Tanasul, which lay to the south of Galparan" },
+    { "en": "A reef of rocks forms a natural bridge over the river there.", "zh": "那里有一道礁石形成横跨河流的天然桥梁。", "work": "hour-of-the-dragon", "quote": "a small fortified village at the spot where a reef of rocks made a natural bridge across the river" }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "khoraja",
+  "summary": {
+    "en": "Khoraja is a kingdom that Black Colossus says was carved out of Shemite lands by Kothian adventurers.",
+    "zh": "科拉贾是《黑色巨像》中的王国，据称由科斯冒险者从闪之地夺取而建。"
+  },
+  "body": {
+    "en": "Black Colossus says Khoraja was carved out of Shemite lands by the swords of Kothic adventurers, and that many think it is doomed as an independent state. The story names its armies among those that have marched through the Pass of Shamla.\n\nThe site places Khoraja south of Koth, a position derived from the story. The texts do not give its ruler or capital.",
+    "zh": "《黑色巨像》称科拉贾由科斯冒险者以刀剑从闪之地切取而建，并说许多人认为它作为独立国家注定覆灭。故事还提到，科拉贾的军队曾穿过沙姆拉隘口（Pass of Shamla）。\n\n本站将科拉贾置于科斯以南，该位置由故事推出。原文没有给出其统治者或都城。"
+  },
+  "facts": [
+    {
+      "en": "Black Colossus says Khoraja was carved out of Shemite lands by Kothic adventurers.",
+      "zh": "《黑色巨像》称科拉贾由科斯冒险者从闪之地切取而建。",
+      "work": "black-colossus",
+      "quote": "But in Khoraja, carved out of Shemite lands by the swords of Kothic adventurers, heed was given."
+    },
+    {
+      "en": "A character says many think Khoraja is doomed as an independent state.",
+      "zh": "有人说，许多人认为科拉贾作为独立国家注定覆灭。",
+      "work": "black-colossus",
+      "quote": "Many think Khoraja is doomed as an independent state."
+    },
+    {
+      "en": "The story says armies of Koth, Khoraja, Shem, Turan and Stygia marched through the Pass of Shamla.",
+      "zh": "故事称，科斯、科拉贾、闪之地、图兰与斯提吉亚的军队都曾穿过沙姆拉隘口（Pass of Shamla）。",
+      "work": "black-colossus",
+      "quote": "through which had marched the armies of Koth, Khoraja, Shem, Turan and Stygia"
+    }
+  ]
+}

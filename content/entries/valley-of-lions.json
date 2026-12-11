@@ -1,0 +1,13 @@
+{
+  "id": "valley-of-lions",
+  "summary": { "en": "The Valley of Lions is a fan-shaped valley with steep hills on either side, in the Goralian hills.", "zh": "狮谷是一处扇形山谷，两侧是陡峭的山丘，位于戈拉利亚（Goralian）丘陵之中。" },
+  "body": {
+    "en": "The texts describe the Valley of Lions as fan-shaped, with steep hills on either side. A speaker says an attack would have to march straight up the valley, because the hills cannot be climbed. Conan is said to have taken up a position in the Goralian hills, which begin to rise a few miles beyond the river.\n\nThe site places the valley in those hills; the placement is derived from the text.",
+    "zh": "原文把狮谷描述为扇形，两侧是陡峭的山丘。一位说话人称，进攻必须沿谷正面推进，因为两侧的山丘无法攀越。原文称柯南（Conan）在戈拉利亚丘陵中占据了阵地，那些丘陵在河对岸数英里处开始隆起。\n\n本站将该谷置于这些丘陵之中，由原文推导而来。"
+  },
+  "facts": [
+    { "en": "The valley is described as shaped like a fan with steep hills on either side.", "zh": "山谷被描述为扇形，两侧是陡峭的山丘。", "work": "hour-of-the-dragon", "quote": "It is shaped like a fan, with steep hills on either side." },
+    { "en": "The Goralian hills begin to rise a few miles beyond the river.", "zh": "戈拉利亚（Goralian）丘陵在河对岸数英里处开始隆起。", "work": "hour-of-the-dragon", "quote": "which began to rise a few miles beyond the river" },
+    { "en": "Conan is said to have taken up a position in the Goralian hills.", "zh": "据称柯南（Conan）在戈拉利亚丘陵中占据了阵地。", "work": "hour-of-the-dragon", "quote": "Conan had taken up his position in the Goralian hills" }
+  ]
+}

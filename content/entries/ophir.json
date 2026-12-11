@@ -1,0 +1,37 @@
+{
+  "id": "ophir",
+  "summary": {
+    "en": "Ophir is a southern Hyborian kingdom, south of Nemedia and beyond Argos to the east, ruled by King Amalrus in The Scarlet Citadel.",
+    "zh": "俄斐是南方的海伯利亚王国，位于尼米迪亚以南、阿尔戈斯以东，《猩红城堡》中其国王为阿马鲁斯（Amalrus）。"
+  },
+  "body": {
+    "en": "The essay lists Ophir among the Hyborian kingdoms of the western world. The Hour of the Dragon describes the older kingdoms of Ophir, Corinthia and western Koth as having once been subject to the kings of Acheron.\n\nThe same story places Ophir and Corinthia to the south and south-east. From Poitain, it says, Ophir lies beyond Argos to the east. The Scarlet Citadel describes the grassy meadowlands of Ophir and names King Amalrus of Ophir.\n\nThe site places Ophir south of Nemedia, and east of Argos as seen from Poitain. That placement follows the story's directions; the texts give no exact borders.",
+    "zh": "随笔把俄斐列为西方世界的海伯利亚王国之一。《龙之时刻》把俄斐、科林西亚与西部的科斯称为曾隶属阿刻戎（Acheron）诸王的古老王国。\n\n同一故事把俄斐与科林西亚置于南方与东南；从普瓦坦望去，俄斐在阿尔戈斯以东。《猩红城堡》描写俄斐多草的草原，并提到俄斐国王阿马鲁斯（Amalrus）。\n\n本站把俄斐置于尼米迪亚以南，从普瓦坦望去在阿尔戈斯以东。这一位置依据故事中的方位，原文没有给出确切边界。"
+  },
+  "facts": [
+    {
+      "en": "The essay lists Ophir among the kingdoms that dominate the western world.",
+      "zh": "随笔把俄斐列为主导西方世界的王国之一。",
+      "work": "hyborian-age",
+      "quote": "Koth, Ophir, Argos, Corinthia, and one known as the Border Kingdom—dominate the western world."
+    },
+    {
+      "en": "The Hour of the Dragon says the older kingdoms of Ophir, Corinthia and western Koth had been subject to the kings of Acheron.",
+      "zh": "《龙之时刻》称俄斐、科林西亚与西部科斯这些古老王国曾隶属阿刻戎诸王。",
+      "work": "hour-of-the-dragon",
+      "quote": "The older kingdoms of Ophir, Corinthia and western Koth, which had been subject to the kings of Acheron"
+    },
+    {
+      "en": "From Poitain, The Hour of the Dragon places Ophir beyond Argos to the east.",
+      "zh": "《龙之时刻》从普瓦坦望去，把俄斐置于阿尔戈斯以东。",
+      "work": "hour-of-the-dragon",
+      "quote": "To the east lay Argos and beyond that Ophir"
+    },
+    {
+      "en": "The Scarlet Citadel describes the grassy meadowlands of Ophir.",
+      "zh": "《猩红城堡》描写俄斐多草的草原。",
+      "work": "scarlet-citadel",
+      "quote": "the grassy meadowlands of Ophir"
+    }
+  ]
+}

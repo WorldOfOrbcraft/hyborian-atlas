@@ -1,0 +1,25 @@
+{
+  "id": "shumir",
+  "summary": {
+    "en": "A Shemite city named with Nippr and Eruk among the cities of the asshuri.",
+    "zh": "与尼普尔、埃鲁克一同被列为阿舒里骑兵所在城市的闪族城市。"
+  },
+  "body": {
+    "en": "Shumir is named in Black Colossus among the cities of the asshuri, with Nippr and Eruk and their sister cities. The text does not describe the city itself.\n\nQueen of the Black Coast refers to a character born in ancient Shumir, and another story has a speaker who calls himself a thief of Shumir.\n\nThe site places Shumir in Shem; this is the site's choice, not a statement in the texts.",
+    "zh": "舒米尔在《黑色巨像》中与尼普尔、埃鲁克及其姊妹城市一同被列为阿舒里骑兵的所在城市。原文没有描写该城本身。\n\n《黑海岸女王》提到一名人物出生于古老的舒米尔，另一篇故事中有一名说话者自称是舒米尔的窃贼。\n\n本站将舒米尔置于闪之地；这是本站的选择，并非原文所述。"
+  },
+  "facts": [
+    {
+      "en": "Shumir is named among the cities of the asshuri, with Nippr and Eruk.",
+      "zh": "舒米尔与尼普尔、埃鲁克一同被列为阿舒里骑兵的城市。",
+      "work": "black-colossus",
+      "quote": "the asshuri of Nippr, Shumir and Eruk and their sister cities"
+    },
+    {
+      "en": "A character in Queen of the Black Coast was born in ancient Shumir.",
+      "zh": "《黑海岸女王》中的一名人物出生于古老的舒米尔。",
+      "work": "queen-of-the-black-coast",
+      "quote": "he was born in ancient Shumir"
+    }
+  ]
+}

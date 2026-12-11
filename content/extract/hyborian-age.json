@@ -1,0 +1,471 @@
+{
+  "work": "hyborian-age",
+  "periods": [
+    {
+      "label": "Of that epoch known by the Nemedian chroniclers as the Pre-Cataclysmic Age",
+      "quote": "Known history begins with the waning of the Pre-Cataclysmic civilization, dominated by the kingdoms of Kamelia, Valusia, Verulia, Grondar, Thule and Commoria.",
+      "places": ["Thurian Continent", "small continent of the Atlanteans", "Pictish Islands", "Lemurian Islands", "Kamelia", "Valusia", "Verulia", "Grondar", "Thule", "Commoria"]
+    },
+    {
+      "label": "Then the Cataclysm rocked the world.",
+      "quote": "Atlantis and Lemuria sank, and the Pictish Islands were heaved up to form the mountain peaks of a new continent.",
+      "places": ["Atlantis", "Lemuria", "Pictish Islands", "Thurian Continent", "Valusia"]
+    },
+    {
+      "label": "Five hundred years after the Cataclysm",
+      "quote": "Five hundred years after the Cataclysm the barbaric kingdoms have vanished.",
+      "places": ["Thurian Continent"]
+    },
+    {
+      "label": "A thousand years after the lesser cataclysm",
+      "quote": "A thousand years after the lesser cataclysm, the western world is seen to be a wild country of jungles and lakes and torrential rivers.",
+      "places": ["Stygia"]
+    },
+    {
+      "label": "Fifteen hundred years in the north country",
+      "quote": "Fifteen hundred years in the north country have made them a tall, tawny-haired, grey-eyed race, vigorous and warlike, and already exhibting a well-defined artistry and poetism of nature.",
+      "places": []
+    },
+    {
+      "label": "Look at the world five hundred years later.",
+      "quote": "Look at the world five hundred years later.",
+      "places": ["Stygia", "Zingg", "Hyperborea"]
+    },
+    {
+      "label": "The tale of the next thousand years",
+      "quote": "The tale of the next thousand years is the tale of the rise of the Hyborians, whose warlike tribes dominate the western world.",
+      "places": ["Koth", "Lands of Shem", "Hyperborea", "Zamora", "Zingara", "Zingg"]
+    },
+    {
+      "label": "Five hundred years later the kingdoms of the world are clearly defined",
+      "quote": "Five hundred years later the kingdoms of the world are clearly defined.",
+      "places": ["Aquilonia", "Nemedia", "Brythunia", "Hyperborea", "Koth", "Ophir", "Argos", "Corinthia", "Border Kingdom", "Zamora", "Zingara", "Stygia", "Lands of Shem", "Nile"]
+    },
+    {
+      "label": "Another five centuries",
+      "quote": "Another five centuries and the Hybori peoples are the possessors of a civilization so virile that contact with it virtually snatched out of the wallow of savagery such tribes as it touched.",
+      "places": ["Aquilonia", "Gunderland", "Nordheim", "Asgard", "Vanaheim", "Hyperborea", "Vilayet", "Turan", "Zamora", "Koth", "Poitain", "Stygia", "Amazons", "Kushites", "Atlaians", "Zimbabwe", "Bossonian marches", "Pictish wilderness", "Zingara"]
+    }
+  ],
+  "places": [
+    {
+      "name": "Kamelia",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [],
+      "facts": [{ "quote": "Known history begins with the waning of the Pre-Cataclysmic civilization, dominated by the kingdoms of Kamelia, Valusia, Verulia, Grondar, Thule and Commoria.", "about": "One of the kingdoms dominating the pre-Cataclysmic civilization as it waned" }],
+      "chapter": null
+    },
+    {
+      "name": "Valusia",
+      "kind": "kingdom",
+      "within": "Thurian Continent",
+      "relations": [],
+      "facts": [
+        { "quote": "Valusia was the western-most kingdom of the Thurian Continent; Grondar the eastern-most.", "about": "The western-most kingdom of the Thurian Continent" },
+        { "quote": "a great colony of them, settled among the mountains of Valusia's southern frontier, to serve as a buffer against foreign invasion, was untouched.", "about": "A Pictish colony on Valusia's southern frontier survived the Cataclysm" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Verulia",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [],
+      "facts": [{ "quote": "Known history begins with the waning of the Pre-Cataclysmic civilization, dominated by the kingdoms of Kamelia, Valusia, Verulia, Grondar, Thule and Commoria.", "about": "One of the kingdoms dominating the pre-Cataclysmic civilization as it waned" }],
+      "chapter": null
+    },
+    {
+      "name": "Grondar",
+      "kind": "kingdom",
+      "within": "Thurian Continent",
+      "relations": [],
+      "facts": [
+        { "quote": "Valusia was the western-most kingdom of the Thurian Continent; Grondar the eastern-most.", "about": "The eastern-most kingdom of the Thurian Continent" },
+        { "quote": "East of Grondar, whose people were less highly cultured than those of their kindred kingdoms, stretched a wild and barren expanse of deserts.", "about": "Its people were less highly cultured than those of kindred kingdoms; a wild desert lay east of it" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Thule",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [],
+      "facts": [{ "quote": "Known history begins with the waning of the Pre-Cataclysmic civilization, dominated by the kingdoms of Kamelia, Valusia, Verulia, Grondar, Thule and Commoria.", "about": "One of the kingdoms dominating the pre-Cataclysmic civilization as it waned" }],
+      "chapter": null
+    },
+    {
+      "name": "Commoria",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [],
+      "facts": [{ "quote": "Of the bickerings of the kingdoms, and the wars between Valusia and Commoria, as well as the conquests by which the Atlanteans founded a kingdom on the mainland, there were more legends than accurate history.", "about": "Fought wars with Valusia in the pre-Cataclysmic period" }],
+      "chapter": null
+    },
+    {
+      "name": "Thurian Continent",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "facts": [{ "quote": "Valusia was the western-most kingdom of the Thurian Continent; Grondar the eastern-most.", "about": "The continent whose kingdoms ran from Valusia in the west to Grondar in the east" }],
+      "chapter": null
+    },
+    {
+      "name": "small continent of the Atlanteans",
+      "kind": "other",
+      "within": null,
+      "relations": [
+        { "type": "between", "of": "the Pictish Islands and the Thurian Continent", "quote": "the Atlanteans, who dwelt on a small continent between the Pictish Islands and the main, or Thurian Continent" }
+      ],
+      "facts": [{ "quote": "the Atlanteans, who dwelt on a small continent between the Pictish Islands and the main, or Thurian Continent", "about": "Home of the Atlanteans before the Cataclysm" }],
+      "chapter": null
+    },
+    {
+      "name": "Atlantis",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "facts": [{ "quote": "Atlantis and Lemuria sank, and the Pictish Islands were heaved up to form the mountain peaks of a new continent.", "about": "Sank in the Cataclysm" }],
+      "chapter": null,
+      "notes": "The text does not state whether Atlantis is the same land as the small continent of the Atlanteans; kept as separate entries."
+    },
+    {
+      "name": "Lemuria",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "facts": [{ "quote": "Atlantis and Lemuria sank, and the Pictish Islands were heaved up to form the mountain peaks of a new continent.", "about": "Sank in the Cataclysm" }],
+      "chapter": null,
+      "notes": "Named as a sunk land; the text does not describe its location beyond the Lemurian Islands entry."
+    },
+    {
+      "name": "Pictish Islands",
+      "kind": "island",
+      "within": null,
+      "relations": [
+        { "type": "on-sea", "of": "the western ocean", "quote": "The barbarians of that age were the Picts, who lived on islands far out on the western ocean" }
+      ],
+      "facts": [
+        { "quote": "The inhabitants of the Pictish Islands were destroyed, but a great colony of them, settled among the mountains of Valusia's southern frontier", "about": "Their inhabitants were destroyed in the Cataclysm, but a colony on Valusia's southern frontier survived" },
+        { "quote": "Atlantis and Lemuria sank, and the Pictish Islands were heaved up to form the mountain peaks of a new continent.", "about": "Heaved up in the Cataclysm to form mountain peaks of a new continent" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Lemurian Islands",
+      "kind": "island",
+      "within": null,
+      "relations": [],
+      "facts": [{ "quote": "the Lemurians, who inhabited a chain of large islands in the eastern hemisphere", "about": "A chain of large islands in the eastern hemisphere, home of the Lemurians" }],
+      "chapter": null,
+      "notes": "The text places a shadowy, nameless continent somewhere east of the Lemurian Islands; that continent is unnamed and not listed."
+    },
+    {
+      "name": "Stygia",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [
+        { "type": "south-of", "of": "the Hyborian kingdoms", "quote": "Far to the south sleeps Stygia, untouched by foreign invasion" }
+      ],
+      "facts": [
+        { "quote": "The newer kingdom is called Stygia, and remnants of the older nation seemed to have survived, and even been worshipped, after the race as a whole had been destroyed.", "about": "A kingdom founded by survivors of a pre-human civilization's conquerors, replacing the older one in the south" },
+        { "quote": "South of Stygia are the vast black kingdoms of the Amazons, the Kushites, the Atlaians, and the hybrid empire of Zimbabwe.", "about": "The kingdoms lying south of Stygia" }
+      ],
+      "chapter": null,
+      "notes": "The south-of relation's reference point is the Hyborian kingdoms as the essay's frame, not a stated border."
+    },
+    {
+      "name": "Nile",
+      "kind": "river",
+      "within": null,
+      "relations": [
+        { "type": "across", "of": "Shem", "quote": "which flowing north from the shadowy hinterlands, turns almost at right angles and flows almost due west through the pastoral meadowlands of Shem" },
+        { "type": "flows-into", "of": "the great sea", "quote": "to empty into the great sea" }
+      ],
+      "facts": [{ "quote": "the great river Styx, Nilus, or Nile, which flowing north from the shadowy hinterlands", "about": "The great river also called Styx and Nilus, rising in the shadowy hinterlands" }],
+      "chapter": null,
+      "notes": "The text gives the river as 'the great river Styx, Nilus, or Nile'; the entry uses Nile, and Styx and Nilus are alternative spellings. The river's source is not stated beyond 'the shadowy hinterlands'."
+    },
+    {
+      "name": "Lands of Shem",
+      "kind": "people-land",
+      "within": null,
+      "relations": [],
+      "facts": [{ "quote": "but the peoples of Shem have exchanged the Stygian yoke for the less galling one of Koth.", "about": "Their peoples exchanged Stygian rule for that of Koth" }],
+      "chapter": null,
+      "notes": "Also called 'the pastoral meadowlands of Shem' in the text."
+    },
+    {
+      "name": "Koth",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [
+        { "type": "borders", "of": "Lands of Shem", "quote": "the Hyborians have founded the kingdom of Koth, on the borders of those pastoral countries known as the Lands of Shem" }
+      ],
+      "facts": [{ "quote": "To the south the Hyborians have founded the kingdom of Koth", "about": "A Hyborian kingdom founded to the south" }],
+      "chapter": null
+    },
+    {
+      "name": "Hyperborea",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "The ancient kingdom of Hyperborea is overthrown by one of these northern tribes, which, however, retains the old name.", "about": "Overthrown by a northern tribe that kept the name Hyperborea" },
+        { "quote": "the rude and barbaric kingdom of Hyperborea, which had its beginning in a crude fortress of boulders heaped to repel tribal attack", "about": "The first Hyborian kingdom, begun as a stone fortress of boulders" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Zamora",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [
+        { "type": "southeast-of", "of": "Hyperborea", "quote": "Southeast of Hyperborea a kingdom of the Zhemri has come into being, under the name of Zamora." },
+        { "type": "east-of", "of": "the Hyborian kingdoms", "quote": "Zamora lies to the east, and Zingara to the southwest of these kingdoms" }
+      ],
+      "facts": [{ "quote": "The eastern Brythunians have internarried with the dark-skinned Zamorians", "about": "Its dark-skinned people intermarried with the eastern Brythunians" }],
+      "chapter": null
+    },
+    {
+      "name": "Zingara",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [
+        { "type": "southwest-of", "of": "the Hyborian kingdoms", "quote": "Zamora lies to the east, and Zingara to the southwest of these kingdoms" }
+      ],
+      "facts": [{ "quote": "from these mingled elements came the kingdom of Zingara.", "about": "Arose from a mixed people descended from Picts of the Zingg valley and Hybori" }],
+      "chapter": null
+    },
+    {
+      "name": "Zingg",
+      "kind": "region",
+      "within": null,
+      "relations": [
+        { "type": "near", "of": "the Picts", "quote": "Next to the Picts, in the broad valley of Zingg, protected by great mountains" }
+      ],
+      "facts": [
+        { "quote": "a nameless band of primitives, tentatively classified as akin to the Shemites, has evolved an advanced agricultural system and existence.", "about": "A valley where a nameless band of primitives developed advanced agriculture" },
+        { "quote": "a tribe of Picts have invaded the fertile valley of Zingg,", "about": "Invaded by Picts, who conquered the agricultural people there" }
+      ],
+      "chapter": null,
+      "notes": "Described as a broad valley protected by great mountains; the text does not name those mountains."
+    },
+    {
+      "name": "Aquilonia",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "The most powerful kingdom is Aquilonia, but others vie with it in strength and splendor.", "about": "The most powerful Hyborian kingdom in Conan's time" },
+        { "quote": "North of Aquilonia, the westernmost Hyborian kingdom, are the Cimmerians", "about": "The westernmost Hyborian kingdom" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Nemedia",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [],
+      "facts": [{ "quote": "The kingdoms of the Hyborians—Aquilonia, Nemedia, Brythunia, Hyperborea,", "about": "Listed among the Hyborian kingdoms that dominate the western world" }],
+      "chapter": null
+    },
+    {
+      "name": "Brythunia",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [],
+      "facts": [{ "quote": "The eastern Brythunians have internarried with the dark-skinned Zamorians", "about": "Its eastern people intermarried with the Zamorians" }],
+      "chapter": null,
+      "notes": "Spelled 'Brythunia' and 'Brythunians' as in the text."
+    },
+    {
+      "name": "Ophir",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [],
+      "facts": [{ "quote": "Koth, Ophir, Argos, Corinthia, and one known as the Border Kingdom—dominate the western world.", "about": "Listed among the Hyborian kingdoms that dominate the western world" }],
+      "chapter": null
+    },
+    {
+      "name": "Argos",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [],
+      "facts": [{ "quote": "and to a lesser extent, of Argos, while in the case of the latter, admixture with the Zingarans has been more extensive than with the Shemites.", "about": "Its people show Shemitish and Stygian admixture, with more Zingaran admixture than Shemite" }],
+      "chapter": null
+    },
+    {
+      "name": "Corinthia",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [],
+      "facts": [{ "quote": "Koth, Ophir, Argos, Corinthia, and one known as the Border Kingdom—dominate the western world.", "about": "Listed among the Hyborian kingdoms that dominate the western world" }],
+      "chapter": null
+    },
+    {
+      "name": "Border Kingdom",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [
+        { "type": "north-of", "of": "Bossonian marches", "quote": "Their marches extend from the Border kingdom in the north to Zingara in the southwest" }
+      ],
+      "facts": [{ "quote": "Koth, Ophir, Argos, Corinthia, and one known as the Border Kingdom—dominate the western world.", "about": "Listed among the Hyborian kingdoms that dominate the western world" }],
+      "chapter": null,
+      "notes": "The Bossonian marches' northern end is described as extending from the Border kingdom; the relation is read from that sentence."
+    },
+    {
+      "name": "Nordheim",
+      "kind": "region",
+      "within": null,
+      "relations": [],
+      "facts": [{ "quote": "Their country is called Nordheim, and they are divided into the red-haired Vanir of Vanaheim, and the yellow-haired Aesir of Asgard.", "about": "The country of the golden-haired northern barbarians" }],
+      "chapter": null
+    },
+    {
+      "name": "Vanaheim",
+      "kind": "people-land",
+      "within": null,
+      "relations": [],
+      "facts": [{ "quote": "the red-haired Vanir of Vanaheim", "about": "Home of the red-haired Vanir" }],
+      "chapter": null
+    },
+    {
+      "name": "Asgard",
+      "kind": "people-land",
+      "within": null,
+      "relations": [],
+      "facts": [{ "quote": "the yellow-haired Aesir of Asgard", "about": "Home of the yellow-haired Aesir" }],
+      "chapter": null
+    },
+    {
+      "name": "Gunderland",
+      "kind": "province",
+      "within": "Aquilonia",
+      "relations": [],
+      "facts": [
+        { "quote": "the nearest to the ancient rootstock are the Gundermen of Gunderland, a northern province of Aquilonia.", "about": "A northern province of Aquilonia whose Gundermen are closest to the ancient Hyborian stock" },
+        { "quote": "Only in the province of Gunderland, where the people keep no slaves, is the pure Hyborian stock found unblemished.", "about": "Its people keep no slaves and keep the pure Hyborian stock" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Poitain",
+      "kind": "province",
+      "within": "Aquilonia",
+      "relations": [],
+      "facts": [{ "quote": "black hair and brown eyes are the dominant type in Poitain, the southern-most province.", "about": "The southern-most province, where black hair and brown eyes are dominant" }],
+      "chapter": null,
+      "notes": "Named in the text as a province of Aquilonia, the southern-most one; the text's 'within' link is read from the surrounding Aquilonian passage."
+    },
+    {
+      "name": "Bossonian marches",
+      "kind": "region",
+      "within": "Aquilonia",
+      "relations": [
+        { "type": "between", "of": "Aquilonia and the Pictish wilderness", "quote": "Between Aquilonia and the Pictish wilderness" }
+      ],
+      "facts": [
+        { "quote": "They live mainly by agriculture, in large walled villages, and are part of the Aquilonian kingdom.", "about": "Bossonians farm in large walled villages and belong to Aquilonia" },
+        { "quote": "forming a bulwark for Aquilonia against both the Cimmerians and the Picts.", "about": "A defensive bulwark for Aquilonia against the Cimmerians and Picts" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Pictish wilderness",
+      "kind": "region",
+      "within": null,
+      "relations": [
+        { "type": "west-of", "of": "Aquilonia", "quote": "who dwell in the wilderness west of Aquilonia" }
+      ],
+      "facts": [{ "quote": "Between Aquilonia and the Pictish wilderness", "about": "The wild country lying beyond the Bossonian marches" }],
+      "chapter": null
+    },
+    {
+      "name": "Turan",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [
+        { "type": "on-sea", "of": "Vilayet", "quote": "establishes the kingdom of Turan on the southwestern shore" }
+      ],
+      "facts": [{ "quote": "a tribe skirts the southern end of the great inland sea—Vilayet—and establishes the kingdom of Turan on the southwestern shore.", "about": "Established by Hyrkanians on the southwestern shore of Vilayet" }],
+      "chapter": null
+    },
+    {
+      "name": "Vilayet",
+      "kind": "sea",
+      "within": null,
+      "relations": [],
+      "facts": [{ "quote": "a tribe skirts the southern end of the great inland sea—Vilayet—and establishes the kingdom of Turan on the southwestern shore.", "about": "A great inland sea whose southern end Hyrkanians skirted" }],
+      "chapter": null,
+      "notes": "Described as 'the great inland sea'; the text gives no further size or shape."
+    },
+    {
+      "name": "Amazons",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [
+        { "type": "south-of", "of": "Stygia", "quote": "South of Stygia are the vast black kingdoms of the Amazons, the Kushites, the Atlaians, and the hybrid empire of Zimbabwe." }
+      ],
+      "facts": [{ "quote": "South of Stygia are the vast black kingdoms of the Amazons, the Kushites, the Atlaians, and the hybrid empire of Zimbabwe.", "about": "One of the vast black kingdoms south of Stygia" }],
+      "chapter": null
+    },
+    {
+      "name": "Kushites",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [
+        { "type": "south-of", "of": "Stygia", "quote": "South of Stygia are the vast black kingdoms of the Amazons, the Kushites, the Atlaians, and the hybrid empire of Zimbabwe." }
+      ],
+      "facts": [{ "quote": "South of Stygia are the vast black kingdoms of the Amazons, the Kushites, the Atlaians, and the hybrid empire of Zimbabwe.", "about": "One of the vast black kingdoms south of Stygia" }],
+      "chapter": null
+    },
+    {
+      "name": "Atlaians",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [
+        { "type": "south-of", "of": "Stygia", "quote": "South of Stygia are the vast black kingdoms of the Amazons, the Kushites, the Atlaians, and the hybrid empire of Zimbabwe." }
+      ],
+      "facts": [{ "quote": "South of Stygia are the vast black kingdoms of the Amazons, the Kushites, the Atlaians, and the hybrid empire of Zimbabwe.", "about": "One of the vast black kingdoms south of Stygia" }],
+      "chapter": null,
+      "notes": "Spelling as in the text ('Atlaians')."
+    },
+    {
+      "name": "Zimbabwe",
+      "kind": "other",
+      "within": null,
+      "relations": [
+        { "type": "south-of", "of": "Stygia", "quote": "South of Stygia are the vast black kingdoms of the Amazons, the Kushites, the Atlaians, and the hybrid empire of Zimbabwe." }
+      ],
+      "facts": [{ "quote": "South of Stygia are the vast black kingdoms of the Amazons, the Kushites, the Atlaians, and the hybrid empire of Zimbabwe.", "about": "A hybrid empire south of Stygia" }],
+      "chapter": null,
+      "notes": "Called an empire in the text; 'other' is used because no listed kind fits."
+    },
+    {
+      "name": "Cimmerians",
+      "kind": "people-land",
+      "within": null,
+      "relations": [
+        { "type": "north-of", "of": "Aquilonia", "quote": "North of Aquilonia, the westernmost Hyborian kingdom, are the Cimmerians" }
+      ],
+      "facts": [{ "quote": "North of Aquilonia, the westernmost Hyborian kingdom, are the Cimmerians, ferocious savages, untamed by the invaders", "about": "Savages north of Aquilonia, descended from the Atlanteans" }],
+      "chapter": null,
+      "notes": "The text gives a people, not a stated land; the people-land entry is used for the Cimmerians' location north of Aquilonia."
+    }
+  ],
+  "peoples": [
+    { "name": "Hyborians", "facts": [{ "quote": "These people are called Hyborians, or Hybori; their god was Bori", "about": "Tribes of the north, named after their god Bori" }] },
+    { "name": "Picts", "facts": [{ "quote": "The Picts had the advantage of numbers and unity, whereas the Atlanteans had fallen into loosely knit clans.", "about": "Had numbers and unity over the Atlanteans in the west" }] },
+    { "name": "Atlanteans", "facts": [{ "quote": "the Atlanteans, who dwelt on a small continent between the Pictish Islands and the main, or Thurian Continent", "about": "Dwelt on a small continent between the Pictish Islands and the Thurian Continent" }] },
+    { "name": "Lemurians", "facts": [{ "quote": "Far to the east, the Lemurians, levelled almost to a bestial plane themselves by the brutishness of the slavery, have risen and destroyed their masters.", "about": "Rose against their masters in the far east" }] },
+    { "name": "Zhemri", "facts": [{ "quote": "To the southeast the descendants of the Zhemri", "about": "Descendants of the Zhemri lived to the southeast" }] },
+    { "name": "Cimmerians", "facts": [{ "quote": "North of Aquilonia, the westernmost Hyborian kingdom, are the Cimmerians, ferocious savages, untamed by the invaders", "about": "Ferocious savages north of Aquilonia" }] },
+    { "name": "Shemites", "facts": [{ "quote": "The Shemites are generally of medium height", "about": "Typically of medium height in the Shem lands" }] },
+    { "name": "Stygians", "facts": [{ "quote": "The lower classes arc a down-trodden, mongrel horde, a mixture of neggroid, Stygian, Shemitish, even Hyborian bloods.", "about": "Lower classes of mixed blood" }] },
+    { "name": "Hyrkanians", "facts": [{ "quote": "The Hyrkanians are dark and generally tall and slender", "about": "Dark, generally tall and slender; westward drifters from the Lemurians" }] },
+    { "name": "Bossonians", "facts": [{ "quote": "The Bossonians are of medium height and complexion, their eyes brown or grey, and they are mesocephalic.", "about": "Descended from an aboriginal race conquered by Hyborians" }] },
+    { "name": "Sons of Shem", "facts": [{ "quote": "On its eastern borders wander clans of nomadic savages, already known as the Sons of Shem.", "about": "Nomadic clans on the eastern borders of Stygia" }] }
+  ],
+  "notes": "The text has no chapters, so 'chapter' is null. Quotes are copied from the file; some original typos are preserved in quotes (e.g. 'arc', 'exhibting'). 'Hyperborea' is used as in the text. The 'periods' list keys on the essay's time markers; passages without a marker are assigned to the nearest preceding period. The essay's 'Cataclyam' typo is not quoted. The 'Nilus' and 'Styx' names are alternative spellings of the Nile. Zingara's and Zamora's south/east relations use 'the Hyborian kingdoms' as the reference point, as the essay does, not a stated border."
+}

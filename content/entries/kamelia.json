@@ -1,0 +1,19 @@
+{
+  "id": "kamelia",
+  "summary": {
+    "en": "One of the six kingdoms the essay names as dominant before the Cataclysm; the essay does not place it.",
+    "zh": "随笔列为灾变前主导王国的六国之一；随笔未说明其位置。"
+  },
+  "body": {
+    "en": "The essay names Kamelia among the kingdoms that dominated the pre-Cataclysmic civilization, but it does not say where Kamelia lay. The site places it north-east of Valusia. That is the site's choice, not something the texts state.",
+    "zh": "随笔在列举灾变前主导文明的王国时提到卡梅利亚（Kamelia），但未说明其位置。本站把它置于瓦卢西亚东北，这是本站的选择，并非原文所述。"
+  },
+  "facts": [
+    {
+      "en": "The essay names Kamelia among the six kingdoms that dominated the pre-Cataclysmic world.",
+      "zh": "随笔把卡梅利亚列入灾变前主导世界的六个王国。",
+      "work": "hyborian-age",
+      "quote": "dominated by the kingdoms of Kamelia, Valusia, Verulia, Grondar, Thule and Commoria"
+    }
+  ]
+}

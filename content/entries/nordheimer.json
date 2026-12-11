@@ -1,0 +1,37 @@
+{
+  "id": "nordheimer",
+  "summary": {
+    "en": "The Nordheimer are the golden-haired barbarians of the far north, divided into the Vanir of Vanaheim and the Aesir of Asgard.",
+    "zh": "诺德海姆人是极北的金发蛮族，分为瓦纳海姆的瓦尼尔人与阿斯加德的埃西尔人。"
+  },
+  "body": {
+    "en": "The essay says the blond savages of the far north grew in power and numbers. In the north they drove the remaining Hyborian tribes out of the snow countries, except the ancient kingdom of Hyperborea, which resisted them.\n\nThe essay says their country is called Nordheim, and that they are divided into the red-haired Vanir of Vanaheim and the yellow-haired Aesir of Asgard. It describes the people of Nordheim as having white skins, blue eyes and golden hair.\n\nThe site places them in the far north. The essay already gives the two divisions, so the placement follows its northern direction. The texts do not give a more precise location or any ruler.",
+    "zh": "随笔说，极北的金发野蛮人势力与人口日益增长。在北方，他们把其余的海伯利亚部族逐出了雪地，只有古老的许珀耳玻瑞亚仍在抵抗。\n\n随笔称他们的国家名为诺德海姆，人口分为红发的瓦尼尔人（Vanir）（居于瓦纳海姆）与黄发的埃西尔人（Aesir）（居于阿斯加德）。随笔描述诺德海姆人皮肤白皙、眼睛蓝色、头发金色。\n\n本站把他们置于极北。随笔已经给出两个分支，所以本站的位置遵循其北方方位。原文没有给出更精确的位置或统治者。"
+  },
+  "facts": [
+    {
+      "en": "The essay says the blond savages of the far north grew in power and numbers.",
+      "zh": "随笔说极北的金发野蛮人势力与人口日益增长。",
+      "work": "hyborian-age",
+      "quote": "The blond savages of the far north have grown in power and numbers"
+    },
+    {
+      "en": "The essay says the golden-haired northern barbarians drove the remaining Hyborian tribes out of the snow countries.",
+      "zh": "随笔说北方的金发蛮族把其余海伯利亚部族逐出了雪地。",
+      "work": "hyborian-age",
+      "quote": "In the north, golden-haired, blue-eyed barbarians, descendents of the blond arctic savages, have driven the remaining Hyborian tribes out of the snow countries"
+    },
+    {
+      "en": "The essay says the people of Nordheim have white skins, blue eyes and golden hair.",
+      "zh": "随笔说诺德海姆人皮肤白皙、眼睛蓝色、头发金色。",
+      "work": "hyborian-age",
+      "quote": "The people of Nordheim are of similar build, but with white skins, blue eyes and golden hair."
+    },
+    {
+      "en": "The essay says their country is called Nordheim and is divided into the Vanir of Vanaheim and the Aesir of Asgard.",
+      "zh": "随笔称其国名为诺德海姆，并分为瓦纳海姆的瓦尼尔人与阿斯加德的埃西尔人。",
+      "work": "hyborian-age",
+      "quote": "Their country is called Nordheim, and they are divided into the red-haired Vanir of Vanaheim, and the yellow-haired Aesir of Asgard."
+    }
+  ]
+}

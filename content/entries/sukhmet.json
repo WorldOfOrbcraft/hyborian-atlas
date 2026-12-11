@@ -1,0 +1,25 @@
+{
+  "id": "sukhmet",
+  "summary": {
+    "en": "Sukhmet is a border town on the grasslands, where mercenaries guard the Stygian frontier against raids from Darfar in Red Nails.",
+    "zh": "苏赫梅特是草原上的边境小镇，雇佣兵在此守卫斯提吉亚边界，防备来自达尔法的袭掠。"
+  },
+  "body": {
+    "en": "Red Nails describes Sukhmet as a border town amid level grasslands, where adventurers of many races guard the Stygian frontier against raids from Darfar. The story also has a character remark that Sukhmet is a long way from salt water.\n\nThe site places Sukhmet at the Stygian frontier, derived from this description; the texts do not give its population or ruler.",
+    "zh": "《红钉》把苏赫梅特描写为草原上的边境镇，来自多个种族的冒险者在此守卫斯提吉亚边界，防备来自达尔法的袭掠。故事中有人说，苏赫梅特离咸水很远。\n\n本站把苏赫梅特置于斯提吉亚边界，该位置由此段描述推出。原文没有给出其人口或统治者。"
+  },
+  "facts": [
+    {
+      "en": "Red Nails describes Sukhmet as a border town where adventurers of many races guard the Stygian frontier against raids from Darfar.",
+      "zh": "《红钉》称苏赫梅特是边境镇，多个种族的冒险者在此守卫斯提吉亚边界，防备达尔法的袭掠。",
+      "work": "red-nails",
+      "quote": "the border town of Sukhmet amidst the level grasslands, where desperate adventurers of many races guard the Stygian frontier against the raids that come up like a red wave from Darfar"
+    },
+    {
+      "en": "A character in Red Nails says Sukhmet is a long way from salt water.",
+      "zh": "《红钉》中有人说，苏赫梅特离咸水很远。",
+      "work": "red-nails",
+      "quote": "Sukhmet's a long way from salt water."
+    }
+  ]
+}

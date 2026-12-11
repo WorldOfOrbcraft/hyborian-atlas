@@ -1,0 +1,25 @@
+{
+  "id": "atlantean-mainland",
+  "summary": {
+    "en": "An Atlantean kingdom the essay says survived the Cataclysm on the main continent; the texts do not say where it lay.",
+    "zh": "随笔说灾变后在大陆上幸存的亚特兰蒂斯人王国；原文未说明其位置。"
+  },
+  "body": {
+    "en": "The essay says the Atlanteans won conquests by which they founded a kingdom on the mainland, and that this Continental kingdom escaped the common ruin of the Cataclysm. It took in thousands of Atlantean refugees from the sinking island. The texts do not say where on the continent it lay.\n\nThe site places it on the north-west coast, facing Atlantis. That is the site's choice, not something the essay states.",
+    "zh": "随笔说亚特兰蒂斯人曾通过征服在大陆上建立王国，这一大陆王国躲过了大灾变的普遍毁灭，并接纳了从沉没岛屿逃来的数以千计的同族。原文没有说明它在大陆的哪个位置。\n\n本站把它置于面向亚特兰蒂斯的西北海岸。这是本站的选择，并非随笔所述。"
+  },
+  "facts": [
+    {
+      "en": "The essay says the Atlanteans founded a kingdom on the mainland through conquest.",
+      "zh": "随笔说亚特兰蒂斯人通过征服在大陆上建立了王国。",
+      "work": "hyborian-age",
+      "quote": "the conquests by which the Atlanteans founded a kingdom on the mainland"
+    },
+    {
+      "en": "The Continental kingdom of the Atlanteans survived the Cataclysm.",
+      "zh": "大陆上的亚特兰蒂斯人王国在大灾变中幸存。",
+      "work": "hyborian-age",
+      "quote": "The Continental kingdom of the Atlanteans likewise escaped the common ruin"
+    }
+  ]
+}

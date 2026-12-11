@@ -1,0 +1,25 @@
+{
+  "id": "wild-west",
+  "summary": {
+    "en": "The western part of the continent after the lesser cataclysm, a wild country of jungles, lakes and torrential rivers.",
+    "zh": "小灾变之后大陆的西部，是丛林、湖泊与湍急河流交织的荒野。"
+  },
+  "body": {
+    "en": "The essay says that a thousand years after the lesser cataclysm, the western world was a wild country of jungles, lakes and torrential rivers, where changing conditions created strange plant and animal life. Lakes covered the ruins of old cities in its fertile valleys. The site shows this as the wild land between the lesser cataclysm and the rise of the Hyborian kingdoms, which is based on the essay (derived from the text).",
+    "zh": "随笔说，小灾变之后一千年，西方世界是丛林、湖泊与湍急河流交织的荒野；变化的环境催生了奇特的动植物。在肥沃的河谷中，湖水淹没了古城的废墟。本站依随笔（推断自原文）把这里画作小灾变与海伯利亚诸国兴起之间的荒野。"
+  },
+  "facts": [
+    {
+      "en": "The essay says the western world was a wild country of jungles, lakes and torrential rivers.",
+      "zh": "随笔说西方世界是丛林、湖泊与湍急河流交织的荒野。",
+      "work": "hyborian-age",
+      "quote": "the western world is seen to be a wild country of jungles and lakes and torrential rivers"
+    },
+    {
+      "en": "The essay says lakes covered the ruins of old cities in fertile valleys.",
+      "zh": "随笔说湖水淹没了肥沃河谷中古城的废墟。",
+      "work": "hyborian-age",
+      "quote": "lakes covered the ruins of old cities in fertile valleys"
+    }
+  ]
+}
