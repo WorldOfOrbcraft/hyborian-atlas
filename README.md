@@ -25,13 +25,16 @@ bun run map         # scripts/map/world.ts → src/generated/hyboria.bin, slices
 bun run content     # content pack, index, entry files and search index
 bun run dev
 bun run check       # typecheck, content rules (quotes matched against data/texts when present), tests
-bun run build:vercel
+bun run build:vercel  # vite build, then orbcraft-site precompress (Brotli 11, .bin map data included)
+bun run site        # orbcraft-site check: vercel.json, .vercelignore, docs/licensing.md
 bun run size        # first-screen JS, Brotli (budget 160 KB)
-bun run smoke       # headless Chrome over the production build
-bun run lighthouse  # mobile Lighthouse, one browser at a time
+bun run smoke       # orbcraft-site smoke: the routes of site.config.mjs in headless Chrome, served by vercel.json
+bun run phone       # page loads on a simulated phone (./perf measurePages), one browser at a time
+bun run vercel      # regenerate vercel.json from site.config.mjs
 ```
 
 `scripts/authoring/*.py` write `content/entities.json`, `places.json` and `periods.json`; they read the
 quotation extracts in `content/extract` and check every quote against the texts.
 
-Built on `@dajiaohuang/orbcraft` 0.15.9 (vendored in `vendor/`).
+Built on `@dajiaohuang/orbcraft` 0.17.0 (vendored in `vendor/`); what the site uses of it is in
+[docs/orbcraft-0170.md](docs/orbcraft-0170.md), what it still needs in [docs/library-needs.md](docs/library-needs.md).
