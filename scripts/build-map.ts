@@ -1,7 +1,9 @@
 // Builds the map of the Hyborian world from the site's drawing in scripts/map/world.ts (all of it ILLUSTRATIVE):
 //   src/generated/hyboria.bin   orbcraft.regions topology: one layer per time slice, sharing coast and border arcs,
-//                               with levels of detail (rankRegionTopology); gzipped.
-//   src/generated/lines.bin     orbcraft.records/v1: rivers and mountain walls, refined (refineLine); gzipped.
+//                               with levels of detail (rankRegionTopology).
+//   src/generated/lines.bin     orbcraft.records/v1: rivers and mountain walls, refined (refineLine).
+// Both are written as they are: the build's precompression (orbcraft-site precompress) sends them with Brotli 11,
+// 15 % smaller than gzip -9.
 //   src/generated/slices.json   per slice: its regions' kind, realm, hue, label point and area.
 // Partition: Orbcraft 0.15.9 has no seed partition (0.16.0's seedPartition is not released), so the site assigns the
 // cells of a jittered grid to the nearest weighted seed (minimal in-site version), then lets the library do the rest:
@@ -128,9 +130,8 @@ for (const layer of topologyToLayers(decodeRegionTopology(encodeRegionTopology(a
 }
 const detail = rankRegionTopology(all, [0.02, 0.06, 0.18, 0.5])
 const bytes = encodeRegionTopology(all, { digits: 4, detail })
-const packed = gzipSync(bytes, { level: 9 })
-writeFileSync(`${OUT}/hyboria.bin`, packed)
-console.log(`hyboria.bin: ${JSON.stringify(topologyStats(all))}; ${bytes.length} B, gzip ${packed.length} B`)
+writeFileSync(`${OUT}/hyboria.bin`, bytes)
+console.log(`hyboria.bin: ${JSON.stringify(topologyStats(all))}; ${bytes.length} B, gzip ${gzipSync(bytes, { level: 9 }).length} B`)
 console.log('detail', detail.stats.map(s => `${s.tolerance}: ${s.points} pts`).join(', '))
 
 // Label points and areas (square degrees scaled by cos latitude).
@@ -165,5 +166,5 @@ const lineRecords = LINES.map(l => ({
   geometry: { type: 'LineString' as const, coordinates: refineLine(l.points, { maxSegment: 0.12, roughness: 0.28, seed: `line-${l.id}`, maxDeviation: 0.4 }).map(p => [round(p[0]!), round(p[1]!)]) },
 }))
 const lineBytes = encodeRecords(lineRecords, { digits: 3 })
-writeFileSync(`${OUT}/lines.bin`, gzipSync(lineBytes, { level: 9 }))
+writeFileSync(`${OUT}/lines.bin`, lineBytes)
 console.log(`lines.bin: ${lineRecords.length} lines, ${lineBytes.length} B`)
