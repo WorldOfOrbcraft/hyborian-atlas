@@ -228,6 +228,8 @@ export default function MapPage({ slice: initialSlice, focus }: { slice: string 
         labelKeepOut: [...mapLabelBoxes(placed, 3), ...keepOut],
       })
       for (const id of regionIds(s.selected).slice(1)) painter.outline(ctx, proj, [id], { stroke: '#ffd38a', strokeWidth: 2 })
+      // The first frame with the map drawn (the smoke test and phone measurements wait for it).
+      if (!performance.getEntriesByName('map-drawn', 'mark').length) performance.mark('map-drawn')
     }
     if (s.data.lines) for (const line of s.data.lines) {
       if (!line.slices.split(' ').includes(s.slice)) continue

@@ -6,6 +6,4 @@
 /tests
 /dist
 *.log
-/scripts/*
-!/scripts/precompress.ts
-!/scripts/vercel-config.ts
+/scripts

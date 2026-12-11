@@ -1,11 +1,10 @@
 // Tests of what the build delivers: the age maps decode into clean partitions tied to entries, the pack validates,
 // statements keep their natures apart, and search works in both languages.
 import { describe, expect, test } from 'bun:test'
-import { gunzipSync } from 'node:zlib'
 import { readFileSync } from 'node:fs'
 import { checkRegionTopology, decodeRecords, decodeRegionTopology, parseContentPack, searchContent, topologyToLayers, validateContentPack, type SearchIndex } from '@dajiaohuang/orbcraft/content'
 
-const bin = (name: string) => gunzipSync(readFileSync(`src/generated/${name}`))
+const bin = (name: string) => new Uint8Array(readFileSync(`src/generated/${name}`))
 const index = JSON.parse(readFileSync('src/generated/index.json', 'utf8'))
 const slices = JSON.parse(readFileSync('src/generated/slices.json', 'utf8')) as { id: string; year: number; regions: { id: string; entity: string }[] }[]
 const { topology, detail } = decodeRegionTopology(bin('hyboria.bin'))

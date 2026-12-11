@@ -1,4 +1,4 @@
-// Loads the map's binary assets (gzipped by scripts/build-map.ts; Vite only hashes them):
+// Loads the map's binary assets (scripts/build-map.ts; Vite hashes them, the build precompresses them with Brotli):
 //   hyboria.bin   the site's drawing of the world: one region layer per time slice in one arc topology, with levels
 //                 of detail (illustrative)
 //   lines.bin     rivers and mountain walls (illustrative)

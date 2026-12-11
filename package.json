@@ -9,14 +9,17 @@
     "map": "bun scripts/build-map.ts",
     "content": "bun scripts/build-content.ts",
     "build": "tsc --noEmit && vite build",
-    "build:vercel": "bun run build && bun scripts/precompress.ts",
+    "build:vercel": "bun run build && orbcraft-site precompress",
     "preview": "vite preview",
     "typecheck": "tsc --noEmit && tsc -p tsconfig.scripts.json",
     "test": "bun test tests",
     "check": "bun run typecheck && bun scripts/check-content.ts && bun run test",
     "size": "bun scripts/size.ts",
-    "smoke": "bun scripts/smoke.ts",
-    "lighthouse": "bun scripts/lighthouse.ts"
+    "smoke": "orbcraft-site smoke",
+    "vercel": "orbcraft-site vercel",
+    "site": "orbcraft-site check",
+    "serve": "orbcraft-site serve",
+    "phone": "bun scripts/phone.ts"
   },
   "dependencies": {
     "@dajiaohuang/orbcraft": "file:vendor/dajiaohuang-orbcraft-0.17.0.tgz",
