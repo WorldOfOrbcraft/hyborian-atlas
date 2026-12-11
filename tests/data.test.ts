@@ -45,8 +45,8 @@ describe('content', () => {
     for (const c of pack.claims.filter(c => c.id.endsWith('-placement'))) expect(c.nature).toBe('illustrative')
   })
   test('every position in the pack says how it was placed, and quotations are link quotes', () => {
-    for (const e of pack.entities) for (const p of e.places ?? []) {
-      expect(['stated', 'inferred', 'schematic']).toContain(p.placement?.basis)
+    for (const e of pack.entities ?? []) for (const p of e.places ?? []) {
+      expect(['stated', 'inferred', 'schematic']).toContain(String(p.placement?.basis))
       expect(p.placement?.claims).toEqual(p.claims)
     }
     const quoted = pack.claims.flatMap(c => c.links).filter(l => l.quote)
