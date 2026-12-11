@@ -1,0 +1,37 @@
+{
+  "id": "corinthia",
+  "summary": {
+    "en": "Corinthia is an older Hyborian kingdom, south-east of Nemedia, once subject to the kings of Acheron.",
+    "zh": "科林西亚是位于尼米迪亚东南的古老海伯利亚王国，曾隶属阿刻戎诸王。"
+  },
+  "body": {
+    "en": "The essay lists Corinthia among the Hyborian kingdoms that dominate the western world.\n\nThe Hour of the Dragon calls Corinthia one of the older kingdoms, together with Ophir and western Koth, which had been subject to the kings of Acheron. The same story places Ophir and Corinthia to the south and south-east.\n\nBlack Colossus has Conan say that he once served with the mercenaries of Corinthia. Devil in Iron describes riders carrying torch and sword westward into Brythunia, Ophir and Corinthia. The texts say nothing more about its rulers or borders, and the site's south-east placement follows the Hour of the Dragon.",
+    "zh": "随笔把科林西亚列为主导西方世界的海伯利亚王国之一。\n\n《龙之时刻》把科林西亚称为古老的王国之一，与俄斐及西部科斯同属曾隶属阿刻戎诸王者。同一故事把俄斐与科林西亚置于南方与东南。\n\n《黑色巨像》中柯南说他曾在科林西亚的雇佣兵中服役。《铁之魔》描写骑兵举着火把与利剑向西冲入布里图尼亚、俄斐与科林西亚。原文没有更多关于其统治者或边界的描写，本站把它置于东南，依据的是《龙之时刻》。"
+  },
+  "facts": [
+    {
+      "en": "The essay lists Corinthia among the kingdoms that dominate the western world.",
+      "zh": "随笔把科林西亚列为主导西方世界的王国之一。",
+      "work": "hyborian-age",
+      "quote": "Koth, Ophir, Argos, Corinthia, and one known as the Border Kingdom—dominate the western world."
+    },
+    {
+      "en": "The Hour of the Dragon places Ophir and Corinthia to the south and south-east.",
+      "zh": "《龙之时刻》把俄斐与科林西亚置于南方与东南。",
+      "work": "hour-of-the-dragon",
+      "quote": "To the south and southeast are Ophir and Corinthia"
+    },
+    {
+      "en": "Black Colossus has Conan say that he once served with the mercenaries of Corinthia.",
+      "zh": "《黑色巨像》中柯南说他曾在科林西亚的雇佣兵中服役。",
+      "work": "black-colossus",
+      "quote": "When I served with the mercenaries of Corinthia"
+    },
+    {
+      "en": "Devil in Iron describes riders carrying torch and sword westward into Brythunia, Ophir and Corinthia.",
+      "zh": "《铁之魔》描写骑兵举着火把与利剑向西冲入布里图尼亚、俄斐与科林西亚。",
+      "work": "devil-in-iron",
+      "quote": "His riders bore torch and sword westward into Brythunia and Ophir and Corinthia"
+    }
+  ]
+}

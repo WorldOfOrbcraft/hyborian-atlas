@@ -1,0 +1,204 @@
+{
+  "work": "shadow-kingdom",
+  "places": [
+    {
+      "name": "Valusia",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "still a mighty land and the greatest of the Seven Empires", "about": "A fading, degenerate kingdom that is still the greatest of the Seven Empires" },
+        { "quote": "Heavy-handed had he seized the decaying throne of ancient Valusia", "about": "Kull seized the decaying throne of ancient Valusia by force" },
+        { "quote": "Valusia—Land of Dreams, the tribesmen named it", "about": "Its name among the tribesmen is Land of Dreams" },
+        { "quote": "The hills of Atlantis and Mu were isles of the sea when Valusia was young.", "about": "Valusia is older than the Atlantean hills and Mu, which were then isles" }
+      ],
+      "chapter": "1. A King Comes Riding"
+    },
+    {
+      "name": "Tower of Splendor",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "the broad white street that curved round the golden-spired Tower of Splendor", "about": "A golden-spired tower around which a broad white street curved" },
+        { "quote": "at the front of the regal Tower of Splendor", "about": "Kull's Topaz Throne stood at the front of the Tower" }
+      ],
+      "chapter": "1. A King Comes Riding",
+      "notes": "Its location within Valusia is not stated."
+    },
+    {
+      "name": "Mu",
+      "kind": "island",
+      "within": null,
+      "relations": [],
+      "facts": [{ "quote": "The hills of Atlantis and Mu were isles of the sea when Valusia was young.", "about": "Once isles of the sea, before Valusia was young" }],
+      "chapter": "1. A King Comes Riding"
+    },
+    {
+      "name": "Kaa-u",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "facts": [{ "quote": "men of Mu and of Kaa-u and of the hills of the east and the isles of the west", "about": "Its men served among the mercenaries of the Valusian host" }],
+      "chapter": "1. A King Comes Riding"
+    },
+    {
+      "name": "Lemuria",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "a compact group that marched somewhat apart were the bowmen of Lemuria", "about": "Its bowmen marched apart in the Valusian host" },
+        { "quote": "We towered above a strange world, ere Atlantis and Lemuria rose from the sea", "about": "Rose from the sea after the city's towers were already standing, according to the speaking palaces" }
+      ],
+      "chapter": "1. A King Comes Riding",
+      "notes": "The second fact is spoken by the city's palaces and temples in chapter 2; the chapter field is the first mention of Lemuria."
+    },
+    {
+      "name": "Atlantis",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "Kull, wandering adventurer, Atlantean exile", "about": "Kull's origin: an exile from Atlantis" },
+        { "quote": "Such freedom prevailed in the rude camps of Atlantis", "about": "Its rude camps had a freedom the Valusian court lacked" },
+        { "quote": "age-old foes of the Seven Empires", "about": "Kull says Atlantis and its people are age-old foes of the Seven Empires" }
+      ],
+      "chapter": "1. A King Comes Riding",
+      "notes": "The third fact is Kull's speech in chapter 2 (first mention of the phrase in the text is in chapter 2, where Kull speaks it); the chapter field gives the first mention of Atlantis."
+    },
+    {
+      "name": "hills of Atlantis",
+      "kind": "region",
+      "within": "Atlantis",
+      "relations": [],
+      "facts": [{ "quote": "you were born among the hills of Atlantis", "about": "Kull was born among these hills" }],
+      "chapter": "2. Thus Spake the Silent Halls of Valusia"
+    },
+    {
+      "name": "Pictdom",
+      "kind": "people-land",
+      "within": null,
+      "relations": [],
+      "facts": [{ "quote": "Ka-nu of the tribe, right hand of the king of Pictdom", "about": "Ka-nu was a chief of the Council and right hand of the king of Pictdom" }],
+      "chapter": "1. A King Comes Riding"
+    },
+    {
+      "name": "Zalgara",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "facts": [{ "quote": "the king of Valusia will quaff wine with him when the moon floats over the hills of Zalgara.", "about": "Hills where Kull agreed to meet Ka-nu" }],
+      "chapter": "1. A King Comes Riding",
+      "notes": "Called 'the hills of Zalgara' in the text."
+    },
+    {
+      "name": "western isles",
+      "kind": "island",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "Say to Ka-nu the Ancient, ambassador of the western isles", "about": "Ka-nu was ambassador of the western isles" },
+        { "quote": "the raiders who harried the western isles", "about": "Kull once led raiders who harried the western isles" }
+      ],
+      "chapter": "1. A King Comes Riding"
+    },
+    {
+      "name": "Blaal",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "Kaanuub, baron of Blaal.", "about": "Kaanuub was baron of Blaal" },
+        { "quote": "such as Kaanuub, baron of Blaal", "about": "Kaanuub, baron of Blaal, is named as an ally of the Serpent" }
+      ],
+      "chapter": "2. Thus Spake the Silent Halls of Valusia",
+      "notes": "The text calls Blaal a barony; its kind is not stated, so 'other' is used."
+    },
+    {
+      "name": "Temple of the Serpent",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "facts": [{ "quote": "The green jewel from the Temple of the Serpent!", "about": "The stolen green jewel came from this temple" }],
+      "chapter": "2. Thus Spake the Silent Halls of Valusia"
+    },
+    {
+      "name": "Elder World",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "facts": [{ "quote": "a goblin out of the Elder World", "about": "Named as a realm from which a goblin figure was imagined to come" }],
+      "chapter": "2. Thus Spake the Silent Halls of Valusia",
+      "notes": "A mythic or remote realm, not a place on the map; the text gives no location."
+    },
+    {
+      "name": "Seven Empires",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "facts": [{ "quote": "The statecraft of the Seven Empires is a mazy, monstrous thing", "about": "Their statecraft is a mazy, monstrous system in which serpent spies move among true men" }],
+      "chapter": "2. Thus Spake the Silent Halls of Valusia",
+      "notes": "A group of empires; the text does not name all seven."
+    },
+    {
+      "name": "isles of the sunset",
+      "kind": "island",
+      "within": null,
+      "relations": [],
+      "facts": [{ "quote": "from the isles of the sunset, skirting the shores of Atlantis, and falling upon the beaches of Valusia", "about": "The Picts came from the isles of the sunset, passing Atlantis and raiding Valusia's beaches" }],
+      "chapter": "3. They That Walk the Night",
+      "notes": "Called 'the isles of the sunset' in the text; the western isles entry uses a different phrase for the Pictish home."
+    },
+    {
+      "name": "Accursed Room",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "facts": [{ "quote": "this is the room where Eallal died a thousand years ago", "about": "The throneroom where King Eallal was murdered, now sealed and called the Accursed Room" }],
+      "chapter": "3. They That Walk the Night",
+      "notes": "A room where Eallal was murdered; the text does not state which building or wing it is in."
+    },
+    {
+      "name": "Fame Room of Kings",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "facts": [{ "quote": "Have you not seen his statue in the Fame Room of Kings?", "about": "Eallal's statue is kept in the Fame Room of Kings" }],
+      "chapter": "3. They That Walk the Night"
+    },
+    {
+      "name": "Younger Earth",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "facts": [{ "quote": "Among the men of the Younger Earth stole the frightful monsters of the Elder Planet", "about": "Men of the Younger Earth were infiltrated by monsters of the Elder Planet" }],
+      "chapter": "3. They That Walk the Night",
+      "notes": "A mythic setting, not a place on the map."
+    },
+    {
+      "name": "Elder Planet",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "facts": [{ "quote": "the frightful monsters of the Elder Planet", "about": "The source of the monsters that hid among men" }],
+      "chapter": "3. They That Walk the Night",
+      "notes": "A mythic setting, not a place on the map."
+    },
+    {
+      "name": "Atlantean sea",
+      "kind": "sea",
+      "within": null,
+      "relations": [],
+      "facts": [{ "quote": "laughed upon the green roaring tides of the Atlantean sea", "about": "A green, roaring sea of Kull's youthful adventures" }],
+      "chapter": "4. Masks"
+    }
+  ],
+  "peoples": [
+    { "name": "Picts", "facts": [{ "quote": "The Picts valued too greatly the alliance with Valusia to break it for any feudal reason.", "about": "Valued their alliance with Valusia too highly to break it" }] },
+    { "name": "Atlanteans", "facts": [{ "quote": "For Kull was no Valusian but an Atlantean.", "about": "Kull, king of Valusia, is an Atlantean" }] },
+    { "name": "Red Slayers", "facts": [{ "quote": "Red Slayers, horsemen, splendidly mounted, armed in red from helmet to spur.", "about": "Horsemen in red armour who guard the king" }] },
+    { "name": "Serpent priests (snake-men)", "facts": [{ "quote": "These fiends can take any form they will.", "about": "They wear a sorcerous face that hides their true shape" }] }
+  ],
+  "notes": "Story text (Kull of Valusia). The essay-style and Conan-era facts are not used. Where the text gives no spatial relation, relations are empty. The place 'Eallal's Accursed Room' is a label for the room the text calls 'the Accursed Room'. The text has numbered chapter headings: 1. A King Comes Riding; 2. Thus Spake the Silent Halls of Valusia; 3. They That Walk the Night; 4. Masks. Some quoted lines contain irregular spacing or curly apostrophes in the source; the quotes here avoid them."
+}

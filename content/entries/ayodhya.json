@@ -1,0 +1,25 @@
+{
+  "id": "ayodhya",
+  "summary": {
+    "en": "The royal court of Vendhya, where the wazam is found.",
+    "zh": "文迪亚的王廷所在地，瓦占（wazam）在此。"
+  },
+  "body": {
+    "en": "Ayodhya is named in People of the Black Circle as the royal court of Vendhya. The text places the wazam there.\n\nA speaker in the same story expects to collect a payment in the palace at Ayodhya.\n\nThe site places Ayodhya at the Vendhyan court; this is the site's choice, not a stated bearing.",
+    "zh": "阿约提亚在《黑环之民》中被称为文迪亚的王廷所在地。原文说瓦占（wazam）在此。\n\n同一故事中，一名说话者打算在阿约提亚的宫殿中收取款项。\n\n本站将阿约提亚定为文迪亚的王廷所在地；这是本站的选择，原文没有给出方位。"
+  },
+  "facts": [
+    {
+      "en": "The wazam of Vendhya is found at the royal court of Ayodhya.",
+      "zh": "文迪亚的瓦占（wazam）在阿约提亚的王廷。",
+      "work": "people-of-the-black-circle",
+      "quote": "the wazam of Vendhya, at the royal court of Ayodhya"
+    },
+    {
+      "en": "A speaker expects to collect payment in the palace at Ayodhya.",
+      "zh": "一名说话者打算在阿约提亚的宫殿中收取款项。",
+      "work": "people-of-the-black-circle",
+      "quote": "I will collect it in your palace at Ayodhya"
+    }
+  ]
+}

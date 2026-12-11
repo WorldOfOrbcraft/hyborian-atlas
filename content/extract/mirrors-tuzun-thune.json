@@ -1,0 +1,127 @@
+{
+  "work": "mirrors-tuzun-thune",
+  "places": [
+    {
+      "name": "Valusia",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "Kull sat upon the throne of Valusia", "about": "Kull is king of Valusia at the story's start" },
+        { "quote": "Valusia is vanished and all the nations of today; they of tomorrow are strangers.", "about": "In Kull's vision of the future, Valusia has vanished" },
+        { "quote": "ere the Valusians came out of the East", "about": "Tuzun Thune says his people held these lands before the Valusians came out of the East" }
+      ],
+      "chapter": null,
+      "notes": "The 'Valusia is vanished' quote is from a vision of the future shown in the mirror, not the present of the story."
+    },
+    {
+      "name": "House of a Thousand Mirrors",
+      "kind": "other",
+      "within": "Valusia",
+      "relations": [
+        { "type": "near", "of": "Lake of Visions", "quote": "Kull came to the house of Tuzun Thune, beside the Lake of Visions." }
+      ],
+      "facts": [
+        { "quote": "Tall and spacious, but unpretentious, rose the House of a Thousand Mirrors.", "about": "A tall, spacious but unpretentious house whose great chamber has mirror walls" },
+        { "quote": "The place is shunned as a place accursed", "about": "Shunned after Tuzun Thune's death" }
+      ],
+      "chapter": null,
+      "notes": "Within Valusia: the text says Tuzun Thune lives 'here, in Valusia, by the Lake of Visions in the House of a Thousand Mirrors'."
+    },
+    {
+      "name": "Lake of Visions",
+      "kind": "lake",
+      "within": null,
+      "relations": [],
+      "facts": [{ "quote": "Wide and blue stretched the waters of the lake and many a fine palace rose upon its banks", "about": "A wide blue lake with palaces on its banks" }],
+      "chapter": null,
+      "notes": "Its location within Valusia is not stated apart from 'by the Lake of Visions' at Tuzun Thune's house."
+    },
+    {
+      "name": "Lost Lands",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "facts": [{ "quote": "holds converse with the demons of the Lost Lands", "about": "Tuzun Thune is said to speak with demons of the Lost Lands, according to a court girl" }],
+      "chapter": null
+    },
+    {
+      "name": "Atlantis",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "I lay as a boy on the booming crags of Atlantis", "about": "Kull's boyhood memories are of the booming crags of Atlantis" },
+        { "quote": "You, who have come from the green sea hills of Atlantis to seize the ancient crown of Valusia", "about": "Kull came from the green sea hills of Atlantis to take the crown of Valusia" },
+        { "quote": "The restless green waves roar for many a fathom above the eternal hills of Atlantis", "about": "In a future vision, the sea roars above Atlantis's eternal hills" }
+      ],
+      "chapter": null,
+      "notes": "The third fact is from the future vision shown in the mirror."
+    },
+    {
+      "name": "lakes of Atlantis",
+      "kind": "lake",
+      "within": "Atlantis",
+      "relations": [],
+      "facts": [{ "quote": "since first I saw him in the still waters of the lakes of Atlantis", "about": "Kull first saw his reflection in the still waters of the lakes of Atlantis" }],
+      "chapter": null
+    },
+    {
+      "name": "Lemuria of the West",
+      "kind": "mountains",
+      "within": null,
+      "relations": [],
+      "facts": [{ "quote": "the mountains of Lemuria of the West are the islands of an unknown sea", "about": "In a future vision, the mountains of Lemuria of the West are islands in an unknown sea" }],
+      "chapter": null,
+      "notes": "From the future vision shown in the mirror; the text's name is 'Lemuria of the West'."
+    },
+    {
+      "name": "Seven Empires",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "facts": [{ "quote": "The Seven Empires are crumbled to dust and are forgotten.", "about": "In a future vision, the Seven Empires have crumbled and been forgotten" }],
+      "chapter": null,
+      "notes": "From the future vision shown in the mirror."
+    },
+    {
+      "name": "islands beyond the West",
+      "kind": "island",
+      "within": null,
+      "relations": [],
+      "facts": [{ "quote": "warrior of Pictland, from the islands beyond the West", "about": "Brule comes from the islands beyond the West" }],
+      "chapter": null
+    },
+    {
+      "name": "Pictland",
+      "kind": "people-land",
+      "within": null,
+      "relations": [],
+      "facts": [{ "quote": "warrior of Pictland, from the islands beyond the West", "about": "Brule the Spear-slayer is a warrior of Pictland" }],
+      "chapter": null
+    },
+    {
+      "name": "Zalgara",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "facts": [{ "quote": "The man was ancient as the hills of Zalgara", "about": "Tuzun Thune is described as ancient as the hills of Zalgara" }],
+      "chapter": null,
+      "notes": "Named only as 'the hills of Zalgara' in a comparison of age; no location is stated in this text."
+    },
+    {
+      "name": "Blaal",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "facts": [{ "quote": "Kaanuub of Blaal plotted with this wizard to do away with you", "about": "Kaanuub of Blaal is said by Brule to have plotted with Tuzun Thune against Kull" }],
+      "chapter": null,
+      "notes": "Only the name 'Blaal' is given as a place; the text's kind is not stated."
+    }
+  ],
+  "peoples": [
+    { "name": "Elder Race", "facts": [{ "quote": "A wizard of the Elder Race.", "about": "Tuzun Thune is a wizard of the Elder Race" }] },
+    { "name": "Valusians", "facts": [{ "quote": "ere the Valusians came out of the East", "about": "Came out of the East after Tuzun Thune's people held the lands" }] }
+  ],
+  "notes": "Story text (Kull, king of Valusia). Some lines are visions of the future and the past shown in the mirrors; facts from them are marked as such. The text has no chapter headings. Quotes avoid the curly apostrophes and the 'Kull's' form in the source where possible. Relations are empty where the text gives no stated spatial relation."
+}

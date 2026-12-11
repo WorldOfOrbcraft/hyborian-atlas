@@ -1,0 +1,25 @@
+{
+  "id": "khorshemish",
+  "summary": {
+    "en": "Khorshemish is a city in The Scarlet Citadel, whose spires are seen on the south-eastern horizon; the site places it in the middle of Koth.",
+    "zh": "科尔谢米什是《猩红城堡》中的城市，尖塔可见于东南方地平线；本站将其置于科斯中部。"
+  },
+  "body": {
+    "en": "In The Scarlet Citadel, the spires of Khorshemish stand on the south-eastern horizon, below a grim scarlet citadel. The text says a ruler revived the city's lost glories and built a fortress there.\n\nThe site places Khorshemish in the middle of Koth. That is the site's choice; the texts do not state its position within Koth.",
+    "zh": "《猩红城堡》中，科尔谢米什的尖塔耸立于东南方地平线上，其上是阳光下阴沉的猩红城堡。原文称，某位统治者重振了城市失落的荣光，并在此修筑了堡垒。\n\n本站把科尔谢米什置于科斯中部，这是本站的选择，原文并未说明其在科斯境内的确切位置。"
+  },
+  "facts": [
+    {
+      "en": "The Scarlet Citadel shows the spires of Khorshemish on the south-eastern horizon.",
+      "zh": "《猩红城堡》写到，科尔谢米什的尖塔出现在东南方地平线上。",
+      "work": "scarlet-citadel",
+      "quote": "the spires of Khorshemish stood up gleaming and rose-tinted on the south-eastern horizon"
+    },
+    {
+      "en": "The Scarlet Citadel says a ruler revived Khorshemish's lost glories and built a fortress there.",
+      "zh": "《猩红城堡》称，某位统治者重振了科尔谢米什失落的荣光，并在此修筑堡垒。",
+      "work": "scarlet-citadel",
+      "quote": "When Akkutho I revived the lost glories of Khorshemish, he built a fortress there."
+    }
+  ]
+}

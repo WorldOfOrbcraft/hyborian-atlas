@@ -1,0 +1,12 @@
+{
+  "id": "conajohara",
+  "summary": { "en": "Conajohara is an Aquilonian province shaped like a spear, thrust into the Pictish wilderness.", "zh": "科纳约哈拉是阿奎罗尼亚的一个行省，形如长矛，楔入皮克特荒野。" },
+  "body": {
+    "en": "The texts describe Conajohara as a province of Aquilonia with a spear-shaped point nineteen miles wide, thrust into wild country. The text says the dark-skinned people of the region once held the province and did not forget it.\n\nThe site places the province between Thunder River and Black River; the placement is derived from the text.",
+    "zh": "原文把科纳约哈拉描述为阿奎罗尼亚的一个行省，尖端形如长矛、宽十九英里，楔入荒野。原文说，该地那些肤色较深的人曾经拥有此地，并一直没有忘记。\n\n本站将该省置于雷河与黑河之间，该位置由原文推导而来。"
+  },
+  "facts": [
+    { "en": "The province is described as spear-shaped with a point nineteen miles wide.", "zh": "该省被描述为形如长矛，尖端宽十九英里。", "work": "beyond-the-black-river", "quote": "Conajohara's just like a spear, with a point nineteen miles wide, thrust into the Pictish wilderness." },
+    { "en": "The dark-skinned people are said to remember that the province was once theirs.", "zh": "据说那些肤色较深的人记得该省曾属于他们。", "work": "beyond-the-black-river", "quote": "But the dark-skinned people did not forget that once Conajohara had been theirs." }
+  ]
+}

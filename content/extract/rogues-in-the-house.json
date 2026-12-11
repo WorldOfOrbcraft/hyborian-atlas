@@ -1,0 +1,86 @@
+{
+  "work": "rogues-in-the-house",
+  "places": [
+    {
+      "name": "the Maze",
+      "kind": "other",
+      "within": null,
+      "relations": [
+        { "type": "borders", "of": "the temple of Anu", "quote": "the district on which he bordered was the Maze, a tangle of muddy, winding alleys and sordid dens" }
+      ],
+      "facts": [
+        { "quote": "the district on which he bordered was the Maze, a tangle of muddy, winding alleys and sordid dens", "about": "the Maze is a district of muddy, winding alleys and sordid dens, frequented by bold thieves" },
+        { "quote": "Honest folk shunned the Maze with good reason.", "about": "honest people avoid the Maze, where refuse fills the alleys" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "the temple of Anu",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "There was a priest of Anu whose temple, rising at the fringe of the slum district, was the scene of more than devotions.", "about": "the temple of Anu rises at the fringe of the slum district, where its priest also fences stolen goods" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Rats' Den",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "Then go to the Rats' Den, where a man will meet you and give you a pouch of gold and a horse.", "about": "the Rats' Den is where a man would meet Conan with gold and a horse" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Zamora",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "in the mountains that fringe the eastern frontiers of Zamora", "about": "Thak's people live in mountains on the eastern frontiers of Zamora" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "the eastern mountains",
+      "kind": "mountains",
+      "within": null,
+      "relations": [
+        { "type": "borders", "of": "Zamora", "quote": "in the mountains that fringe the eastern frontiers of Zamora" }
+      ],
+      "facts": [
+        { "quote": "in the mountains that fringe the eastern frontiers of Zamora", "about": "the mountains where Thak's people live fringe Zamora's eastern frontiers" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Khitai",
+      "kind": "region",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "The dust of the gray lotus, from the Swamps of the Dead, beyond the land of Khitai.", "about": "the gray lotus dust came from the Swamps of the Dead, beyond the land of Khitai" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "the Swamps of the Dead",
+      "kind": "other",
+      "within": "Khitai",
+      "relations": [],
+      "facts": [
+        { "quote": "The dust of the gray lotus, from the Swamps of the Dead, beyond the land of Khitai.", "about": "the gray lotus grows in the Swamps of the Dead, beyond Khitai" }
+      ],
+      "chapter": null
+    }
+  ],
+  "peoples": [
+    { "name": "Gundermen", "facts": [ { "quote": "a Gunderman deserter from the mercenaries", "about": "a Gunderman deserter from the mercenaries was a bold thief in the Maze" } ] },
+    { "name": "Cimmerians", "facts": [ { "quote": "a barbaric Cimmerian", "about": "a Cimmerian thief was among the bold thieves of the Maze" } ] },
+    { "name": "Thak's people", "facts": [ { "quote": "His people dwell far to the east, in the mountains that fringe the eastern frontiers of Zamora.", "about": "Thak's people dwell far to the east, in mountains on the eastern frontiers of Zamora" }, { "quote": "They dwell in the high crags of well-nigh inaccessible mountains", "about": "Thak's people live in high crags of inaccessible mountains" } ] }
+  ],
+  "notes": "Chapter headings are present with no text between them, so chapter fields are null. The city and the kingdom are not named. 'Anu' and 'Mitra' are gods, not places. The Swamps of the Dead are placed 'beyond the land of Khitai' in a sentence about gray lotus dust; the within value for them is an inference. The Maze is a district of the city, and the text places the temple of Anu at its fringe; the 'borders' relation for the Maze is taken from 'the district on which he bordered'. The eastern mountains are unnamed in the text, so the name 'the eastern mountains' is an editorial label. The quote on Zamora's eastern frontiers is about Thak's people, not about Zamora's borders directly."
+}

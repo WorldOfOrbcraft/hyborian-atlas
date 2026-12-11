@@ -1,0 +1,277 @@
+{
+  "work": "witch-shall-be-born",
+  "places": [
+    {
+      "name": "Khauran",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [
+        { "type": "borders", "of": "deserts of eastern Shem", "quote": "bordering on the very deserts of eastern Shem" }
+      ],
+      "facts": [
+        { "quote": "Khauran is a kingdom of no great size, one of the many principalities which at one time formed the eastern part of the empire of Koth", "about": "Khauran is a small kingdom that was once part of the eastern empire of Koth" },
+        { "quote": "Khauran is the most southeasterly of these principalities, bordering on the very deserts of eastern Shem.", "about": "Khauran is the most southeasterly principality and borders the deserts of eastern Shem" }
+      ],
+      "chapter": "Chapter 1 (The Blood-Red Crescent)"
+    },
+    {
+      "name": "city of Khauran",
+      "kind": "city",
+      "within": "Khauran",
+      "relations": [],
+      "facts": [
+        { "quote": "The city of Khauran is the only city of any magnitude in the realm", "about": "It is the only city of any size in the kingdom" },
+        { "quote": "Nearly a mile behind, the walls and towers of Khauran rose sheer out of the meadowlands.", "about": "Its walls and towers rise out of the meadowlands" }
+      ],
+      "chapter": "Chapter 1 (The Blood-Red Crescent)"
+    },
+    {
+      "name": "Shem",
+      "kind": "region",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "bordering on the very deserts of eastern Shem", "about": "Shem has deserts in its east that border Khauran" },
+        { "quote": "The mercenaries of Constantius are men from the Shemitish cities of the west", "about": "Shemitish cities lie in the west of Shem" }
+      ],
+      "chapter": "Chapter 3 (A Letter to Nemedia)"
+    },
+    {
+      "name": "deserts of eastern Shem",
+      "kind": "desert",
+      "within": "Shem",
+      "relations": [],
+      "facts": [
+        { "quote": "and the eastern deserts, where the lean nomads hold sway", "about": "The eastern deserts of the Shemitish lands are held by nomads" }
+      ],
+      "chapter": "Chapter 3 (A Letter to Nemedia)"
+    },
+    {
+      "name": "deserts east of Khauran",
+      "kind": "desert",
+      "within": null,
+      "relations": [
+        { "type": "east-of", "of": "Khauran", "quote": "in the deserts east of Khauran" }
+      ],
+      "facts": [
+        { "quote": "Most of them have been living the lives of outlaws in the deserts east of Khauran", "about": "Outlaws who followed Conan lived in these deserts" }
+      ],
+      "chapter": "Chapter 4 (Wolves of the Desert)"
+    },
+    {
+      "name": "western meadowlands",
+      "kind": "region",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "the western meadowlands which stretch to the distant ocean", "about": "The western meadowlands of the Shemitish countries stretch to the distant ocean" }
+      ],
+      "chapter": "Chapter 3 (A Letter to Nemedia)"
+    },
+    {
+      "name": "Koth",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "one of the many principalities which at one time formed the eastern part of the empire of Koth", "about": "Koth was an empire whose eastern part included Khauran" }
+      ],
+      "chapter": "Chapter 1 (The Blood-Red Crescent)"
+    },
+    {
+      "name": "Turan",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "Constantius asked permission to pass along the borders of Khauran on his way to Turan.", "about": "Constantius wanted to pass along Khauran's borders on the way to Turan" }
+      ],
+      "chapter": "Chapter 1 (The Blood-Red Crescent)"
+    },
+    {
+      "name": "Khitai",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "He was a magician from far Khitai, returning to his native kingdom after a journey to Stygia.", "about": "Khitai is a far land and the native kingdom of a magician who saved Salome" }
+      ],
+      "chapter": "Chapter 1 (The Blood-Red Crescent)"
+    },
+    {
+      "name": "Paikang",
+      "kind": "city",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "He took me with him to purple-towered Paikang, its minarets rising amid the vine-festooned jungles of bamboo", "about": "Paikang is a purple-towered city with minarets amid bamboo jungles" }
+      ],
+      "chapter": "Chapter 1 (The Blood-Red Crescent)"
+    },
+    {
+      "name": "Stygia",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "He was a magician from far Khitai, returning to his native kingdom after a journey to Stygia.", "about": "Stygia is a place the Khitai magician travelled to" }
+      ],
+      "chapter": "Chapter 1 (The Blood-Red Crescent)"
+    },
+    {
+      "name": "Shushan",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "Salome was clad in the barbaric splendor of a woman of Shushan.", "about": "Shushan is a place whose women wear a barbaric splendour of dress" }
+      ],
+      "chapter": "Chapter 3 (A Letter to Nemedia)"
+    },
+    {
+      "name": "Nemedia",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "wrote a letter to his friend and fellow-philosopher Alcemides, in his native Nemedia", "about": "Nemedia is the native land named for Alcemides, the recipient of Astreas's letter" }
+      ],
+      "chapter": "Chapter 3 (A Letter to Nemedia)"
+    },
+    {
+      "name": "southern Zingara",
+      "kind": "region",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "like the slave-drivers of the black serfs who toil in the plantations of southern Zingara", "about": "Southern Zingara has plantations worked by black serfs" }
+      ],
+      "chapter": "Chapter 3 (A Letter to Nemedia)"
+    },
+    {
+      "name": "Argos",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "the Shemitish allies of Argos", "about": "Argos fought wars against Shemitish allies" }
+      ],
+      "chapter": "Chapter 3 (A Letter to Nemedia)"
+    },
+    {
+      "name": "Pelishtim",
+      "kind": "city",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "men from the Shemitish cities of the west, Pelishtim, Anakim, Akkharim", "about": "Pelishtim is one of the Shemitish cities of the west that supplied Constantius's mercenaries" }
+      ],
+      "chapter": "Chapter 3 (A Letter to Nemedia)"
+    },
+    {
+      "name": "Anakim",
+      "kind": "city",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "men from the Shemitish cities of the west, Pelishtim, Anakim, Akkharim", "about": "Anakim is one of the Shemitish cities of the west that supplied Constantius's mercenaries" }
+      ],
+      "chapter": "Chapter 3 (A Letter to Nemedia)"
+    },
+    {
+      "name": "Akkharim",
+      "kind": "city",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "men from the Shemitish cities of the west, Pelishtim, Anakim, Akkharim", "about": "Akkharim is one of the Shemitish cities of the west that supplied Constantius's mercenaries" }
+      ],
+      "chapter": "Chapter 3 (A Letter to Nemedia)"
+    },
+    {
+      "name": "oasis of Akrel",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "Three thousand men of Khauran camp at the oasis of Akrel awaiting my orders.", "about": "Three thousand men of Khauran camped at the oasis of Akrel" }
+      ],
+      "chapter": "Chapter 4 (Wolves of the Desert)"
+    },
+    {
+      "name": "Vezek",
+      "kind": "fort",
+      "within": "Turan",
+      "relations": [],
+      "facts": [
+        { "quote": "that Turanian outpost at Vezek, where the caravans pay toll", "about": "Vezek is a Turanian outpost where caravans pay toll" }
+      ],
+      "chapter": "Chapter 4 (Wolves of the Desert)"
+    },
+    {
+      "name": "Zaporoskan River",
+      "kind": "river",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "once a hetman of the kozaki of the Zaporoskan River", "about": "The Zaporoskan River is the river where Olgerd was a kozak hetman" }
+      ],
+      "chapter": "Chapter 2 (The Tree of Death)"
+    },
+    {
+      "name": "Korveka",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "after the battle of Korveka", "about": "A battle was fought at Korveka, where Taramis once praised Valerius" }
+      ],
+      "chapter": "Chapter 6 (The Vulture's Wings)"
+    }
+  ],
+  "peoples": [
+    {
+      "name": "Shemites",
+      "facts": [
+        { "quote": "his black-bearded Shemites ride incessantly through the fields", "about": "Constantius's Shemites ride through the Khaurani fields with whips" }
+      ]
+    },
+    {
+      "name": "Zuagirs",
+      "facts": [
+        { "quote": "Zuagir tribesmen without a doubt, nomads from beyond the river", "about": "The Zuagirs are nomads from beyond the river" }
+      ]
+    },
+    {
+      "name": "Hyborians",
+      "facts": [
+        { "quote": "The people of the city are Khauran's ruling caste, predominantly Hyborian", "about": "The people of the city of Khauran are predominantly Hyborian" }
+      ]
+    },
+    {
+      "name": "Turanians",
+      "facts": [
+        { "quote": "foul deities of the Shemites, the Turanians, the Vendhyans, and the Khitans", "about": "Turanians are listed among the peoples whose foul deities appear in the temple" }
+      ]
+    },
+    {
+      "name": "Khitans",
+      "facts": [
+        { "quote": "foul deities of the Shemites, the Turanians, the Vendhyans, and the Khitans", "about": "Khitans are listed among the peoples whose foul deities appear in the temple" }
+      ]
+    },
+    {
+      "name": "Vendhyans",
+      "facts": [
+        { "quote": "foul deities of the Shemites, the Turanians, the Vendhyans, and the Khitans", "about": "Vendhyans are listed among the peoples whose foul deities appear in the temple" }
+      ]
+    },
+    {
+      "name": "Cimmerians",
+      "facts": [
+        { "quote": "one of those gloomy Cimmerians whose ferocity our soldiers have more than once learned to their bitter cost", "about": "Conan is one of the gloomy Cimmerians" }
+      ]
+    }
+  ],
+  "notes": "The kingdom and the city are both named Khauran in the text; the city is recorded as 'city of Khauran'. The river beside Khauran is never named. 'Zaporoska' appears once as a variant of Zaporoskan River (chapter 4). Khitai and Khitan are distinct spellings in the text. 'Shem' and 'eastern Shem' are inferred from 'the deserts of eastern Shem' and 'Shemitish'. Stygia, Turan, Koth and Argos are given kind 'other' because the text calls them an empire, a land or a country. The letter says Alcemides lives 'in his native Nemedia', which may describe Alcemides rather than Astreas. Relations are limited to those the text states; Vezek is within Turan only as 'Turanian outpost'."
+}

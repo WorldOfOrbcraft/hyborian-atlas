@@ -1,0 +1,31 @@
+{
+  "id": "khemi",
+  "summary": {
+    "en": "Khemi is Stygia's greatest port, which The Hour of the Dragon places on a broad river mouth on the southern coast.",
+    "zh": "凯米是斯提吉亚最大的港口，《龙之时刻》把它置于一条宽阔河口的岸边。"
+  },
+  "body": {
+    "en": "The Hour of the Dragon calls Khemi Stygia's greatest port and, at the time, its most important city. On the voyage there, a ship passes the mouth of a broad river that mingles with the ocean, and then sees the black walls and towers of Khemi on the southern horizon. The text says the priestcraft reigned in Khemi, while the king lived at the older Luxur.\n\nThe site places Khemi where the Styx meets the ocean, a position derived from the story's river and port descriptions.",
+    "zh": "《龙之时刻》称凯米是斯提吉亚最大的港口，当时也是其最重要的城市。航船途中经过一条宽阔河流的河口，随后在南方地平线上望见凯米黑色的城墙与塔楼。原文称凯米由祭司权势主导，国王则居于更古老的卢克苏尔。\n\n本站把凯米置于冥河（Styx）注入大洋之处，该位置由故事中对河流与港口的描述推出。"
+  },
+  "facts": [
+    {
+      "en": "The Hour of the Dragon calls Khemi Stygia's greatest port.",
+      "zh": "《龙之时刻》称凯米是斯提吉亚最大的港口。",
+      "work": "hour-of-the-dragon",
+      "quote": "Khemi was Stygia's greatest port, and at the time her most important city."
+    },
+    {
+      "en": "The Hour of the Dragon describes Khemi's black walls and towers rising on the southern horizon.",
+      "zh": "《龙之时刻》描写凯米黑色的城墙与塔楼耸立于南方地平线上。",
+      "work": "hour-of-the-dragon",
+      "quote": "saw the great black walls and towers of Khemi rise against the southern horizon"
+    },
+    {
+      "en": "On the voyage, a ship passes a broad river's mouth where it mingles with the ocean.",
+      "zh": "航程中，船只经过一条宽阔河流汇入大洋的河口。",
+      "work": "hour-of-the-dragon",
+      "quote": "the mouth of a broad river that mingled its flow with the ocean"
+    }
+  ]
+}

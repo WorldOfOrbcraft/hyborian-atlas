@@ -1,0 +1,37 @@
+{
+  "id": "nemedia",
+  "summary": {
+    "en": "Nemedia is a Hyborian kingdom whose capital, Belverus, lies near the border, and whose chroniclers are cited in the essay.",
+    "zh": "尼米迪亚是海伯利亚王国，首都贝尔维鲁斯靠近边境，随笔引用了其编年史家的说法。"
+  },
+  "body": {
+    "en": "The essay lists Nemedia among the Hyborian kingdoms that dominate the western world. It also refers to the Nemedian chroniclers, who called the earlier epoch the Pre-Cataclysmic Age; the essay says little is known of it except its latter part.\n\nThe Hour of the Dragon has Belverus as the Nemedian capital. The story says it was the largest Nemedian city and lay very near the border, and it describes gardens and pleasure villas around its walls. The king's younger brother, Tarascus, is also named.\n\nFrom Belverus, as the story views the map, Aquilonia lies to the west, Brythunia to the east, and Ophir and Corinthia to the south and south-east. The site's placement of Nemedia follows this view; the texts give no exact borders.",
+    "zh": "随笔把尼米迪亚列为主导西方世界的海伯利亚王国之一。随笔还提到尼米迪亚的编年史家，他们称较早的时代为“灾变之前的时代”；随笔说，除其后半段外，人们对此所知甚少。\n\n《龙之时刻》把贝尔维鲁斯设为尼米迪亚的首都。故事称它是尼米迪亚最大的城市，且离边境很近，城墙周围有花园与游乐别墅。国王的幼弟塔拉斯库斯（Tarascus）也在故事中出现。\n\n从贝尔维鲁斯望去，故事中西为阿奎罗尼亚，东为布里图尼亚，南与东南为俄斐与科林西亚。本站对尼米迪亚的位置即依此方位，原文没有给出确切边界。"
+  },
+  "facts": [
+    {
+      "en": "The Hour of the Dragon names Belverus as the capital of Nemedia.",
+      "zh": "《龙之时刻》称贝尔维鲁斯是尼米迪亚的首都。",
+      "work": "hour-of-the-dragon",
+      "quote": "here is Belverus, the capital of Nemedia, in which we now are."
+    },
+    {
+      "en": "The Hour of the Dragon says Belverus was the largest Nemedian city and lay very near the border.",
+      "zh": "《龙之时刻》称贝尔维鲁斯是尼米迪亚最大的城市，且离边境很近。",
+      "work": "hour-of-the-dragon",
+      "quote": "Belverus, the capital, was at the same time the largest Nemedian city so near the border."
+    },
+    {
+      "en": "The essay refers to the Pre-Cataclysmic Age as known to the Nemedian chroniclers, and says little is known of it.",
+      "zh": "随笔提到尼米迪亚编年史家所称的“灾变之前的时代”，并说人们对其所知甚少。",
+      "work": "hyborian-age",
+      "quote": "Of that epoch known by the Nemedian chroniclers as the Pre-Cataclysmic Age, little is known"
+    },
+    {
+      "en": "The Tower of the Elephant lists Nemedia among the new kingdoms, with Koth and Aquilonia.",
+      "zh": "《象之塔》把尼米迪亚与科斯、阿奎罗尼亚并列为新兴王国。",
+      "work": "tower-of-the-elephant",
+      "quote": "new kingdoms called Nemedia, and Koth, and Aquilonia and their sisters"
+    }
+  ]
+}

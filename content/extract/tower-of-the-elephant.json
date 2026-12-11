@@ -1,0 +1,201 @@
+{
+  "work": "tower-of-the-elephant",
+  "places": [
+    {
+      "name": "Zamora",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "this accursed kingdom of Zamora", "about": "Zamora is a kingdom whose people are ancient and evil, where the sorcerer Yara works his dooms" },
+        { "quote": "The people of Zamora were very ancient, and, from what he had seen of them, very evil.", "about": "the Zamorians are described as very ancient and very evil" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "the Maul",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "In the Maul they could carouse and roar as they liked, for honest people shunned the quarters", "about": "the Maul is a quarter of a city, in the east, where thieves held revels by night" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "the Elephant Tower",
+      "kind": "other",
+      "within": "Zamora",
+      "relations": [],
+      "facts": [
+        { "quote": "It was round, a slim perfect cylinder, a hundred and fifty feet in height, and its rim glittered in the starlight with the great jewels which crusted it.", "about": "the Elephant Tower is round, 150 feet high, and rimmed with jewels" },
+        { "quote": "The tower stood among the waving exotic trees of a garden raised high above the general level of the city.", "about": "the tower stands in a garden raised above the general level of the city, behind walls" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Yag",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "the green planet Yag, which circles for ever in the outer fringe of this universe", "about": "Yag is a green planet in the outer fringe of the universe, home of the winged beings who came to earth" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Khitai",
+      "kind": "region",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "the lost jungles of Khitai, where only the yellow-skulled priests of Yun dwell", "about": "Khitai has lost jungles where yellow-skulled priests of Yun live" },
+        { "quote": "dreaming of old times among the ruined temples of jungle-lost Khitai", "about": "Khitai has ruined temples in jungles, where the last of the Yag beings lived" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Stygia",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "I stole it out of a caravan bound for Stygia", "about": "a caravan was bound for Stygia" },
+        { "quote": "with guile gotten among the dusky tombs of dark Stygia", "about": "Stygia has dusky tombs, where Yara gained guile" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Nemedia",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "new kingdoms called Nemedia, and Koth, and Aquilonia and their sisters", "about": "Nemedia is one of the new kingdoms that arose from savage peoples who moved south" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Koth",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "a professional kidnapper come up from distant Koth to teach woman-stealing", "about": "Koth is a distant land from which a kidnapper came to the Maul" },
+        { "quote": "new kingdoms called Nemedia, and Koth, and Aquilonia and their sisters", "about": "Koth is one of the new kingdoms that arose from savage peoples who moved south" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Aquilonia",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "new kingdoms called Nemedia, and Koth, and Aquilonia and their sisters", "about": "Aquilonia is one of the new kingdoms that arose from savage peoples who moved south" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Shem",
+      "kind": "region",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "I know lords in Shem who would trade the secret of the Elephant Tower for her", "about": "lords in Shem would trade the secret of the Elephant Tower" },
+        { "quote": "all men knew what liars were the men of Shem", "about": "the men of Shem are regarded as liars" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Ophir",
+      "kind": "region",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "a count of Ophir promised me for a sleek young Brythunian of the better class", "about": "a count of Ophir was buying a Brythunian captive" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "the country of the Hyrkanians",
+      "kind": "people-land",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "he had seen such beasts by the thousands in the country of the Hyrkanians", "about": "according to a Shemite's tale, elephants were seen by the thousands in Hyrkanian country" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Valusia",
+      "kind": "city",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "We saw men grow from the ape and build the shining cities of Valusia, Kamelia, Commoria, and their sisters.", "about": "Valusia was one of the shining cities of an ancient civilization" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Kamelia",
+      "kind": "city",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "We saw men grow from the ape and build the shining cities of Valusia, Kamelia, Commoria, and their sisters.", "about": "Kamelia was one of the shining cities of an ancient civilization" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Commoria",
+      "kind": "city",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "We saw men grow from the ape and build the shining cities of Valusia, Kamelia, Commoria, and their sisters.", "about": "Commoria was one of the shining cities of an ancient civilization" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Atlantis",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "We saw the oceans rise and engulf Atlantis and Lemuria, and the isles of the Picts", "about": "the oceans rose and engulfed Atlantis, an ancient civilization" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Lemuria",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "We saw the oceans rise and engulf Atlantis and Lemuria, and the isles of the Picts", "about": "the oceans rose and engulfed Lemuria, an ancient civilization" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "the isles of the Picts",
+      "kind": "island",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "We saw the oceans rise and engulf Atlantis and Lemuria, and the isles of the Picts", "about": "the isles of the Picts were engulfed by the oceans" }
+      ],
+      "chapter": null
+    }
+  ],
+  "peoples": [
+    { "name": "Zamorians", "facts": [ { "quote": "Native rogues were the dominant element—dark-skinned, dark-eyed Zamorians, with daggers at their girdles and guile in their hearts.", "about": "the Zamorians are dark-skinned, dark-eyed native rogues" } ] },
+    { "name": "Cimmerians", "facts": [ { "quote": "\"I am a Cimmerian,\" the outlander answered", "about": "Conan identifies himself as a Cimmerian" } ] },
+    { "name": "Hyperboreans", "facts": [ { "quote": "There was a giant Hyperborean renegade, taciturn, dangerous", "about": "a Hyperborean renegade was present in the Maul" } ] },
+    { "name": "Shemites", "facts": [ { "quote": "There was a Shemitish counterfeiter, with his hook nose and curled blue­black beard.", "about": "a Shemitish counterfeiter was present in the Maul" } ] },
+    { "name": "Picts", "facts": [ { "quote": "We saw them reel before the thrusts of the heathen Atlanteans and Picts and Lemurians.", "about": "the Picts are a heathen people who sank into savagery" } ] },
+    { "name": "Atlanteans", "facts": [ { "quote": "the heathen Atlanteans and Picts and Lemurians", "about": "the Atlanteans are a heathen people of the ancient world" } ] },
+    { "name": "Lemurians", "facts": [ { "quote": "We saw the descendants of the Lemurians who had survived the cataclysm, rise again through savagery and ride westward, as Hyrkanians.", "about": "the descendants of the Lemurians became the Hyrkanians" } ] }
+  ],
+  "notes": "The file has chapter headings (Chapter I, II, III) with no text between them, so chapter fields are null. The Maul is a quarter of the city in Zamora; the city itself is not named. The Kothian speaker's sentence 'of a kingdom that lay far to the south, on the borders of Shem' does not clearly name the kingdom, so no spatial relation is recorded. The text places Nemedia, Koth, Aquilonia, Brythunians and Nemedians in the 'more westerly' lands relative to the Cimmerian; no reference point is clearly stated, so no relation is recorded. The Hyrkanian country is named only as 'the country of the Hyrkanians'. Yag and Khitai are mentioned in Yag-kosha's speech. The Elephant Tower lies in the city of Zamora (the text says 'this city' in Zamora); the within value relies on that. Quotes in the peoples section use \"...\" for an embedded quotation mark. Some quotes contain em dashes and are copied as they appear in the file."
+}

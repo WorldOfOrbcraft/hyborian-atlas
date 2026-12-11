@@ -1,0 +1,31 @@
+{
+  "id": "khitai",
+  "summary": {
+    "en": "Khitai is a far-eastern land of lost jungles, gray apes and yellow priests in the stories; the site places it on the eastern shore.",
+    "zh": "契丹是故事中东方失落丛林之地，有灰猿与黄色祭司；本站将其置于东海岸。"
+  },
+  "body": {
+    "en": "Tower of the Elephant describes Khitai's lost jungles, where gray apes danced to the pipes of yellow priests and ruined temples stood. Rogues in the House refers to gray lotus dust from the Swamps of the Dead, beyond Khitai.\n\nThe site places Khitai on the eastern shore, which is the site's choice. The texts give only its far-eastern setting, jungles and priests.",
+    "zh": "《象之塔》描写契丹失落的丛林，灰猿曾随黄色祭司的笛声起舞，废弃的神庙也散落其间。《屋中恶徒》提到来自死者沼泽的灰色莲花粉末，地点在契丹之外。\n\n本站把契丹置于东海岸，这是本站的选择。原文只描述了它的东方位置、丛林与祭司。"
+  },
+  "facts": [
+    {
+      "en": "Tower of the Elephant says gray apes danced to the pipes of yellow priests in Khitai's lost jungles.",
+      "zh": "《象之塔》称，契丹失落的丛林中，灰猿随黄色祭司的笛声起舞。",
+      "work": "tower-of-the-elephant",
+      "quote": "from the lost jungles of Khitai where the gray apes danced to the pipes of the yellow priests"
+    },
+    {
+      "en": "Rogues in the House refers to gray lotus dust from the Swamps of the Dead, beyond Khitai.",
+      "zh": "《屋中恶徒》提到，灰色莲花粉末来自契丹之外的死者沼泽。",
+      "work": "rogues-in-the-house",
+      "quote": "The dust of the gray lotus, from the Swamps of the Dead, beyond the land of Khitai."
+    },
+    {
+      "en": "Tower of the Elephant places ruined temples in jungle-lost Khitai.",
+      "zh": "《象之塔》把废弃的神庙置于失落于丛林中的契丹。",
+      "work": "tower-of-the-elephant",
+      "quote": "among the ruined temples of jungle-lost Khitai"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "kharamun",
+  "summary": { "en": "Kharamun is the sand desert over which the towers of Zamboula rise.", "zh": "卡拉蒙沙漠是赞布拉的塔楼所矗立的沙地。" },
+  "body": {
+    "en": "The texts mention the sands of the Kharamun as the ground over which Zamboula's towers and minarets have risen for centuries. The site places the desert near Zamboula; the placement is derived from the text.",
+    "zh": "原文提到卡拉蒙的沙地，赞布拉的塔楼与宣礼塔世世代代矗立在这片沙地之上。本站将该沙漠置于赞布拉附近，由原文推导而来。"
+  },
+  "facts": [
+    { "en": "Zamboula's towers and minarets are said to have stood over the Kharamun sands for centuries.", "zh": "赞布拉的塔楼与宣礼塔据说已在卡拉蒙沙地上方矗立了数世纪。", "work": "shadows-in-zamboula", "quote": "as the people of Zamboula have done for all the centuries its towers and minarets have lifted over the sands of the Kharamun." }
+  ]
+}

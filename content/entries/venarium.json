@@ -1,0 +1,12 @@
+{
+  "id": "venarium",
+  "summary": { "en": "Venarium is a fort-town that the Gundermen are said to have built in southern Cimmeria, now a field of charred ruins.", "zh": "维纳留姆是据称冈德兰人在辛梅里亚南部修建的堡镇，如今只剩焦黑的废墟。" },
+  "body": {
+    "en": "The texts say the Gundermen tried to push the border northward and built a fort-town called Venarium in the southern marches of Cimmeria. Venarium was later reduced to charred ruins, which the text says remain to this day.\n\nThe quoted passage does not say who burned the town. The site's placement note gives the Cimmerians as the burners; that is the site's reading, not a statement in the quote.",
+    "zh": "原文称，冈德兰人曾试图把边界向北推进，并在辛梅里亚南部边地修建了名为维纳留姆的堡镇。该镇后来被烧成焦黑的废墟，原文说至今如此。\n\n所引段落本身没有说明是谁焚毁了该镇。本站的注释把焚毁归于辛梅里亚人，这是本站的理解，并非引文中的陈述。"
+  },
+  "facts": [
+    { "en": "The Gundermen are said to have built a fort-town, Venarium, in Cimmeria's southern marches.", "zh": "据称冈德兰人在辛梅里亚南部边地修建了堡镇维纳留姆。", "work": "beyond-the-black-river", "quote": "built a fort-town, Venarium" },
+    { "en": "Venarium is described as reduced to charred ruins.", "zh": "维纳留姆被描述为已被烧成焦黑的废墟。", "work": "beyond-the-black-river", "quote": "Venarium was reduced to a mass of charred ruins, as it is to this day." }
+  ]
+}

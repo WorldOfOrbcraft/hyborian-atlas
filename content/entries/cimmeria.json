@@ -1,0 +1,37 @@
+{
+  "id": "cimmeria",
+  "summary": {
+    "en": "Cimmeria is the grey, hill-country homeland of Conan, lying north of Aquilonia beyond the last Hyborian outposts.",
+    "zh": "辛梅里亚是柯南的故乡，是位于阿奎罗尼亚以北、多山灰暗的地区，在最后的海伯利亚前哨之外。"
+  },
+  "body": {
+    "en": "The essay describes the Cimmerians as ferocious savages, untamed by the invaders but advancing through contact with the Hyborians. It says they are the descendants of the Atlanteans, and places them north of Aquilonia, the westernmost Hyborian kingdom.\n\nThe stories give a picture of the land. Black Colossus describes a wild, grim hill-country far to the north, beyond the last Hyborian outposts, and has Conan say he was born there. Phoenix on the Sword describes hills, darkly wooded, under skies nearly always grey. Scarlet Citadel describes the Cimmerians as fierce, moody hillmen in a gloomy, cloudy land.\n\nThe essay states the placement north of Aquilonia; the texts do not give Cimmeria's size, rulers or borders beyond that.",
+    "zh": "随笔把辛梅里亚人描写为凶猛的野蛮人，未被入侵者驯服，但因与海伯利亚人接触而在进步。随笔称他们是亚特兰提斯人的后裔，并把他们置于阿奎罗尼亚以北，阿奎罗尼亚是最西的海伯利亚王国。\n\n故事描绘了这片土地。《黑色巨像》描写其为遥远北方、最后的海伯利亚前哨之外一片荒凉的多山之地，柯南说自己在那里出生。《剑上凤凰》描写森林茂密的山丘，天空几乎总是灰色。《猩红城堡》把辛梅里亚人描写为阴郁多变的山地人，生活在阴沉多云的土地上。\n\n随笔明确说辛梅里亚在阿奎罗尼亚以北；除此之外，原文没有给出其规模、统治者或边界。"
+  },
+  "facts": [
+    {
+      "en": "The essay places the Cimmerians north of Aquilonia, the westernmost Hyborian kingdom.",
+      "zh": "随笔把辛梅里亚人置于阿奎罗尼亚以北，阿奎罗尼亚是最西的海伯利亚王国。",
+      "work": "hyborian-age",
+      "quote": "North of Aquilonia, the westernmost Hyborian kingdom, are the Cimmerians"
+    },
+    {
+      "en": "The essay says the Cimmerians are descendants of the Atlanteans.",
+      "zh": "随笔称辛梅里亚人是亚特兰提斯人的后裔。",
+      "work": "hyborian-age",
+      "quote": "they are the descendents of the Atlanteans"
+    },
+    {
+      "en": "Black Colossus describes Cimmeria as a wild, grim hill-country far to the north.",
+      "zh": "《黑色巨像》把辛梅里亚描写为遥远北方一片荒凉的多山之地。",
+      "work": "black-colossus",
+      "quote": "a wild grim hill-country which lay far to the north, beyond the last outposts of the Hyborian nations"
+    },
+    {
+      "en": "Black Colossus has Conan say that he was born in Cimmeria.",
+      "zh": "《黑色巨像》中柯南说他出生在辛梅里亚。",
+      "work": "black-colossus",
+      "quote": "I was born in Cimmeria."
+    }
+  ]
+}

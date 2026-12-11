@@ -1,0 +1,25 @@
+{
+  "id": "himelian-mountains",
+  "summary": {
+    "en": "The Himelian mountains are the blue range of crags and hillmen named in the stories; the site places them above Vendhya.",
+    "zh": "希梅利亚山是故事中提到的蓝色山脉，居有山民；本站将其置于文迪亚上方。"
+  },
+  "body": {
+    "en": "The Hour of the Dragon calls the Himelian mountains blue and names a chief of the Himelian hillmen among a character's past roles. The Black Circle contrasts the streets of Peshkhauri with the crags of the Himelians. The site places the range above Vendhya, a choice drawn from the story's journeys.",
+    "zh": "《龙之时刻》称希梅利亚山为蓝色，并把希梅利亚山民的首领列为某人曾经的身份之一。《黑环之民》把佩什考里的街道与希梅利亚人的峭壁相对照。本站将此山脉置于文迪亚上方，这是本站据故事行程作出的选择。"
+  },
+  "facts": [
+    {
+      "en": "The Hour of the Dragon names a chief of the Himelian hillmen among a character's past roles.",
+      "zh": "《龙之时刻》把希梅利亚山民的首领列为某人曾经的身份之一。",
+      "work": "hour-of-the-dragon",
+      "quote": "a chief of the Himelian hillmen"
+    },
+    {
+      "en": "The Black Circle contrasts the streets of Peshkhauri with the crags of the Himelians.",
+      "zh": "《黑环之民》把佩什考里的街道与希梅利亚人的峭壁相对照。",
+      "work": "people-of-the-black-circle",
+      "quote": "Garments meant for the streets of Peshkhauri were scarcely appropriate for the crags of the Himelians"
+    }
+  ]
+}

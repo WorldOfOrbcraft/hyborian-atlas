@@ -1,0 +1,37 @@
+{
+  "id": "hyperborea",
+  "summary": {
+    "en": "Hyperborea is the rude, ancient northern Hyborian kingdom, first to rise in stone and later overthrown by a northern tribe.",
+    "zh": "许珀耳玻瑞亚是北方古老的海伯利亚王国，最早以石建城，后被北方部族推翻。"
+  },
+  "body": {
+    "en": "According to the essay, Hyperborea was the first Hyborian kingdom. It began as a crude fortress of boulders heaped up to repel tribal attack, built by a race that had only just left the polished stone age behind. The essay calls it a rude and barbaric kingdom.\n\nThe essay says the ancient kingdom was overthrown by one of the northern tribes, which kept the old name. Later Hyperborea resisted the golden-haired barbarians of the north, which drove the other Hyborian tribes out of the snow countries.\n\nThe site places Hyperborea in the north, north-west of Zamora, following the essay's directions. The texts do not give its exact borders.",
+    "zh": "据随笔所述，许珀耳玻瑞亚是第一个海伯利亚王国。它始于一座用巨石堆成、用以抵御部族袭击的粗陋堡垒，由一个刚刚走出磨光石器时代的民族建造。随笔称它为粗野而蛮荒的王国。\n\n随笔说，这个古老王国被北方的某个部族推翻，但该部族保留了旧名。之后，许珀耳玻瑞亚抵抗北方的金发蛮族，后者把其他海伯利亚部族逐出了雪地。\n\n本站依随笔方位，把许珀耳玻瑞亚置于北方、扎莫拉西北。原文没有给出确切边界。"
+  },
+  "facts": [
+    {
+      "en": "The essay calls Hyperborea the first Hyborian kingdom, rude and barbaric, which began as a fortress of boulders.",
+      "zh": "随笔称许珀耳玻瑞亚是第一个海伯利亚王国，粗野而蛮荒，始于一座石头堡垒。",
+      "work": "hyborian-age",
+      "quote": "the rude and barbaric kingdom of Hyperborea, which had its beginning in a crude fortress of boulders heaped to repel tribal attack"
+    },
+    {
+      "en": "A northern tribe overthrew the ancient kingdom but kept its old name.",
+      "zh": "一个北方部族推翻了这个古老王国，但保留了它的旧名。",
+      "work": "hyborian-age",
+      "quote": "The ancient kingdom of Hyperborea is overthrown by one of these northern tribes, which, however, retains the old name."
+    },
+    {
+      "en": "Hyperborea alone held out against the northern barbarians who drove other Hyborian tribes from the snow countries.",
+      "zh": "在北方蛮族把其他海伯利亚部族逐出雪地时，只有许珀耳玻瑞亚仍在抵抗。",
+      "work": "hyborian-age",
+      "quote": "except the ancient kingdom of Hyperborea, which resists their onslaught"
+    },
+    {
+      "en": "The essay places Zamora south-east of Hyperborea.",
+      "zh": "随笔把扎莫拉置于许珀耳玻瑞亚东南。",
+      "work": "hyborian-age",
+      "quote": "Southeast of Hyperborea a kingdom of the Zhemri has come into being, under the name of Zamora."
+    }
+  ]
+}

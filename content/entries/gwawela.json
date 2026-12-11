@@ -1,0 +1,12 @@
+{
+  "id": "gwawela",
+  "summary": { "en": "Gwawela is the nearest village across the river from Fort Tuscelan, lying south of the fort.", "zh": "格瓦维拉是图塞兰堡河对岸最近的村落，位于要塞以南。" },
+  "body": {
+    "en": "The texts name Gwawela as the nearest village across the river and say it lies south of the fort. A character is said to dwell there.\n\nThe site places it south of the fort on the far bank of the Black River; the placement is derived from the text.",
+    "zh": "原文称格瓦维拉是河对岸最近的村落，位于要塞以南。原文说有一名人物住在那里。\n\n本站将其置于要塞以南、黑河对岸，该位置由原文推导而来。"
+  },
+  "facts": [
+    { "en": "A character is said to dwell in Gwawela, the nearest village across the river.", "zh": "有人说某人住在格瓦维拉，那是河对岸最近的村落。", "work": "beyond-the-black-river", "quote": "He dwells in Gwawela, the nearest village across the river." },
+    { "en": "The text places Gwawela south of the fort.", "zh": "原文称格瓦维拉位于要塞以南。", "work": "beyond-the-black-river", "quote": "remember Gwawela is south of the fort" }
+  ]
+}

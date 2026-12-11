@@ -1,0 +1,25 @@
+{
+  "id": "darfar",
+  "summary": {
+    "en": "Darfar is a land beyond Stygia's southern frontier from which raids come north, as described in Red Nails.",
+    "zh": "达尔法是斯提吉亚南部边界以外的地区，据《红钉》所述，袭掠由此北上。"
+  },
+  "body": {
+    "en": "Red Nails describes raids that come up like a red wave from Darfar against the Stygian frontier, and says mercenary companies were sent south to guard the Darfar border. The texts give no account of the land's rulers, society or extent.\n\nThe site places Darfar beyond Stygia's southern frontier, derived from the direction of the raids in the story.",
+    "zh": "《红钉》把来自达尔法的袭掠比作北上的红色浪潮，冲击斯提吉亚边界，并称雇佣军被派往南方守卫达尔法边境。原文没有给出该地的统治者、社会或范围。\n\n本站把达尔法置于斯提吉亚南部边界以外，该位置由故事中袭掠的方向推出。"
+  },
+  "facts": [
+    {
+      "en": "Red Nails describes raids coming north from Darfar like a red wave against the Stygian frontier.",
+      "zh": "《红钉》把来自达尔法的袭掠比作北上的红色浪潮，冲击斯提吉亚边界。",
+      "work": "red-nails",
+      "quote": "the raids that come up like a red wave from Darfar"
+    },
+    {
+      "en": "Red Nails says mercenary companies were sent south to guard the Darfar border.",
+      "zh": "《红钉》称雇佣军被派往南方守卫达尔法边境。",
+      "work": "red-nails",
+      "quote": "Zarallo had brought his Free Companies south to guard the Darfar border."
+    }
+  ]
+}

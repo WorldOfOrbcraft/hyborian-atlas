@@ -1,0 +1,25 @@
+{
+  "id": "eastern-shore-race",
+  "summary": {
+    "en": "A human but non-Thurian people of the far-eastern shores whom the essay mentions only briefly.",
+    "zh": "极东海岸一个属人类但非图里安种族的民族，随笔只简短提及。"
+  },
+  "body": {
+    "en": "The essay says that on the far-eastern shores of the Continent lived another race, human but mysterious and non-Thurian, with which the Lemurians came into contact from time to time. The essay does not name this race.\n\nAfter the Cataclysm, Lemurian refugees reached the eastern coast and were enslaved by the ancient race already living there. The texts do not say more about that race. The site places this people on the far-eastern shore, following the essay (derived from the text).",
+    "zh": "随笔说，在大陆的极东海岸住着另一个种族，属人类，但神秘且非图里安，利莫里亚人时常与之接触。随笔没有给这个种族命名。\n\n大灾变之后，利莫里亚的逃亡者抵达东岸，被当地原有的古老种族奴役。原文对该种族没有更多描述。本站依随笔（推断自原文）把这个民族置于极东海岸。"
+  },
+  "facts": [
+    {
+      "en": "The essay says a human but non-Thurian race lived on the far-eastern shores.",
+      "zh": "随笔说极东海岸住着一个属人类但非图里安的种族。",
+      "work": "hyborian-age",
+      "quote": "On the far-eastern shores of the Continent there lived another race, human, but mysterious and non-Thurian"
+    },
+    {
+      "en": "The essay says the Lemurian refugees on the eastern coast were enslaved by the ancient race there.",
+      "zh": "随笔说逃到东岸的利莫里亚人被当地的古老种族奴役。",
+      "work": "hyborian-age",
+      "quote": "There they were enslaved by the ancient race which already dwelt there"
+    }
+  ]
+}

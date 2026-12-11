@@ -1,0 +1,19 @@
+{
+  "id": "eastern-deserts",
+  "summary": {
+    "en": "A wild and barren expanse of deserts lying east of Grondar, as the essay describes it.",
+    "zh": "随笔所述位于格隆达尔以东、荒凉贫瘠的荒漠。"
+  },
+  "body": {
+    "en": "The essay says that east of Grondar stretched a wild and barren expanse of deserts. The site draws the deserts beyond Grondar's eastern border, following the essay (derived from the text).\n\nThe essay gives no further detail on these deserts.",
+    "zh": "随笔说格隆达尔以东延伸着一片荒凉贫瘠的荒漠。本站依随笔（推断自原文）把荒漠画在格隆达尔东界之外。\n\n随笔对这些荒漠没有更多描述。"
+  },
+  "facts": [
+    {
+      "en": "The essay says a wild and barren expanse of deserts stretched east of Grondar.",
+      "zh": "随笔说格隆达尔以东延伸着一片荒凉的荒漠。",
+      "work": "hyborian-age",
+      "quote": "East of Grondar, whose people were less highly cultured than those of their kindred kingdoms, stretched a wild and barren expanse of deserts"
+    }
+  ]
+}

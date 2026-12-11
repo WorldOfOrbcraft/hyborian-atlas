@@ -1,0 +1,166 @@
+{
+  "work": "shadows-in-the-moonlight",
+  "places": [
+    {
+      "name": "Vilayet",
+      "kind": "sea",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "Vilayet is an Hyrkanian pond.", "about": "Vilayet is an inland sea that the speaker says is a Hyrkanian pond" },
+        { "quote": "The southwestern shore is held by the Hyrkanians for hundreds of miles.", "about": "the southwestern shore of Vilayet is held by the Hyrkanians for hundreds of miles" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "the marshes",
+      "kind": "other",
+      "within": null,
+      "relations": [
+        { "type": "borders", "of": "Vilayet", "quote": "finally reached the edge of the marshes that border this part of Vilayet." }
+      ],
+      "facts": [
+        { "quote": "I've been hiding in the morasses ever since.", "about": "marshes that border Vilayet, where Conan hid after the battle" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "the island",
+      "kind": "island",
+      "within": null,
+      "relations": [
+        { "type": "on-sea", "of": "Vilayet", "quote": "This is one of the many islands that dot this inland sea" }
+      ],
+      "facts": [
+        { "quote": "They are supposed to be uninhabited.", "about": "the island is one of many islands that are supposed to be uninhabited" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "the ruins on the plateau",
+      "kind": "ruin",
+      "within": "the island",
+      "relations": [],
+      "facts": [
+        { "quote": "And in the midst of that plateau rose a long broad structure of crumbling greenish stone.", "about": "a long broad structure of crumbling greenish stone stands in the midst of the plateau" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "the hills on the eastern shore",
+      "kind": "mountains",
+      "within": null,
+      "relations": [
+        { "type": "on-sea", "of": "Vilayet", "quote": "They dwell in the hills that border the eastern shore of this sea." }
+      ],
+      "facts": [
+        { "quote": "They dwell in the hills that border the eastern shore of this sea.", "about": "the hills bordering the eastern shore are where the gray man-apes live" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Akif",
+      "kind": "city",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "Akif of the purple gardens", "about": "Akif is a city of purple gardens, the seat of Shah Amurath" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Ilbars",
+      "kind": "river",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "I thought you all lay stiff on the steppe, by Ilbars River.", "about": "a battle was fought by the Ilbars River, where the Free Companions were trapped" },
+        { "quote": "A week ago Shah Amurath trapped us near the banks of Ilbars with fifteen thousand men.", "about": "Shah Amurath trapped the Free Companions near the banks of the Ilbars" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Turan",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "a band of invaders who were ravaging the borders of Turan", "about": "Turan's borders were ravaged by invaders" },
+        { "quote": "We hate the king of Turan, not each other.", "about": "Turan has a king whom the pirates hate" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Korb",
+      "kind": "region",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "We had been serving as mercenaries for a rebel prince in eastern Korb", "about": "a rebel prince ruled in eastern Korb" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Koth",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "the outlying dominions of Koth, Zamora and Turan", "about": "Koth has outlying dominions that the Free Companions plundered" },
+        { "quote": "because I would not marry a prince of Koth", "about": "Olivia refused to marry a prince of Koth" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Zamora",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "the outlying dominions of Koth, Zamora and Turan", "about": "Zamora has outlying dominions that the Free Companions plundered" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Ophir",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "I am a daughter of the King of Ophir", "about": "Olivia is a daughter of the King of Ophir" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Cimmeria",
+      "kind": "region",
+      "within": null,
+      "relations": [
+        { "type": "northwest-of", "of": "the kingdoms of her race", "quote": "She knew vaguely that the land he named lay far to the northwest, beyond the farthest boundaries of the different kingdoms of her race." }
+      ],
+      "facts": [
+        { "quote": "\"I am Conan, of Cimmeria,\" he grunted.", "about": "Conan is of Cimmeria" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Khrosha",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "Sergius of Khrosha, by Crom!", "about": "Sergius was known as a man of Khrosha" }
+      ],
+      "chapter": null
+    }
+  ],
+  "peoples": [
+    { "name": "Hyrkanians", "facts": [ { "quote": "The southwestern shore is held by the Hyrkanians for hundreds of miles.", "about": "the Hyrkanians hold the southwestern shore of Vilayet" } ] },
+    { "name": "kozaki", "facts": [ { "quote": "I was with the kozaki, as the Hyrkanian dogs called us.", "about": "the kozaki are the name the Hyrkanians gave to Conan's band" } ] },
+    { "name": "Free Companions", "facts": [ { "quote": "I was one of those dissolute rogues, the Free Companions, who burned and looted along the borders.", "about": "the Free Companions were mercenaries who looted along the borders" } ] },
+    { "name": "Kothians", "facts": [ { "quote": "a wild horde made up of men from many nations: Kothians, Zamorians, Brythunians, Corinthians, Shemites.", "about": "the pirate horde included Kothians, Zamorians, Brythunians, Corinthians and Shemites" } ] },
+    { "name": "gray man-apes", "facts": [ { "quote": "They dwell in the hills that border the eastern shore of this sea.", "about": "gray man-apes dwell in the hills of the eastern shore" } ] },
+    { "name": "Cimmerians", "facts": [ { "quote": "He came of a people bloody, grim and ferocious.", "about": "Cimmerians are a people described as bloody, grim and ferocious" } ] }
+  ],
+  "notes": "Chapter headings are present with no text between them, so chapter fields are null. Vilayet is called a sea ('this inland sea') and also 'an Hyrkanian pond'. The text places the hills on the eastern shore 'of this sea', which is taken to mean Vilayet. The island is unnamed. The Shah's Akif is named in the text. The Ilbars is called both 'Ilbars River' and 'Ilbars'. 'Vilayet' is the only sea name. The place 'Cimmeria' relation uses the quotation 'the kingdoms of her race' as the reference, which is not a named place. The 'the marshes' entry takes its relation from the sentence about reaching the edge of the marshes."
+}

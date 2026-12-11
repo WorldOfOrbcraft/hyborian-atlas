@@ -1,0 +1,31 @@
+{
+  "id": "barachan-isles",
+  "summary": {
+    "en": "The Barachan Isles are small islands off Zingara's south-western coast, the haunt of pirates and outlaws in several stories.",
+    "zh": "巴拉查群岛是辛加拉西南海岸外的小岛，在多部故事中是海盗与亡命之徒的聚集地。"
+  },
+  "body": {
+    "en": "Several stories place the Barachan Isles off Zingara's coast. Beyond the Black River says they lie south-west of Zingara, The Hour of the Dragon calls them small islands on the south-west coast, and The Pool of the Black One describes outlaws who infested them off the southern coast.\n\nThe texts do not give a count of the islands. The site places them south-west of Zingara, derived from these statements.",
+    "zh": "多部故事把巴拉查群岛置于辛加拉海岸外。《黑河彼岸》称其位于辛加拉西南，《龙之时刻》称其为西南海岸的小岛，《黑者之池》描写了在辛加拉南岸外滋扰的亡命之徒。\n\n原文没有给出岛屿的数目。本站据上述说法把群岛置于辛加拉西南，该位置由原文推出。"
+  },
+  "facts": [
+    {
+      "en": "Beyond the Black River says the Barachan Isles lie south-west of Zingara.",
+      "zh": "《黑河彼岸》称巴拉查群岛位于辛加拉西南。",
+      "work": "beyond-the-black-river",
+      "quote": "the pirates of the Barachan Isles, which lie southwest of Zingara"
+    },
+    {
+      "en": "The Hour of the Dragon describes them as small islands on Zingara's south-west coast.",
+      "zh": "《龙之时刻》称其为辛加拉西南海岸的小岛。",
+      "work": "hour-of-the-dragon",
+      "quote": "small islands on the southwestern coast of Zingara"
+    },
+    {
+      "en": "The Pool of the Black One describes outlaws infesting the islands off Zingara's southern coast.",
+      "zh": "《黑者之池》描写，亡命之徒在辛加拉南岸外的群岛上滋扰。",
+      "work": "pool-of-the-black-one",
+      "quote": "the outlaws who infested the Baracha Islands off the southern coast of Zingara"
+    }
+  ]
+}

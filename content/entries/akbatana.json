@@ -1,0 +1,19 @@
+{
+  "id": "akbatana",
+  "summary": {
+    "en": "A city with a palace, named in Black Colossus and placed in Shem by the site.",
+    "zh": "《黑色巨像》中提到的有宫殿的城市，本站将其置于闪之地。"
+  },
+  "body": {
+    "en": "Akbatana is named in Black Colossus as a city with a palace. A speaker in the story says he sleeps in a palace chamber there.\n\nThe texts do not describe the city's position. The site places Akbatana in Shem; this is the site's choice.",
+    "zh": "阿克巴塔纳在《黑色巨像》中被提及，是一座有宫殿的城市。故事中有一名说话者说他在那里的宫殿内室中睡觉。\n\n原文没有描述该城的位置。本站将阿克巴塔纳置于闪之地；这是本站的选择。"
+  },
+  "facts": [
+    {
+      "en": "A speaker says he sleeps in a palace chamber at Akbatana.",
+      "zh": "一名说话者说他睡在阿克巴塔纳的一间宫室中。",
+      "work": "black-colossus",
+      "quote": "I sleep in the palace chamber of Akbatana"
+    }
+  ]
+}

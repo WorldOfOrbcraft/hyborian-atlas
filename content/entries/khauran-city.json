@@ -1,0 +1,31 @@
+{
+  "id": "khauran-city",
+  "summary": {
+    "en": "The only large city of Khauran, a former Kothian principality on the edge of eastern Shem's deserts.",
+    "zh": "考兰唯一的大城，考兰是旧日科斯的一个公国，位于东闪荒漠的边缘。"
+  },
+  "body": {
+    "en": "Khauran is described in The Witch Shall Be Born as one of the principalities that once formed the eastern part of Koth's empire. Its city is the only city of any size in the realm.\n\nThe text describes the walls and towers of Khauran rising from open meadowland.\n\nThe texts say Khauran borders on the deserts of eastern Shem. The site derives the city's position from that border.",
+    "zh": "考兰在《女巫将生》中被描述为旧日科斯帝国东部的诸多公国之一。该城是这一疆域内唯一规模较大的城市。\n\n原文描述考兰的城墙与塔楼从开阔的草地中陡然拔起。\n\n原文称考兰紧邻东闪的荒漠。本站据此推导该城的位置。"
+  },
+  "facts": [
+    {
+      "en": "Khauran city is the only city of any size in its realm.",
+      "zh": "考兰城是其疆域内唯一规模较大的城市。",
+      "work": "witch-shall-be-born",
+      "quote": "The city of Khauran is the only city of any magnitude in the realm"
+    },
+    {
+      "en": "The walls and towers of Khauran rise sheer out of the meadowlands.",
+      "zh": "考兰的城墙与塔楼从草地中陡然拔起。",
+      "work": "witch-shall-be-born",
+      "quote": "the walls and towers of Khauran rose sheer out of the meadowlands"
+    },
+    {
+      "en": "Khauran borders on the deserts of eastern Shem.",
+      "zh": "考兰紧邻东闪的荒漠。",
+      "work": "witch-shall-be-born",
+      "quote": "bordering on the very deserts of eastern Shem"
+    }
+  ]
+}

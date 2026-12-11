@@ -1,0 +1,214 @@
+[
+ {
+  "id": "hyborian-age",
+  "en": "The Hyborian Age (part one, to “the world of Conan’s time”)",
+  "zh": "《海伯利亚时代》（第一部分，至“柯南的时代”）",
+  "published": "1936-02/1936-11",
+  "venue": "The Phantagraph (Feb, Aug, Oct–Nov 1936)",
+  "text": "https://en.wikisource.org/wiki/The_Hyborian_Age",
+  "series": "essay",
+  "status": "verified"
+ },
+ {
+  "id": "shadow-kingdom",
+  "en": "The Shadow Kingdom",
+  "zh": "《影子王国》",
+  "published": "1929-08",
+  "venue": "Weird Tales 14 no. 2",
+  "text": "https://en.wikisource.org/wiki/The_Shadow_Kingdom",
+  "series": "kull",
+  "status": "verified"
+ },
+ {
+  "id": "mirrors-tuzun-thune",
+  "en": "The Mirrors of Tuzun Thune",
+  "zh": "《图尊·图恩之镜》",
+  "published": "1929-09",
+  "venue": "Weird Tales 14 no. 3",
+  "text": "https://en.wikisource.org/wiki/The_Mirrors_of_Tuzun_Thune",
+  "series": "kull",
+  "status": "verified"
+ },
+ {
+  "id": "kings-of-the-night",
+  "en": "Kings of the Night",
+  "zh": "《夜之诸王》",
+  "published": "1930-11",
+  "venue": "Weird Tales 16 no. 5",
+  "text": "https://en.wikisource.org/wiki/Kings_of_the_Night",
+  "series": "kull",
+  "status": "verified"
+ },
+ {
+  "id": "phoenix-on-the-sword",
+  "en": "The Phoenix on the Sword",
+  "zh": "《剑上凤凰》",
+  "published": "1932-12",
+  "venue": "Weird Tales",
+  "text": "https://en.wikisource.org/wiki/The_Phoenix_on_the_Sword",
+  "series": "barbarian",
+  "status": "verified"
+ },
+ {
+  "id": "scarlet-citadel",
+  "en": "The Scarlet Citadel",
+  "zh": "《猩红城堡》",
+  "published": "1933-01",
+  "venue": "Weird Tales",
+  "text": "https://en.wikisource.org/wiki/The_Scarlet_Citadel",
+  "series": "barbarian",
+  "status": "verified"
+ },
+ {
+  "id": "tower-of-the-elephant",
+  "en": "The Tower of the Elephant",
+  "zh": "《象之塔》",
+  "published": "1933-03",
+  "venue": "Weird Tales",
+  "text": "https://en.wikisource.org/wiki/The_Tower_of_the_Elephant",
+  "series": "barbarian",
+  "status": "verified"
+ },
+ {
+  "id": "black-colossus",
+  "en": "Black Colossus",
+  "zh": "《黑色巨像》",
+  "published": "1933-06",
+  "venue": "Weird Tales",
+  "text": "https://en.wikisource.org/wiki/Black_Colossus",
+  "series": "barbarian",
+  "status": "verified"
+ },
+ {
+  "id": "slithering-shadow",
+  "en": "The Slithering Shadow (Xuthal of the Dusk)",
+  "zh": "《滑行之影》（又名《暮色中的苏塔尔》）",
+  "published": "1933-09",
+  "venue": "Weird Tales",
+  "text": "https://en.wikisource.org/wiki/The_Slithering_Shadow",
+  "series": "barbarian",
+  "status": "verified"
+ },
+ {
+  "id": "pool-of-the-black-one",
+  "en": "The Pool of the Black One",
+  "zh": "《黑者之池》",
+  "published": "1933-10",
+  "venue": "Weird Tales",
+  "text": "https://en.wikisource.org/wiki/The_Pool_of_the_Black_One",
+  "series": "barbarian",
+  "status": "verified"
+ },
+ {
+  "id": "rogues-in-the-house",
+  "en": "Rogues in the House",
+  "zh": "《屋中恶徒》",
+  "published": "1934-01",
+  "venue": "Weird Tales",
+  "text": "https://en.wikisource.org/wiki/Rogues_in_the_House",
+  "series": "barbarian",
+  "status": "verified"
+ },
+ {
+  "id": "shadows-in-the-moonlight",
+  "en": "Shadows in the Moonlight (Iron Shadows in the Moon)",
+  "zh": "《月光下的阴影》",
+  "published": "1934-04",
+  "venue": "Weird Tales",
+  "text": "https://en.wikisource.org/wiki/Shadows_in_the_Moonlight",
+  "series": "barbarian",
+  "status": "verified"
+ },
+ {
+  "id": "queen-of-the-black-coast",
+  "en": "Queen of the Black Coast",
+  "zh": "《黑海岸女王》",
+  "published": "1934-05",
+  "venue": "Weird Tales",
+  "text": "https://en.wikisource.org/wiki/Queen_of_the_Black_Coast",
+  "series": "barbarian",
+  "status": "verified"
+ },
+ {
+  "id": "devil-in-iron",
+  "en": "The Devil in Iron",
+  "zh": "《铁中恶魔》",
+  "published": "1934-08",
+  "venue": "Weird Tales",
+  "text": "https://en.wikisource.org/wiki/The_Devil_in_Iron",
+  "series": "barbarian",
+  "status": "verified"
+ },
+ {
+  "id": "people-of-the-black-circle",
+  "en": "The People of the Black Circle",
+  "zh": "《黑环之民》",
+  "published": "1934-09/1934-11",
+  "venue": "Weird Tales",
+  "text": "https://en.wikisource.org/wiki/The_People_of_the_Black_Circle",
+  "series": "barbarian",
+  "status": "verified"
+ },
+ {
+  "id": "witch-shall-be-born",
+  "en": "A Witch Shall Be Born",
+  "zh": "《女巫将生》",
+  "published": "1934-12",
+  "venue": "Weird Tales",
+  "text": "https://en.wikisource.org/wiki/A_Witch_Shall_Be_Born",
+  "series": "barbarian",
+  "status": "verified",
+  "fetch": "https://en.wikisource.org/wiki/Avon_Fantasy_Reader/Issue_10/A_Witch_Shall_Be_Born",
+  "note": "Wikisource text is transcribed from the 1949 Avon Fantasy Reader 10 reprint; its editorial introduction is not used."
+ },
+ {
+  "id": "jewels-of-gwahlur",
+  "en": "Jewels of Gwahlur",
+  "zh": "《瓜卢尔之珠》",
+  "published": "1935-03",
+  "venue": "Weird Tales",
+  "text": "https://en.wikisource.org/wiki/Jewels_of_Gwahlur",
+  "series": "barbarian",
+  "status": "verified"
+ },
+ {
+  "id": "beyond-the-black-river",
+  "en": "Beyond the Black River",
+  "zh": "《黑河彼岸》",
+  "published": "1935-05/1935-06",
+  "venue": "Weird Tales",
+  "text": "https://en.wikisource.org/wiki/Beyond_the_Black_River",
+  "series": "barbarian",
+  "status": "verified"
+ },
+ {
+  "id": "shadows-in-zamboula",
+  "en": "Shadows in Zamboula",
+  "zh": "《赞布拉之影》",
+  "published": "1935-11",
+  "venue": "Weird Tales",
+  "text": "https://en.wikisource.org/wiki/Shadows_in_Zamboula",
+  "series": "barbarian",
+  "status": "verified"
+ },
+ {
+  "id": "hour-of-the-dragon",
+  "en": "The Hour of the Dragon",
+  "zh": "《龙之时刻》",
+  "published": "1935-12/1936-04",
+  "venue": "Weird Tales",
+  "text": "https://en.wikisource.org/wiki/The_Hour_of_the_Dragon",
+  "series": "barbarian",
+  "status": "verified"
+ },
+ {
+  "id": "red-nails",
+  "en": "Red Nails",
+  "zh": "《红钉》",
+  "published": "1936-07/1936-10",
+  "venue": "Weird Tales",
+  "text": "https://en.wikisource.org/wiki/Red_Nails",
+  "series": "barbarian",
+  "status": "verified"
+ }
+]

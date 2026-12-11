@@ -1,0 +1,219 @@
+{
+  "work": "queen-of-the-black-coast",
+  "places": [
+    {
+      "name": "Argos",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "I came into Argos seeking employment", "about": "Conan came into Argos seeking employment" },
+        { "quote": "licensed master-shipman of the ports of Argos", "about": "Argos has ports, from which trading ships sail" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Zingara",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "the ports of Zingara and Argos and the southern coasts", "about": "Zingara has ports, with trading craft sailing between them and the southern coasts" },
+        { "quote": "I have ranged the sea from the coasts of Zingara to the fires of the ultimate south", "about": "the coasts of Zingara are the start of a long range of sea travel" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Shem",
+      "kind": "region",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "They sighted the coast of Shem", "about": "the Argus sighted the coast of Shem, with meadowlands and towers" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Stygia",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "They had passed the southern borders of Stygia", "about": "the Argus passed the southern borders of Stygia" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Cush",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "the coasts of Cush", "about": "the Argus sailed along the coasts of Cush" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Khemi",
+      "kind": "city",
+      "within": null,
+      "relations": [
+        { "type": "on-sea", "of": "the ocean", "quote": "the broad bay where the Styx river emptied its gigantic flood into the ocean, and the massive black castles of Khemi loomed over the blue waters" }
+      ],
+      "facts": [
+        { "quote": "the massive black castles of Khemi loomed over the blue waters", "about": "Khemi has massive black castles overlooking a bay" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Styx",
+      "kind": "river",
+      "within": null,
+      "relations": [
+        { "type": "flows-into", "of": "the ocean", "quote": "where the Styx river emptied its gigantic flood into the ocean" }
+      ],
+      "facts": [],
+      "chapter": null
+    },
+    {
+      "name": "Zarkheba",
+      "kind": "river",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "This is the river Zarkheba, which is Death", "about": "the Zarkheba is a poisonous river, which the black people shun" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "the ruined city on the Zarkheba",
+      "kind": "ruin",
+      "within": null,
+      "relations": [
+        { "type": "on-river", "of": "Zarkheba", "quote": "My lover, I believe there is a city somewhere on that river." }
+      ],
+      "facts": [
+        { "quote": "the ghost of a city on which they looked", "about": "a ruined city of stone and jungle stands on the river" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "the Well of Skelos",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "blacker than the Well of Skelos", "about": "the Well of Skelos is a byword for blackness" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "the black coast",
+      "kind": "region",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "She is called the queen of the black coast.", "about": "Bêlit is called the queen of the black coast, a region of raiding" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Askalon",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "whose fathers were kings of Askalon", "about": "Bêlit's fathers were kings of Askalon" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Nordheim",
+      "kind": "region",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "the golden-haired Æsir of Nordheim", "about": "the Æsir come from Nordheim" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Koth",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "of the finest workmanship of Koth", "about": "Conan's hauberk and greaves are of Kothian workmanship" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Nemedia",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "the fine ring-mail which sheathed his arms and legs was of Nemedia", "about": "Conan's ring-mail is of Nemedian make" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Aquilonia",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "the blade at his girdle was a great Aquilonian broadsword", "about": "Conan's broadsword is Aquilonian" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Ophir",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "his gorgeous scarlet cloak could have been spun nowhere but in Ophir", "about": "Conan's scarlet cloak is an Ophirean fabric" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Shushan",
+      "kind": "city",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "a sated emperor of Shushan", "about": "the emperor of Shushan is an image of luxury" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Zamora",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "When I was a thief in Zamora I learned of him.", "about": "Conan was a thief in Zamora" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Shumir",
+      "kind": "city",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "he was born in ancient Shumir", "about": "the god Bel was born in ancient Shumir" }
+      ],
+      "chapter": null
+    }
+  ],
+  "peoples": [
+    { "name": "Argosean sailors", "facts": [ { "quote": "They were characteristic Argosean sailors, short and stockily built.", "about": "the Argosean sailors on the Argus are short and stocky" } ] },
+    { "name": "Hyrkanians", "facts": [ { "quote": "I learned archery among the Hyrkanians", "about": "Conan learned archery among the Hyrkanians" } ] },
+    { "name": "Stygians", "facts": [ { "quote": "the warriors of prehistoric Stygia", "about": "the warriors of prehistoric Stygia were dark-skinned, hawk-faced men with bows" } ] },
+    { "name": "Shemites", "facts": [ { "quote": "She is a Shemite woman, who leads black raiders.", "about": "Bêlit is a Shemite woman who leads black raiders" } ] },
+    { "name": "the black people", "facts": [ { "quote": "The black people shun it.", "about": "the black people of the coast shun the Zarkheba" } ] }
+  ],
+  "notes": "Chapter headings (Chapter I to V) are present in the file with no text between them, so chapter fields are null.'Bêlit' is spelled with an accent in the file and also as 'Bêit' once and 'Belit' once; the accented form is used here. The Styx is named here as a river that flows into the ocean at the bay of Khemi. The river Zarkheba is a separate river. The Well of Skelos is named only as a comparison of blackness. The island kingdoms that Bêlit used to recruit buccaneers are named in the text ('the island kingdoms'); they are not listed as a place because no spatial relation is given apart from 'southward'. The phrase 'the black coast' is used for the region Bêlit rules; the text also calls it 'the blade coast' once, which looks like a typo and is not used."
+}

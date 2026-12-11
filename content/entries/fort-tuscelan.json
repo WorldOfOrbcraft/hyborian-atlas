@@ -1,0 +1,13 @@
+{
+  "id": "fort-tuscelan",
+  "summary": { "en": "Fort Tuscelan is a frontier fort on the eastern bank of the Black River, which the texts call the last outpost of a civilized world.", "zh": "图塞兰堡是黑河（Black River）东岸的边境要塞，原文称它是文明世界的最后一处哨站。" },
+  "body": {
+    "en": "The fort stands on the eastern bank of the Black River. The texts put Velitrium nineteen miles away and call the fort the last outpost of a civilized world.\n\nThe site converts those miles to degrees on its sphere. The placement is derived from the text.",
+    "zh": "图塞兰堡位于黑河（Black River）东岸。原文称维利特里乌姆距此十九英里，并称该堡是文明世界的最后一处哨站。\n\n本站将这些英里按照本图的球面换算为度，该位置由原文推导而来。"
+  },
+  "facts": [
+    { "en": "The fort stands on the eastern bank of the Black River.", "zh": "图塞兰堡位于黑河（Black River）东岸。", "work": "beyond-the-black-river", "quote": "Fort Tuscelan stood on the eastern bank of Black River" },
+    { "en": "The texts put Velitrium nineteen miles away.", "zh": "原文称维利特里乌姆距此十九英里。", "work": "beyond-the-black-river", "quote": "It was nineteen miles to Velitrium" },
+    { "en": "The fort is described as the last outpost of a civilized world.", "zh": "该堡被描述为文明世界的最后一处哨站。", "work": "beyond-the-black-river", "quote": "Fort Tuscelan was the last outpost of a civilized world" }
+  ]
+}

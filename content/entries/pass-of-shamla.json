@@ -1,0 +1,25 @@
+{
+  "id": "pass-of-shamla",
+  "summary": {
+    "en": "A pass dividing the Kothian uplands from the southern desert, through which the wealth of north and south flowed.",
+    "zh": "分隔科斯高地与南方荒漠的隘口，南北的财富经此流通。"
+  },
+  "body": {
+    "en": "The Pass of Shamla is named in Black Colossus as a pass. The text describes it as a distinct geographical division between the Kothian uplands and the southern desert.\n\nAn army is said to look down on the pass, through which the wealth of the north and south flowed.\n\nThe site derives the pass's place from this division between the two regions. The texts do not give its exact coordinates.",
+    "zh": "沙姆拉隘口在《黑色巨像》中是一处隘口。原文称它明确地分隔了科斯高地与南方荒漠。\n\n故事称一支军队俯瞰此隘口，南北的财富都经由这里。\n\n本站依据它对两个地区的分隔来推导其位置。原文没有给出确切坐标。"
+  },
+  "facts": [
+    {
+      "en": "The pass marks a distinct division between the Kothian uplands and the southern desert.",
+      "zh": "该隘口明确分隔了科斯高地与南方荒漠。",
+      "work": "black-colossus",
+      "quote": "marking a distinct geographical division between the Kothian uplands and the southern desert"
+    },
+    {
+      "en": "The wealth of the north and south was said to pass through the pass.",
+      "zh": "据说南北的财富都经过此隘口。",
+      "work": "black-colossus",
+      "quote": "The army looked down on the Pass of Shamla, through which flowed the wealth of the north and the south"
+    }
+  ]
+}

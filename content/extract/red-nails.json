@@ -1,0 +1,310 @@
+{
+  "work": "red-nails",
+  "places": [
+    {
+      "name": "Sukhmet",
+      "kind": "town",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "the border town of Sukhmet amidst the level grasslands, where desperate adventurers of many races guard the Stygian frontier against the raids that come up like a red wave from Darfar", "about": "a border town amid level grasslands where Zarallo's mercenaries guard the Stygian frontier" },
+        { "quote": "Sukhmet's a long way from salt water.", "about": "Sukhmet lies far inland from the sea" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Darfar",
+      "kind": "region",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "Zarallo had brought his Free Companies south to guard the Darfar border.", "about": "the Darfar border, guarded by Zarallo's Free Companies, lies to the south" },
+        { "quote": "the raids that come up like a red wave from Darfar", "about": "raids come north from Darfar against the Stygian frontier" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Stygia",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "The Stygians would have had you skinned.", "about": "the Stygians pursue deserters and outlaws" },
+        { "quote": "a tribe of the Tlazitlans rebelled against the Stygian king", "about": "the Tlazitlans rebelled against the Stygian king before fleeing south" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Lake Zuad",
+      "kind": "lake",
+      "within": null,
+      "relations": [
+        { "type": "near", "of": "Kush", "quote": "They live on the shores of Lake Zuad, near the border of Kush." }
+      ],
+      "facts": [
+        { "quote": "I dwelt in my palace by the shores of Lake Zuad", "about": "Tascela once had a palace on the shores of Lake Zuad" },
+        { "quote": "Your people came from Lake Zuad?", "about": "the Tlazitlans of Xuchotl came from Lake Zuad" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Kush",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "That's what the black people of Kush call the Apples of Derketa.", "about": "the black people of Kush name the poisonous fruit the Apples of Derketa" },
+        { "quote": "I'm a Kushite!", "about": "one of the speakers is a Kushite" }
+      ],
+      "chapter": null,
+      "notes": "Text does not give Kush's position; 'near the border of Kush' is recorded on Lake Zuad."
+    },
+    {
+      "name": "Kushite coast",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "I jumped overboard one night and swam ashore when we were anchored off the Kushite coast.", "about": "a coast where Valeria's ship anchored and she swam ashore" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Zabhela",
+      "kind": "other",
+      "within": "Kushite coast",
+      "relations": [],
+      "facts": [
+        { "quote": "Off Zabhela, it was.", "about": "the place on the Kushite coast where Valeria jumped overboard" }
+      ],
+      "chapter": null,
+      "notes": "Named as a place off the Kushite coast; kind is not stated and is recorded as other."
+    },
+    {
+      "name": "Xuchotl",
+      "kind": "city",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "in the midst of that plain rose the walls and towers of a city", "about": "a walled city standing in the midst of a plain surrounded by forest" },
+        { "quote": "Xuchotl is built in the shape of an oval.", "about": "the city is oval in plan" },
+        { "quote": "The whole city is built like one giant palace under one great roof.", "about": "the city is one great palace of many tiers under one roof" },
+        { "quote": "There are no streets in Xuchotl,", "about": "the city has no streets, squares or open courts" },
+        { "quote": "The only doors opening into the outer world are the city gates, through which no living man has passed for fifty years.", "about": "the city gates have not been used for fifty years" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Tecuhltli",
+      "kind": "other",
+      "within": "Xuchotl",
+      "relations": [
+        { "type": "west-of", "of": "Xotalanc", "quote": "Tecuhltli dwelt in the western quarter of the city, Xotalanc in the eastern" }
+      ],
+      "facts": [
+        { "quote": "Tecuhltli, which took its name from its prince, occupies the western end of the oval.", "about": "the Tecuhltli quarter, named after its prince, lies at the western end of Xuchotl" },
+        { "quote": "We have never set foot outside the walls.", "about": "the Tecuhltli people have never left the city" }
+      ],
+      "chapter": null,
+      "notes": "Recorded as a quarter and clan stronghold (the Tecuhltli castle) inside Xuchotl; kind 'other' used because the text calls it a quarter, castle and clan."
+    },
+    {
+      "name": "Xotalanc",
+      "kind": "other",
+      "within": "Xuchotl",
+      "relations": [
+        { "type": "east-of", "of": "Tecuhltli", "quote": "Tecuhltli dwelt in the western quarter of the city, Xotalanc in the eastern" }
+      ],
+      "facts": [
+        { "quote": "The people of Xotalanc likewise fortified the eastern quarter of the city", "about": "the Xotalanc quarter is the eastern quarter of Xuchotl, fortified against Tecuhltli" },
+        { "quote": "They who dwell by the eastern gate.", "about": "the Xotalanc people dwell by the eastern gate" }
+      ],
+      "chapter": null,
+      "notes": "Recorded as a quarter and clan; kind 'other'."
+    },
+    {
+      "name": "quarter by the southern gate",
+      "kind": "other",
+      "within": "Xuchotl",
+      "relations": [],
+      "facts": [
+        { "quote": "Tolkemec did likewise with the quarter by the southern gate.", "about": "Tolkemec fortified the quarter by the southern gate of Xuchotl" }
+      ],
+      "chapter": null,
+      "notes": "Text names the quarter only by its gate and by Tolkemec's rule; the text also spells the name 'Totkemec' once."
+    },
+    {
+      "name": "Great Hall",
+      "kind": "other",
+      "within": "Xuchotl",
+      "relations": [],
+      "facts": [
+        { "quote": "The nearest approach to a street is the Great Hall which traverses the city from the north gate to the south gate.", "about": "the Great Hall runs through Xuchotl from the north gate to the south gate" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Halls of Silence",
+      "kind": "other",
+      "within": "Xuchotl",
+      "relations": [
+        { "type": "between", "of": "Tecuhltli", "quote": "The halls and chambers between Tecuhltli and Xotalanc are a disputed region, owned by no man." }
+      ],
+      "facts": [
+        { "quote": "the Halls of Silence", "about": "the disputed halls and chambers between the rival castles are called the Halls of Silence" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "catacombs",
+      "kind": "other",
+      "within": "Xuchotl",
+      "relations": [],
+      "facts": [
+        { "quote": "They went into the pits below the city and built a wall cutting off the western end of the catacombs, where lie the bodies of the ancient Xuchotlans", "about": "beneath Xuchotl lie catacombs with the bodies of the ancient Xuchotlans and Tlazitlans" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Chamber of Tezcoti",
+      "kind": "other",
+      "within": "Xuchotl",
+      "relations": [],
+      "facts": [
+        { "quote": "In the Chamber of Tezcoti the Burning Skull slew Chicmec", "about": "a chamber in Xuchotl where the Burning Skull killed Chicmec" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Himelian mountains",
+      "kind": "mountains",
+      "within": null,
+      "relations": [
+        { "type": "north-of", "of": "Vendhya", "quote": "the Himelian mountains above the borders of Vendhya" }
+      ],
+      "facts": [
+        { "quote": "a war chief of the Afghulis who live in the Himelian mountains above the borders of Vendhya", "about": "the Afghulis live in the Himelian mountains" }
+      ],
+      "chapter": null,
+      "notes": "'above the borders of Vendhya' is read as north-of; the text does not say 'north'."
+    },
+    {
+      "name": "Vendhya",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "the Himelian mountains above the borders of Vendhya", "about": "Vendhya has borders below the Himelian mountains" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Kosala",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "they came from the east, long ago, from Old Kosala", "about": "the Xuchotlans came originally from Old Kosala in the east" },
+        { "quote": "These people favor the Kosalans.", "about": "the carved figures in the city resemble Kosalans" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Turan",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "must be as big as the king of Turan's seraglio", "about": "Valeria compares the palace's size to the seraglio of the king of Turan" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Punt",
+      "kind": "region",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "That's what the people of Punt call them.", "about": "the people of Punt call the green fire-stones by the name of petrified serpents' eyes" }
+      ],
+      "chapter": null,
+      "notes": "Named only as the home of a people; kind 'region' is a guess."
+    },
+    {
+      "name": "Shem",
+      "kind": "region",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "The Zingarans sank my last ship off the Shemite shore", "about": "a ship was sunk off the Shemite shore" }
+      ],
+      "chapter": null,
+      "notes": "Text uses 'Shemite shore' and 'Shemites'; kind 'region' is a guess."
+    },
+    {
+      "name": "Zingara",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "Aquilonia lies beyond the lands of the Stygians and the Shemites, beyond Argos and Zingara", "about": "Zingara is among the lands that lie between Aquilonia and the Xuchotl people's home" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Argos",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "Aquilonia lies beyond the lands of the Stygians and the Shemites, beyond Argos and Zingara", "about": "Argos is among the lands that lie between Aquilonia and the speaker's home" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Aquilonia",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "Aquilonia lies beyond the lands of the Stygians and the Shemites, beyond Argos and Zingara; and Cimmeria lies beyond Aquilonia.", "about": "Aquilonia lies beyond Stygia, Shem, Argos and Zingara, as Olmec has read in the books of his fathers" },
+        { "quote": "I am from Aquilonia,", "about": "Valeria is from Aquilonia" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Cimmeria",
+      "kind": "people-land",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "Cimmeria lies beyond Aquilonia.", "about": "Cimmeria lies beyond Aquilonia" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Black Countries",
+      "kind": "region",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "The people of the Black Countries are generally hostile to strangers.", "about": "the people of the Black Countries are hostile to strangers" }
+      ],
+      "chapter": null
+    }
+  ],
+  "peoples": [
+    { "name": "Tlazitlans", "facts": [ { "quote": "They're called Tlazitlans.", "about": "the people of Xuchotl are Tlazitlans from the shores of Lake Zuad" }, { "quote": "a tribe of the Tlazitlans rebelled against the Stygian king", "about": "the Tlazitlans rebelled against the Stygian king and fled south" } ] },
+    { "name": "Xotalancas", "facts": [ { "quote": "the men of Xotalanc", "about": "the enemy clan of the Xotalancas in Xuchotl" } ] },
+    { "name": "Tecuhltli people", "facts": [ { "quote": "It was a shuddering whisper of fear from the people of Tecuhltli.", "about": "the Tecuhltli clan, fearful of the Burning Skull" } ] },
+    { "name": "Afghulis", "facts": [ { "quote": "a war chief of the Afghulis who live in the Himelian mountains above the borders of Vendhya", "about": "the Afghulis live in the Himelian mountains above Vendhya" } ] },
+    { "name": "Zuagirs", "facts": [ { "quote": "I was a chief of the Zuagirs once", "about": "the Zuagirs are desert men who live by plundering caravans" } ] },
+    { "name": "Khitans", "facts": [ { "quote": "I've looted enough from the Khitan caravans", "about": "Khitan caravans are a source of loot" } ] },
+    { "name": "Kosalans", "facts": [ { "quote": "These people favor the Kosalans.", "about": "the carved figures in Xuchotl resemble Kosalans" } ] },
+    { "name": "Stygians", "facts": [ { "quote": "The Stygians would have had you skinned.", "about": "the Stygians pursue deserters" } ] },
+    { "name": "Shemites", "facts": [ { "quote": "Jade, or I'm a Shemite!", "about": "Shemites are named as a people in an oath" } ] },
+    { "name": "Zingarans", "facts": [ { "quote": "The Zingarans sank my last ship off the Shemite shore", "about": "Zingarans sank a ship off the Shemite shore" } ] },
+    { "name": "Cimmerians", "facts": [ { "quote": "I am Conan, a Cimmerian,", "about": "Conan is a Cimmerian" } ] }
+  ],
+  "notes": "Text is a Wikisource transcription. The dragon-forest and the open savannas and the plain around Xuchotl are unnamed and not recorded. 'The great forest' is mentioned by Olmec and Techotl but has no name. Chapter headings in the body are absent except '5. Twenty Red Nails' at line 996, so chapter is left null throughout. Places in the Tecuhltli/Xotalanc feud are recorded as quarters/clans (kind other). Kush is recorded as kingdom; the text does not state its kind. 'Zabhela' kind is not stated. 'Totkemec' appears once for Tolkemec (typo in source). Argos and Zingara are named only in Olmec's list of lands between Aquilonia and his own knowledge; no direction is given. Olmec's quote about Aquilonia's position is recorded as a fact, not a relation."
+}

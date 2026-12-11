@@ -1,0 +1,37 @@
+{
+  "id": "zingara",
+  "summary": {
+    "en": "Zingara is a south-western kingdom on the sea, formed from mixed peoples and torn by civil wars in The Hour of the Dragon.",
+    "zh": "辛加拉是西南临海的王国，由混合民族形成，在《龙之时刻》中陷入内战。"
+  },
+  "body": {
+    "en": "The essay says that the kingdom of Zingara came out of mingled elements: an earlier mixed race was conquered by a roving tribe of Hybori. It places Zingara to the south-west of the Hyborian kingdoms, and says its people share the darkness of complexion of the Zamorians.\n\nIn The Hour of the Dragon, a Poitanian count argues that Zingara is torn apart by civil wars, with half a dozen princes striving against each other. The Alimane river separates the plains of Poitain in Aquilonia from the plains of Zingara.\n\nThe site places Zingara south-west of the Hyborian kingdoms, on the sea and across the Alimane from Poitain. The placement note calls this derived, and the texts do not give exact borders.",
+    "zh": "随笔说，辛加拉王国由多种血统交融而成：较早的混血民族被一支游牧的希博里部族征服，随后二者融合。随笔把辛加拉人与扎莫拉人并列，称两族肤色同样深暗。\n\n《龙之时刻》中，一位普瓦坦伯爵主张让辛加拉与普瓦坦联合，理由是辛加拉被内战撕裂，多位王公彼此争斗。阿利曼河（Alimane）把阿奎罗尼亚的普瓦坦平原与辛加拉平原隔开。\n\n本站把辛加拉置于海伯利亚诸国西南，临海，隔阿利曼河与普瓦坦相望。该位置说明标注为推导所得，原文未给出确切边界。"
+  },
+  "facts": [
+    {
+      "en": "The essay says the kingdom of Zingara came from mingled elements, later conquered by a roving tribe of Hybori.",
+      "zh": "随笔说辛加拉王国由混合的民族形成，后又被一支游牧的希博里部族征服。",
+      "work": "hyborian-age",
+      "quote": "and from these mingled elements came the kingdom of Zingara."
+    },
+    {
+      "en": "The essay places Zingara to the south-west of Zamora and the Hyborian kingdoms.",
+      "zh": "随笔把辛加拉置于扎莫拉与海伯利亚诸国的西南。",
+      "work": "hyborian-age",
+      "quote": "Zamora lies to the east, and Zingara to the southwest of these kingdoms"
+    },
+    {
+      "en": "The Alimane is the only river separating the plains of Poitain from the plains of Zingara.",
+      "zh": "阿利曼河是把普瓦坦平原与辛加拉平原隔开的唯一河流。",
+      "work": "hour-of-the-dragon",
+      "quote": "to the south only the Alimane separated the plains of Poitain from the plains of Zingara"
+    },
+    {
+      "en": "A Poitanian count in The Hour of the Dragon says Zingara is torn asunder by civil wars.",
+      "zh": "《龙之时刻》中一位普瓦坦伯爵称辛加拉被内战撕裂。",
+      "work": "hour-of-the-dragon",
+      "quote": "Half a dozen princes strive against each other, and the country is torn asunder by civil wars."
+    }
+  ]
+}

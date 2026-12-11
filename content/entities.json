@@ -1,0 +1,1267 @@
+{
+ "entities": [
+  {
+   "id": "valusia",
+   "type": "kingdom",
+   "name": {
+    "en": "Valusia",
+    "zh": "瓦卢西亚"
+   },
+   "basis": "derived",
+   "evidence": [
+    {
+     "work": "hyborian-age",
+     "quote": "Valusia was the western-most kingdom of the Thurian Continent"
+    }
+   ],
+   "note": {
+    "en": "Drawn at the western edge of the Thurian Continent, as the essay says.",
+    "zh": "按随笔所说画在图里安大陆最西端。"
+   }
+  },
+  {
+   "id": "grondar",
+   "type": "kingdom",
+   "name": {
+    "en": "Grondar",
+    "zh": "格隆达尔"
+   },
+   "basis": "derived",
+   "evidence": [
+    {
+     "work": "hyborian-age",
+     "quote": "Grondar the eastern-most"
+    }
+   ],
+   "note": {
+    "en": "Drawn as the easternmost of the six kingdoms, with deserts beyond it.",
+    "zh": "按随笔画作六国中最东的一国，其东为荒漠。"
+   }
+  },
+  {
+   "id": "kamelia",
+   "type": "kingdom",
+   "name": {
+    "en": "Kamelia",
+    "zh": "卡梅利亚"
+   },
+   "basis": "assumed",
+   "evidence": [
+    {
+     "work": "hyborian-age",
+     "quote": "dominated by the kingdoms of Kamelia, Valusia, Verulia, Grondar, Thule and Commoria"
+    }
+   ],
+   "note": {
+    "en": "The essay names Kamelia but does not place it; the site puts it north-east of Valusia.",
+    "zh": "随笔只列出卡梅利亚之名而未给方位；本站置于瓦卢西亚东北。"
+   }
+  },
+  {
+   "id": "verulia",
+   "type": "kingdom",
+   "name": {
+    "en": "Verulia",
+    "zh": "维鲁利亚"
+   },
+   "basis": "assumed",
+   "evidence": [
+    {
+     "work": "hyborian-age",
+     "quote": "These peoples spoke a similar language, arguing a common origin."
+    }
+   ],
+   "note": {
+    "en": "Unplaced in the texts; the site puts it in the middle of the continent.",
+    "zh": "原文未给方位；本站置于大陆中部。"
+   }
+  },
+  {
+   "id": "thule",
+   "type": "kingdom",
+   "name": {
+    "en": "Thule",
+    "zh": "图勒"
+   },
+   "basis": "assumed",
+   "evidence": [
+    {
+     "work": "hyborian-age",
+     "quote": "dominated by the kingdoms of Kamelia, Valusia, Verulia, Grondar, Thule and Commoria"
+    }
+   ],
+   "note": {
+    "en": "Unplaced in the texts; the site puts it in the north.",
+    "zh": "原文未给方位；本站置于北部。"
+   }
+  },
+  {
+   "id": "commoria",
+   "type": "kingdom",
+   "name": {
+    "en": "Commoria",
+    "zh": "科莫里亚"
+   },
+   "basis": "assumed",
+   "evidence": [
+    {
+     "work": "hyborian-age",
+     "quote": "the wars between Valusia and Commoria"
+    }
+   ],
+   "note": {
+    "en": "The essay tells of wars with Valusia; the site makes them neighbours, Commoria to the south-east.",
+    "zh": "随笔提到它与瓦卢西亚交战；本站把两国画成邻国，科莫里亚在东南。"
+   }
+  },
+  {
+   "id": "atlantis",
+   "type": "kingdom",
+   "name": {
+    "en": "Atlantis",
+    "zh": "亚特兰蒂斯"
+   },
+   "basis": "derived",
+   "evidence": [
+    {
+     "work": "hyborian-age",
+     "quote": "the Atlanteans, who dwelt on a small continent between the Pictish Islands and the main, or Thurian Continent"
+    },
+    {
+     "work": "hyborian-age",
+     "quote": "Atlantis and Lemuria sank"
+    }
+   ],
+   "note": {
+    "en": "A small continent between the Pictish Islands and the Thurian Continent; it sinks in the Cataclysm.",
+    "zh": "位于皮克特群岛与图里安大陆之间的小大陆，于大灾变中沉没。"
+   }
+  },
+  {
+   "id": "atlantean-mainland",
+   "type": "people",
+   "name": {
+    "en": "Atlantean kingdom on the mainland",
+    "zh": "大陆上的亚特兰蒂斯人王国"
+   },
+   "basis": "assumed",
+   "evidence": [
+    {
+     "work": "hyborian-age",
+     "quote": "the conquests by which the Atlanteans founded a kingdom on the mainland"
+    },
+    {
+     "work": "hyborian-age",
+     "quote": "The Continental kingdom of the Atlanteans likewise escaped the common ruin"
+    }
+   ],
+   "note": {
+    "en": "The essay says the Atlanteans won a kingdom on the main continent; where is not said. The site puts it on the north-west coast, facing Atlantis.",
+    "zh": "随笔说亚特兰蒂斯人在大陆上征服建国，但未说在何处；本站置于面向亚特兰蒂斯的西北海岸。"
+   }
+  },
+  {
+   "id": "pictish-islands",
+   "type": "people",
+   "name": {
+    "en": "Pictish Islands",
+    "zh": "皮克特群岛"
+   },
+   "basis": "derived",
+   "evidence": [
+    {
+     "work": "hyborian-age",
+     "quote": "the Picts, who lived on islands far out on the western ocean"
+    },
+    {
+     "work": "hyborian-age",
+     "quote": "the Pictish Islands were heaved up to form the mountain peaks of a new continent"
+    }
+   ],
+   "note": {
+    "en": "Islands far out in the western ocean; the Cataclysm heaves them up as the mountains of a new land.",
+    "zh": "远在西方大洋中的群岛；大灾变把它们抬升为新大陆的山峰。"
+   }
+  },
+  {
+   "id": "pictish-colony",
+   "type": "people",
+   "name": {
+    "en": "Pictish colony on Valusia’s southern frontier",
+    "zh": "瓦卢西亚南境的皮克特殖民地"
+   },
+   "basis": "derived",
+   "evidence": [
+    {
+     "work": "hyborian-age",
+     "quote": "settled among the mountains of Valusia's southern frontier, to serve as a buffer against foreign invasion"
+    }
+   ],
+   "note": {
+    "en": "In the mountains of Valusia’s southern frontier, as stated.",
+    "zh": "按原文位于瓦卢西亚南部边境的山中。"
+   }
+  },
+  {
+   "id": "lemurian-islands",
+   "type": "people",
+   "name": {
+    "en": "Lemurian Islands",
+    "zh": "利莫里亚群岛"
+   },
+   "basis": "derived",
+   "evidence": [
+    {
+     "work": "hyborian-age",
+     "quote": "the Lemurians, who inhabited a chain of large islands in the eastern hemisphere"
+    }
+   ],
+   "note": {
+    "en": "A chain of large islands in the east; it sinks in the Cataclysm.",
+    "zh": "东方的一串大岛，于大灾变中沉没。"
+   }
+  },
+  {
+   "id": "eastern-shore-race",
+   "type": "people",
+   "name": {
+    "en": "The non-Thurian race of the eastern shores",
+    "zh": "东岸的非图里安种族"
+   },
+   "basis": "derived",
+   "evidence": [
+    {
+     "work": "hyborian-age",
+     "quote": "On the far-eastern shores of the Continent there lived another race, human, but mysterious and non-Thurian"
+    }
+   ],
+   "note": {
+    "en": "On the far-eastern shores of the continent; after the Cataclysm they enslave the Lemurian refugees.",
+    "zh": "位于大陆极东海岸；大灾变后奴役了逃来的利莫里亚人。"
+   }
+  },
+  {
+   "id": "eastern-deserts",
+   "type": "wild",
+   "name": {
+    "en": "Deserts east of Grondar",
+    "zh": "格隆达尔以东的荒漠"
+   },
+   "basis": "derived",
+   "evidence": [
+    {
+     "work": "hyborian-age",
+     "quote": "East of Grondar, whose people were less highly cultured than those of their kindred kingdoms, stretched a wild and barren expanse of deserts"
+    }
+   ],
+   "note": {
+    "en": "East of Grondar, as stated.",
+    "zh": "按原文位于格隆达尔以东。"
+   }
+  },
+  {
+   "id": "unexplored-north",
+   "type": "wild",
+   "name": {
+    "en": "Unexplored north",
+    "zh": "未探明的北方"
+   },
+   "basis": "assumed",
+   "evidence": [
+    {
+     "work": "hyborian-age",
+     "quote": "There were vast regions of unexplored land."
+    }
+   ],
+   "note": {
+    "en": "The essay speaks of vast unexplored lands; the site shows the north as such.",
+    "zh": "随笔说有大片未经探索之地；本站把北方画成这样的区域。"
+   }
+  },
+  {
+   "id": "jungles-of-the-south",
+   "type": "wild",
+   "name": {
+    "en": "Southern wilds",
+    "zh": "南方荒野"
+   },
+   "basis": "assumed",
+   "evidence": [
+    {
+     "work": "hyborian-age",
+     "quote": "Among the less arid stretches of desert, in the jungles, and among the mountains, lived scattered clans and tribes of primitive savages."
+    }
+   ],
+   "note": {
+    "en": "Savage clans in jungles and mountains; the site places these wilds in the south of the continent.",
+    "zh": "丛林与山地中散居着原始部族；本站把这片荒野画在大陆南部。"
+   }
+  },
+  {
+   "id": "the-wild-east",
+   "type": "wild",
+   "name": {
+    "en": "The wild east",
+    "zh": "荒蛮的东方"
+   },
+   "basis": "assumed",
+   "evidence": [
+    {
+     "work": "hyborian-age",
+     "quote": "There were vast regions of unexplored land."
+    }
+   ],
+   "note": {
+    "en": "Filler for land the essay does not describe.",
+    "zh": "随笔未加描述之地的占位区域。"
+   }
+  },
+  {
+   "id": "pre-human-south",
+   "type": "people",
+   "name": {
+    "en": "The pre-human kingdom of the far south",
+    "zh": "极南的前人类王国"
+   },
+   "basis": "derived",
+   "evidence": [
+    {
+     "work": "hyborian-age",
+     "quote": "Far to the south there was a mysterious civilization, unconnected with the Thurian culture, and apparently pre-human in its nature."
+    },
+    {
+     "work": "hyborian-age",
+     "quote": "They fall upon that mysterious pre-human kingdom of the south and overthrow it"
+    }
+   ],
+   "note": {
+    "en": "In the far south; later overthrown by the refugees from the east, who found Stygia there.",
+    "zh": "位于极南；后被东方来的逃亡者推翻，在此建立斯提吉亚。"
+   }
+  },
+  {
+   "id": "picts",
+   "type": "people",
+   "name": {
+    "en": "Picts",
+    "zh": "皮克特人"
+   },
+   "basis": "derived",
+   "evidence": [
+    {
+     "work": "hyborian-age",
+     "quote": "Picts, Atlanteans and Lemurians were their generals, their statesmen, often their kings."
+    },
+    {
+     "work": "hyborian-age",
+     "quote": "To the southwest dwell scattered clans of degraded, cave-dwelling savages"
+    },
+    {
+     "work": "hyborian-age",
+     "quote": "the Picts, who dwell in the wilderness west of Aquilonia"
+    }
+   ],
+   "note": {
+    "en": "Shown in the west in every slice after the Cataclysm: south-west after the lesser cataclysm, then the wilderness west of Aquilonia.",
+    "zh": "大灾变后各时期都在西部：小灾变后在西南，后来在阿奎罗尼亚以西的荒野。"
+   }
+  },
+  {
+   "id": "atlanteans",
+   "type": "people",
+   "name": {
+    "en": "Atlanteans and their descendants",
+    "zh": "亚特兰蒂斯人及其后裔"
+   },
+   "basis": "derived",
+   "evidence": [
+    {
+     "work": "hyborian-age",
+     "quote": "Among the forest-covered hills of the northwest exist wandering bands of ape-men"
+    },
+    {
+     "work": "hyborian-age",
+     "quote": "To the northwest, the descendents of the Atlanteans, climbing unaided from apedom into primitive savagery"
+    }
+   ],
+   "note": {
+    "en": "In the north-west after the lesser cataclysm; in the essay they later become the Cimmerians.",
+    "zh": "小灾变后在西北；随笔说他们后来成为辛梅里亚人。"
+   }
+  },
+  {
+   "id": "lemurians",
+   "type": "people",
+   "name": {
+    "en": "Lemurians (later Hyrkanians)",
+    "zh": "利莫里亚人（后来的希尔卡尼亚人）"
+   },
+   "basis": "derived",
+   "evidence": [
+    {
+     "work": "hyborian-age",
+     "quote": "In the distant east, cut off from the rest of the world by the heaving up of gigantic mountains and the forming of a chain of vast lakes"
+    },
+    {
+     "work": "hyborian-age",
+     "quote": "Now the Lemurians enter history again as Hyrkanians."
+    }
+   ],
+   "note": {
+    "en": "In the far east beyond the mountain wall; they return to history as the Hyrkanians.",
+    "zh": "在东方的山墙以外；后以希尔卡尼亚人之名重入历史。"
+   }
+  },
+  {
+   "id": "hyborians",
+   "type": "people",
+   "name": {
+    "en": "Hyborians",
+    "zh": "海伯利亚人"
+   },
+   "basis": "derived",
+   "evidence": [
+    {
+     "work": "hyborian-age",
+     "quote": "But in the far north another people are slowly coming into existence."
+    },
+    {
+     "work": "hyborian-age",
+     "quote": "They have spread over the north, and are pushing southward in leisurely treks."
+    }
+   ],
+   "note": {
+    "en": "Rise in the far north and drift southward; the kingdoms of later slices are theirs.",
+    "zh": "兴起于极北，逐步南迁；后来各时期的王国多为他们所建。"
+   }
+  },
+  {
+   "id": "zhemri",
+   "type": "people",
+   "name": {
+    "en": "Zhemri",
+    "zh": "热姆里人"
+   },
+   "basis": "derived",
+   "evidence": [
+    {
+     "work": "hyborian-age",
+     "quote": "a remnant of one of the non-Valusian nations dwells among the low mountains of the southeast"
+    },
+    {
+     "work": "hyborian-age",
+     "quote": "Southeast of Hyperborea a kingdom of the Zhemri has come into being, under the name of Zamora."
+    }
+   ],
+   "note": {
+    "en": "In the low mountains of the south-east; their kingdom becomes Zamora.",
+    "zh": "位于东南的低山中；其王国后来称扎莫拉。"
+   }
+  },
+  {
+   "id": "apish-savages",
+   "type": "wild",
+   "name": {
+    "en": "Apish savages",
+    "zh": "类猿的野人"
+   },
+   "basis": "assumed",
+   "evidence": [
+    {
+     "work": "hyborian-age",
+     "quote": "Here and there about the world are scattered clans of apish savages, ignorant of the rise and fall of the great civilizations."
+    }
+   ],
+   "note": {
+    "en": "The essay scatters them about the world; the site gives them the lands it does not otherwise describe.",
+    "zh": "随笔说他们散布各地；本站把未另作描述的土地划给他们。"
+   }
+  },
+  {
+   "id": "southern-wastes",
+   "type": "wild",
+   "name": {
+    "en": "Southern wastes",
+    "zh": "南方荒地"
+   },
+   "basis": "assumed",
+   "evidence": [
+    {
+     "work": "hyborian-age",
+     "quote": "The far south is still veiled in mystery."
+    }
+   ],
+   "note": {
+    "en": "Filler for land the essay does not describe.",
+    "zh": "随笔未加描述之地的占位区域。"
+   }
+  },
+  {
+   "id": "wild-west",
+   "type": "wild",
+   "name": {
+    "en": "Jungles and lakes of the west",
+    "zh": "西方的丛林与湖泊"
+   },
+   "basis": "derived",
+   "evidence": [
+    {
+     "work": "hyborian-age",
+     "quote": "the western world is seen to be a wild country of jungles and lakes and torrential rivers"
+    }
+   ],
+   "note": {
+    "en": "The wild west of the continent between the lesser cataclysm and the Hyborian kingdoms.",
+    "zh": "小灾变之后、海伯利亚诸国兴起之前的西部荒野。"
+   }
+  },
+  {
+   "id": "stygia",
+   "type": "kingdom",
+   "name": {
+    "en": "Stygia",
+    "zh": "斯提吉亚"
+   },
+   "basis": "derived",
+   "evidence": [
+    {
+     "work": "hyborian-age",
+     "quote": "The newer kingdom is called Stygia"
+    },
+    {
+     "work": "hyborian-age",
+     "quote": "The dusky masters have been driven south of the great river Styx, Nilus, or Nile"
+    },
+    {
+     "work": "hour-of-the-dragon",
+     "quote": "The river was the Styx, the real border of Stygia."
+    }
+   ],
+   "note": {
+    "en": "In the far south; from the time Koth frees Shem it lies south of the Styx, which runs north for a thousand miles and then west to the sea; the site keeps Stygia west of the northward course.",
+    "zh": "位于极南；科斯使闪族摆脱其统治后，以冥河为界。冥河先北流千英里再西流入海；本站把斯提吉亚画在北流段以西。"
+   }
+  },
+  {
+   "id": "hyperborea",
+   "type": "kingdom",
+   "name": {
+    "en": "Hyperborea",
+    "zh": "许珀耳玻瑞亚"
+   },
+   "basis": "derived",
+   "evidence": [
+    {
+     "work": "hyborian-age",
+     "quote": "the first Hyborian kingdom has come into being--the rude and barbaric kingdom of Hyperborea"
+    },
+    {
+     "work": "hyborian-age",
+     "quote": "Southeast of Hyperborea a kingdom of the Zhemri has come into being"
+    }
+   ],
+   "note": {
+    "en": "In the north, north-west of Zamora, as the essay’s directions require.",
+    "zh": "位于北方、扎莫拉西北，符合随笔所给方位。"
+   }
+  },
+  {
+   "id": "zingg",
+   "type": "people",
+   "name": {
+    "en": "Valley of Zingg",
+    "zh": "辛格谷"
+   },
+   "basis": "derived",
+   "evidence": [
+    {
+     "work": "hyborian-age",
+     "quote": "Next to the Picts, in the broad valley of Zingg, protected by great mountains"
+    }
+   ],
+   "note": {
+    "en": "A broad valley beside the Picts; later the heart of Zingara.",
+    "zh": "皮克特人旁边的宽谷；后来成为辛加拉的核心。"
+   }
+  },
+  {
+   "id": "shem",
+   "type": "people",
+   "name": {
+    "en": "Lands of Shem",
+    "zh": "闪之地"
+   },
+   "basis": "derived",
+   "evidence": [
+    {
+     "work": "hyborian-age",
+     "quote": "On its eastern borders wander clans of nomadic savages, already known as the Sons of Shem."
+    },
+    {
+     "work": "hyborian-age",
+     "quote": "flows almost due west through the pastoral meadowlands of Shem, to empty into the great sea"
+    }
+   ],
+   "note": {
+    "en": "East of Stygia at first; later the meadowlands north of the Styx and the deserts beyond.",
+    "zh": "起初在斯提吉亚以东；后来是冥河以北的草地与更东的荒漠。"
+   }
+  },
+  {
+   "id": "koth",
+   "type": "kingdom",
+   "name": {
+    "en": "Koth",
+    "zh": "科斯"
+   },
+   "basis": "derived",
+   "evidence": [
+    {
+     "work": "hyborian-age",
+     "quote": "To the south the Hyborians have founded the kingdom of Koth, on the borders of those pastoral countries known as the Lands of Shem"
+    }
+   ],
+   "note": {
+    "en": "In the south of the Hyborian lands, on Shem’s border.",
+    "zh": "位于海伯利亚诸国南部，与闪之地接壤。"
+   }
+  },
+  {
+   "id": "zamora",
+   "type": "kingdom",
+   "name": {
+    "en": "Zamora",
+    "zh": "扎莫拉"
+   },
+   "basis": "derived",
+   "evidence": [
+    {
+     "work": "hyborian-age",
+     "quote": "Zamora lies to the east, and Zingara to the southwest of these kingdoms"
+    }
+   ],
+   "note": {
+    "en": "East of the Hyborian kingdoms, south-east of Hyperborea.",
+    "zh": "位于海伯利亚诸国以东、许珀耳玻瑞亚东南。"
+   }
+  },
+  {
+   "id": "zingara",
+   "type": "kingdom",
+   "name": {
+    "en": "Zingara",
+    "zh": "辛加拉"
+   },
+   "basis": "derived",
+   "evidence": [
+    {
+     "work": "hyborian-age",
+     "quote": "and from these mingled elements came the kingdom of Zingara"
+    },
+    {
+     "work": "hyborian-age",
+     "quote": "Zamora lies to the east, and Zingara to the southwest of these kingdoms"
+    },
+    {
+     "work": "hour-of-the-dragon",
+     "quote": "to the south only the Alimane separated the plains of Poitain from the plains of Zingara"
+    }
+   ],
+   "note": {
+    "en": "South-west of the Hyborian kingdoms, on the sea, across the Alimane from Poitain.",
+    "zh": "位于海伯利亚诸国西南，临海，与普瓦坦隔阿利曼河相望。"
+   }
+  },
+  {
+   "id": "nordheimer",
+   "type": "people",
+   "name": {
+    "en": "Blond barbarians of the north (Nordheimir)",
+    "zh": "北方金发蛮族（诺德海姆人）"
+   },
+   "basis": "derived",
+   "evidence": [
+    {
+     "work": "hyborian-age",
+     "quote": "The blond savages of the far north have grown in power and numbers"
+    },
+    {
+     "work": "hyborian-age",
+     "quote": "In the north, golden-haired, blue-eyed barbarians, descendents of the blond arctic savages"
+    }
+   ],
+   "note": {
+    "en": "In the far north; by the last slice they are divided into Vanaheim and Asgard.",
+    "zh": "位于极北；到最后一个时期分为瓦纳海姆与阿斯加德。"
+   }
+  },
+  {
+   "id": "eastern-steppes",
+   "type": "wild",
+   "name": {
+    "en": "Steppes and deserts",
+    "zh": "草原与荒漠"
+   },
+   "basis": "derived",
+   "evidence": [
+    {
+     "work": "hyborian-age",
+     "quote": "Between the inland sea and the eastern borders of the native kingdoms lie vast expanses of steppes and in the extreme north and extreme south, deserts."
+    }
+   ],
+   "note": {
+    "en": "Between Vilayet and the eastern kingdoms, as stated.",
+    "zh": "按原文位于维拉耶特海与东部诸国之间。"
+   }
+  },
+  {
+   "id": "aquilonia",
+   "type": "kingdom",
+   "name": {
+    "en": "Aquilonia",
+    "zh": "阿奎罗尼亚"
+   },
+   "basis": "derived",
+   "evidence": [
+    {
+     "work": "hyborian-age",
+     "quote": "The most powerful kingdom is Aquilonia"
+    },
+    {
+     "work": "hyborian-age",
+     "quote": "North of Aquilonia, the westernmost Hyborian kingdom, are the Cimmerians"
+    }
+   ],
+   "note": {
+    "en": "The westernmost Hyborian kingdom, between the Bossonian marches and Nemedia.",
+    "zh": "最西的海伯利亚王国，位于博森边区与尼米迪亚之间。"
+   }
+  },
+  {
+   "id": "nemedia",
+   "type": "kingdom",
+   "name": {
+    "en": "Nemedia",
+    "zh": "尼米迪亚"
+   },
+   "basis": "derived",
+   "evidence": [
+    {
+     "work": "hyborian-age",
+     "quote": "The kingdoms of the Hyborians--Aquilonia, Nemedia, Brythunia"
+    },
+    {
+     "work": "hour-of-the-dragon",
+     "quote": "to the west Aquilonia"
+    },
+    {
+     "work": "hour-of-the-dragon",
+     "quote": "To the south and southeast are Ophir and Corinthia"
+    }
+   ],
+   "note": {
+    "en": "The Hour of the Dragon looks out from Belverus: Aquilonia to the west, Brythunia to the east, Ophir and Corinthia to the south and south-east.",
+    "zh": "《龙之时刻》从贝尔维鲁斯望去：西为阿奎罗尼亚，东为布里图尼亚，南与东南为俄斐与科林西亚。"
+   }
+  },
+  {
+   "id": "brythunia",
+   "type": "kingdom",
+   "name": {
+    "en": "Brythunia",
+    "zh": "布里图尼亚"
+   },
+   "basis": "derived",
+   "evidence": [
+    {
+     "work": "hyborian-age",
+     "quote": "The eastern Brythunians have internarried with the dark-skinned Zamorians"
+    },
+    {
+     "work": "hour-of-the-dragon",
+     "quote": "to the east Brythunia"
+    }
+   ],
+   "note": {
+    "en": "East of Nemedia, and next to Zamora, as the essay’s intermarriage implies; north of Zamora on this map.",
+    "zh": "位于尼米迪亚以东；随笔提到其东部居民与扎莫拉人通婚，可见与扎莫拉相邻；本图置于扎莫拉以北。"
+   }
+  },
+  {
+   "id": "ophir",
+   "type": "kingdom",
+   "name": {
+    "en": "Ophir",
+    "zh": "俄斐"
+   },
+   "basis": "derived",
+   "evidence": [
+    {
+     "work": "hour-of-the-dragon",
+     "quote": "To the south and southeast are Ophir and Corinthia"
+    },
+    {
+     "work": "hour-of-the-dragon",
+     "quote": "To the east lay Argos and beyond that Ophir"
+    }
+   ],
+   "note": {
+    "en": "South of Nemedia, and east of Argos as seen from Poitain.",
+    "zh": "位于尼米迪亚以南；从普瓦坦望去在阿尔戈斯以东。"
+   }
+  },
+  {
+   "id": "argos",
+   "type": "kingdom",
+   "name": {
+    "en": "Argos",
+    "zh": "阿尔戈斯"
+   },
+   "basis": "derived",
+   "evidence": [
+    {
+     "work": "hyborian-age",
+     "quote": "while in the case of the latter, admixture with the Zingarans has been more extensive than with the Shemites"
+    },
+    {
+     "work": "hour-of-the-dragon",
+     "quote": "To the east lay Argos"
+    }
+   ],
+   "note": {
+    "en": "Between Zingara and Koth, on the coast; its mixing with Zingarans and Shemites suggests it lies between them.",
+    "zh": "位于辛加拉与科斯之间的海岸；其居民与辛加拉人、闪族混血，说明它夹在两者之间。"
+   }
+  },
+  {
+   "id": "corinthia",
+   "type": "kingdom",
+   "name": {
+    "en": "Corinthia",
+    "zh": "科林西亚"
+   },
+   "basis": "derived",
+   "evidence": [
+    {
+     "work": "hour-of-the-dragon",
+     "quote": "To the south and southeast are Ophir and Corinthia"
+    }
+   ],
+   "note": {
+    "en": "South-east of Nemedia.",
+    "zh": "位于尼米迪亚东南。"
+   }
+  },
+  {
+   "id": "border-kingdom",
+   "type": "kingdom",
+   "name": {
+    "en": "Border Kingdom",
+    "zh": "边境王国"
+   },
+   "basis": "derived",
+   "evidence": [
+    {
+     "work": "hyborian-age",
+     "quote": "Their marches extend from the Border kingdom in the north to Zingara in the southwest"
+    }
+   ],
+   "note": {
+    "en": "North of the Hyborian lands. The essay has the Bossonian marches reach it in the north; the site keeps it near the Cimmerian border.",
+    "zh": "位于海伯利亚诸国北部。随笔说博森边区北抵边境王国；本站把它画在辛梅里亚边界附近。"
+   }
+  },
+  {
+   "id": "cimmeria",
+   "type": "people",
+   "name": {
+    "en": "Cimmeria",
+    "zh": "辛梅里亚"
+   },
+   "basis": "derived",
+   "evidence": [
+    {
+     "work": "hyborian-age",
+     "quote": "North of Aquilonia, the westernmost Hyborian kingdom, are the Cimmerians"
+    }
+   ],
+   "note": {
+    "en": "North of Aquilonia, as stated.",
+    "zh": "按原文位于阿奎罗尼亚以北。"
+   }
+  },
+  {
+   "id": "black-kingdoms",
+   "type": "people",
+   "name": {
+    "en": "Black kingdoms of the south",
+    "zh": "南方诸黑人王国"
+   },
+   "basis": "derived",
+   "evidence": [
+    {
+     "work": "hyborian-age",
+     "quote": "South of Stygia are the vast black kingdoms of the Amazons, the Kushites, the Atlaians, and the hybrid empire of Zimbabwe."
+    }
+   ],
+   "note": {
+    "en": "South of Stygia, as stated. The stories add Darfar, Keshan, Punt and others (see entries).",
+    "zh": "按原文位于斯提吉亚以南。故事里还有达尔法、凯山、蓬特等（见条目）。"
+   }
+  },
+  {
+   "id": "kush",
+   "type": "kingdom",
+   "name": {
+    "en": "Kush",
+    "zh": "库什"
+   },
+   "basis": "assumed",
+   "evidence": [
+    {
+     "work": "hyborian-age",
+     "quote": "South of Stygia are the vast black kingdoms of the Amazons, the Kushites"
+    }
+   ],
+   "note": {
+    "en": "One of the black kingdoms south of Stygia; the site puts it on the western coast.",
+    "zh": "斯提吉亚以南的黑人王国之一；本站置于西海岸。"
+   }
+  },
+  {
+   "id": "gunderland",
+   "type": "province",
+   "name": {
+    "en": "Gunderland",
+    "zh": "冈德兰"
+   },
+   "basis": "derived",
+   "evidence": [
+    {
+     "work": "hyborian-age",
+     "quote": "the nearest to the ancient rootstock are the Gundermen of Gunderland, a northern province of Aquilonia"
+    }
+   ],
+   "note": {
+    "en": "Aquilonia’s northern province, as stated.",
+    "zh": "按原文为阿奎罗尼亚北部行省。"
+   }
+  },
+  {
+   "id": "poitain",
+   "type": "province",
+   "name": {
+    "en": "Poitain",
+    "zh": "普瓦坦"
+   },
+   "basis": "derived",
+   "evidence": [
+    {
+     "work": "hyborian-age",
+     "quote": "black hair and brown eyes are the dominant type in Poitain, the southern-most province"
+    }
+   ],
+   "note": {
+    "en": "Aquilonia’s southernmost province, as stated.",
+    "zh": "按原文为阿奎罗尼亚最南的行省。"
+   }
+  },
+  {
+   "id": "bossonian-marches",
+   "type": "province",
+   "name": {
+    "en": "Bossonian Marches",
+    "zh": "博森边区"
+   },
+   "basis": "derived",
+   "evidence": [
+    {
+     "work": "hyborian-age",
+     "quote": "Between Aquilonia and the Pictish wilderness lie the the Bossonian marches"
+    },
+    {
+     "work": "hyborian-age",
+     "quote": "Their marches extend from the Border kingdom in the north to Zingara in the southwest"
+    }
+   ],
+   "note": {
+    "en": "A long strip between Aquilonia and the Pictish wilderness, part of the Aquilonian kingdom.",
+    "zh": "阿奎罗尼亚与皮克特荒野之间的狭长地带，属阿奎罗尼亚王国。"
+   }
+  },
+  {
+   "id": "vanaheim",
+   "type": "people",
+   "name": {
+    "en": "Vanaheim",
+    "zh": "瓦纳海姆"
+   },
+   "basis": "assumed",
+   "evidence": [
+    {
+     "work": "hyborian-age",
+     "quote": "divided into the red-haired Vanir of Vanaheim, and the yellow-haired"
+    }
+   ],
+   "note": {
+    "en": "In Nordheim; the site puts it west of Asgard.",
+    "zh": "属诺德海姆；本站置于阿斯加德以西。"
+   }
+  },
+  {
+   "id": "asgard",
+   "type": "people",
+   "name": {
+    "en": "Asgard",
+    "zh": "阿斯加德"
+   },
+   "basis": "assumed",
+   "evidence": [
+    {
+     "work": "hyborian-age",
+     "quote": "Their country is called Nordheim"
+    }
+   ],
+   "note": {
+    "en": "In Nordheim; the site puts it east of Vanaheim, towards Hyperborea.",
+    "zh": "属诺德海姆；本站置于瓦纳海姆以东、靠近许珀耳玻瑞亚。"
+   }
+  },
+  {
+   "id": "turan",
+   "type": "kingdom",
+   "name": {
+    "en": "Turan",
+    "zh": "图兰"
+   },
+   "basis": "derived",
+   "evidence": [
+    {
+     "work": "hyborian-age",
+     "quote": "and establishes the kingdom of Turan on the southwestern shore"
+    }
+   ],
+   "note": {
+    "en": "On the south-western shore of Vilayet, as stated.",
+    "zh": "按原文位于维拉耶特海西南岸。"
+   }
+  },
+  {
+   "id": "hyrkanians",
+   "type": "people",
+   "name": {
+    "en": "Hyrkanian lands",
+    "zh": "希尔卡尼亚人之地"
+   },
+   "basis": "derived",
+   "evidence": [
+    {
+     "work": "hyborian-age",
+     "quote": "other Hyrkanian clans push westward, around the northern extremity of the inland sea"
+    }
+   ],
+   "note": {
+    "en": "East of Vilayet and round its northern end.",
+    "zh": "位于维拉耶特海以东并绕到其北端。"
+   }
+  },
+  {
+   "id": "khauran",
+   "type": "kingdom",
+   "name": {
+    "en": "Khauran",
+    "zh": "考兰"
+   },
+   "basis": "derived",
+   "evidence": [
+    {
+     "work": "witch-shall-be-born",
+     "quote": "Taramis, Queen of Khauran"
+    }
+   ],
+   "note": {
+    "en": "A small kingdom on the edge of the eastern deserts, placed from the story (see entry).",
+    "zh": "东部荒漠边缘的小王国，按故事所述放置（见条目）。"
+   }
+  },
+  {
+   "id": "khoraja",
+   "type": "kingdom",
+   "name": {
+    "en": "Khoraja",
+    "zh": "科拉贾"
+   },
+   "basis": "derived",
+   "evidence": [
+    {
+     "work": "black-colossus",
+     "quote": "Khoraja"
+    }
+   ],
+   "note": {
+    "en": "A small kingdom south of Koth, placed from the story (see entry).",
+    "zh": "科斯以南的小王国，按故事所述放置（见条目）。"
+   }
+  },
+  {
+   "id": "iranistan",
+   "type": "kingdom",
+   "name": {
+    "en": "Iranistan",
+    "zh": "伊兰尼斯坦"
+   },
+   "basis": "assumed",
+   "evidence": [
+    {
+     "work": "people-of-the-black-circle",
+     "quote": "Iranistan"
+    }
+   ],
+   "note": {
+    "en": "Named in the stories of the far east; placed west of the Himelian mountains by the site.",
+    "zh": "见于东方题材的故事；本站置于希梅利亚山以西。"
+   }
+  },
+  {
+   "id": "vendhya",
+   "type": "kingdom",
+   "name": {
+    "en": "Vendhya",
+    "zh": "文迪亚"
+   },
+   "basis": "assumed",
+   "evidence": [
+    {
+     "work": "people-of-the-black-circle",
+     "quote": "Vendhya"
+    }
+   ],
+   "note": {
+    "en": "South of the Himelian mountains, as the story’s journeys suggest (see entry).",
+    "zh": "据故事中的行程置于希梅利亚山以南（见条目）。"
+   }
+  },
+  {
+   "id": "himelian-mountains",
+   "type": "wild",
+   "name": {
+    "en": "Himelian mountains",
+    "zh": "希梅利亚山"
+   },
+   "basis": "assumed",
+   "evidence": [
+    {
+     "work": "people-of-the-black-circle",
+     "quote": "Himelian"
+    }
+   ],
+   "note": {
+    "en": "The mountain land above Vendhya, from the story.",
+    "zh": "据故事画在文迪亚上方的山地。"
+   }
+  },
+  {
+   "id": "khitai",
+   "type": "kingdom",
+   "name": {
+    "en": "Khitai",
+    "zh": "契丹"
+   },
+   "basis": "assumed",
+   "evidence": [
+    {
+     "work": "tower-of-the-elephant",
+     "quote": "Khitai"
+    }
+   ],
+   "note": {
+    "en": "Named as a land of the far east; placed on the eastern shore by the site.",
+    "zh": "故事中作为极东之地出现；本站置于东海岸。"
+   }
+  },
+  {
+   "id": "the-far-east",
+   "type": "wild",
+   "name": {
+    "en": "Unmapped east",
+    "zh": "未绘制的东方"
+   },
+   "basis": "assumed",
+   "evidence": [
+    {
+     "work": "hyborian-age",
+     "quote": "Far to the east, the Lemurians are evolving into a strange semi-civilization of their own."
+    }
+   ],
+   "note": {
+    "en": "Filler for the east the texts barely describe.",
+    "zh": "原文几乎未描述的东方的占位区域。"
+   }
+  },
+  {
+   "id": "northern-wastes",
+   "type": "wild",
+   "name": {
+    "en": "Arctic wastes",
+    "zh": "北极荒原"
+   },
+   "basis": "derived",
+   "evidence": [
+    {
+     "work": "hyborian-age",
+     "quote": "a wanderer into far north returned with the news that the supposedly deserted ice wastes were inhabited"
+    }
+   ],
+   "note": {
+    "en": "The ice wastes of the far north.",
+    "zh": "极北的冰原。"
+   }
+  },
+  {
+   "id": "barachan-isles",
+   "type": "people",
+   "name": {
+    "en": "Barachan Isles",
+    "zh": "巴拉查群岛"
+   },
+   "basis": "derived",
+   "evidence": [
+    {
+     "work": "pool-of-the-black-one",
+     "quote": "the outlaws who infested the Baracha Islands off the southern coast of Zingara"
+    },
+    {
+     "work": "beyond-the-black-river",
+     "quote": "the pirates of the Barachan Isles, which lie southwest of Zingara"
+    }
+   ],
+   "note": {
+    "en": "Pirate islands off the southern coast of Zingara, south-west of it.",
+    "zh": "辛加拉南岸外、其西南方向的海盗群岛。"
+   }
+  },
+  {
+   "id": "southern-desert",
+   "type": "wild",
+   "name": {
+    "en": "Desert east of Stygia",
+    "zh": "斯提吉亚以东的荒漠"
+   },
+   "basis": "derived",
+   "evidence": [
+    {
+     "work": "black-colossus",
+     "quote": "This desert was the mysterious expanse lying southeast of the lands of Shem."
+    },
+    {
+     "work": "black-colossus",
+     "quote": "They were rumors from the desert that lies east of Stygia, far south of the Kothian hills."
+    }
+   ],
+   "note": {
+    "en": "South-east of Shem and east of Stygia, as Black Colossus says.",
+    "zh": "按《黑色巨像》所说，位于闪之地东南、斯提吉亚以东。"
+   }
+  }
+ ]
+}

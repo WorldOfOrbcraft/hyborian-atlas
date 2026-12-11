@@ -1,0 +1,31 @@
+{
+  "id": "kordava",
+  "summary": {
+    "en": "Kordava is a Zingaran city where characters in The Hour of the Dragon take ship for the sea beyond.",
+    "zh": "科尔达瓦是辛加拉的城市，《龙之时刻》中人物由此乘船出海。"
+  },
+  "body": {
+    "en": "In The Hour of the Dragon, one speaker says he will ride for Zingara and take ship from Kordava, and the story names Kordava as the route to the sea beyond if needed. The Pool of the Black One mentions the palaces of Kordava as a near destination for one character.\n\nThe texts do not say who ruled Kordava or how large it was. The site places it on Zingara's coast, a choice drawn from the port references rather than a stated location.",
+    "zh": "《龙之时刻》中，有人说要前往辛加拉并从科尔达瓦乘船，故事也称必要时将经科尔达瓦通往海外。《黑者之池》提到科尔达瓦的宫殿，称一名人物离其并不遥远。\n\n原文没有说明谁统治科尔达瓦，也没有说明其规模。本站把它置于辛加拉海岸，这是据港口相关描述作出的选择。"
+  },
+  "facts": [
+    {
+      "en": "The Hour of the Dragon has a rider say he will ride for Zingara and take ship from Kordava.",
+      "zh": "《龙之时刻》中，有人说要前往辛加拉并从科尔达瓦乘船。",
+      "work": "hour-of-the-dragon",
+      "quote": "I'll ride for Zingara and take ship from Kordava"
+    },
+    {
+      "en": "The Hour of the Dragon names Kordava as the route to the sea beyond, if needed.",
+      "zh": "《龙之时刻》称，必要时将经科尔达瓦通往海外。",
+      "work": "hour-of-the-dragon",
+      "quote": "Then to Kordava, and to the sea beyond, if necessary."
+    },
+    {
+      "en": "The Pool of the Black One mentions the palaces of Kordava as near to a character.",
+      "zh": "《黑者之池》提到科尔达瓦的宫殿，称一名人物离其并不遥远。",
+      "work": "pool-of-the-black-one",
+      "quote": "No great length of time lay between her and the palaces of Kordava"
+    }
+  ]
+}

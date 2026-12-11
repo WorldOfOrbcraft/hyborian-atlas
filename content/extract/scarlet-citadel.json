@@ -1,0 +1,259 @@
+{
+  "work": "scarlet-citadel",
+  "places": [
+    {
+      "name": "Aquilonia",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "Conan, king of Aquilonia", "about": "Conan rules Aquilonia at the story's start" },
+        { "quote": "Your responsibility is at an end when you sign this parchment", "about": "The captors demand Conan abdicate in favour of Prince Arpello of Pellia" }
+      ],
+      "chapter": null,
+      "notes": "The second fact is Tsotha's demand in the citadel, quoted as the captors' terms."
+    },
+    {
+      "name": "Ophir",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "the grassy meadowlands of Ophir", "about": "Conan rode into Ophir's grassy meadowlands, where King Amalrus turned against him" },
+        { "quote": "King Amalrus of Ophir", "about": "Amalrus, king of Ophir, allied with Strabonus against Conan" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Koth",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "the hosts of Strabonus, king of Koth", "about": "Strabonus, king of Koth, joined Amalrus's trap against Conan" },
+        { "quote": "the vast southern kingdom of Koth", "about": "Described as a vast southern kingdom" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Khorshemish",
+      "kind": "city",
+      "within": "Koth",
+      "relations": [],
+      "facts": [
+        { "quote": "this city which men called the Queen of the South", "about": "Called the Queen of the South; the city under the scarlet citadel" },
+        { "quote": "We return to Khorshemish with the wounded.", "about": "Strabonus's capital, to which the captive king is taken" }
+      ],
+      "chapter": null,
+      "notes": "The text calls Khorshemish 'the capital of Strabonus' by sequence ('rode to the capital of Strabonus', then 'the spires of Khorshemish'), and the Koth link is inferred from Strabonus being king of Koth. The within value is read from that link, not a stated sentence."
+    },
+    {
+      "name": "scarlet citadel",
+      "kind": "fort",
+      "within": "Khorshemish",
+      "relations": [],
+      "facts": [
+        { "quote": "That was the castle of Tsotha.", "about": "Tsotha's castle, a citadel of scarlet stone above the city" },
+        { "quote": "Only one narrow street, paved with marble and guarded by heavy iron gates, led up to it", "about": "Its only approach was one narrow marble street through iron gates" }
+      ],
+      "chapter": null,
+      "notes": "The citadel 'crowned the hill dominating the city' of Khorshemish, per the text."
+    },
+    {
+      "name": "Shamar",
+      "kind": "city",
+      "within": null,
+      "relations": [
+        { "type": "on-river", "of": "Tybor", "quote": "The midafternoon sun glinted on the placid waters of the Tybor, washing the southern bastions of Shamar" }
+      ],
+      "facts": [
+        { "quote": "march at dawn to the Aquilonian border, and invest the city of Shamar", "about": "Strabonus orders the army to besiege Shamar on the Aquilonian border" },
+        { "quote": "The people of Shamar had not been able successfully to dispute the crossing of the river", "about": "Its people could not stop the invaders crossing the river" }
+      ],
+      "chapter": null,
+      "notes": "Its place on the Aquilonian border is stated in the army orders; within Aquilonia is not otherwise stated."
+    },
+    {
+      "name": "Tybor",
+      "kind": "river",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "drive the enemy back over the Tybor", "about": "The people demand Arpello drive the enemy back over the Tybor, so the invaders have crossed it" },
+        { "quote": "the river whose tide ran red, floated thick with the dead", "about": "The Tybor ran red and was thick with the dead after the battle at Shamar" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Tamar",
+      "kind": "city",
+      "within": "Aquilonia",
+      "relations": [
+        { "type": "distance", "of": "Shamar", "value": "five days' ride", "quote": "From Shamar to Tamar is five days' ride, even if you kill your horses on the road." }
+      ],
+      "facts": [
+        { "quote": "your palace in Tamar", "about": "Conan's palace is in Tamar" },
+        { "quote": "his own capital of Tamar", "about": "Conan's capital" }
+      ],
+      "chapter": null,
+      "notes": "Called 'his own capital of Tamar' by Conan. The within value is inferred from its being Conan's capital."
+    },
+    {
+      "name": "Pellia",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "facts": [{ "quote": "Prince Arpello of Pellia", "about": "Arpello, a prince of Pellia, is the rival who seizes Tamar" }],
+      "chapter": null,
+      "notes": "A princely domain named in the text; the kind is not stated."
+    },
+    {
+      "name": "Poitain",
+      "kind": "province",
+      "within": "Aquilonia",
+      "relations": [],
+      "facts": [
+        { "quote": "in the far southwestern corner of the kingdom", "about": "Poitain lies in the far southwest of Aquilonia" },
+        { "quote": "the knights of Poitain", "about": "Its knights are Conan's staunchest supporters and form the bulk of his cavalry" }
+      ],
+      "chapter": null,
+      "notes": "The kingdom is Aquilonia by the passage's context. Within value is stated as 'the kingdom' near the Aquilonian Trocero passage."
+    },
+    {
+      "name": "Gunderland",
+      "kind": "province",
+      "within": "Aquilonia",
+      "relations": [
+        { "type": "distance", "of": "Cimmeria", "value": "a day's ride across the Bossonian marches", "quote": "was but a day's ride across the Bossonian marches from the borders of Cimmeria" }
+      ],
+      "facts": [{ "quote": "No infantry was a match for the wild Gundermen", "about": "Its Gundermen are the purest blood of the Hyborian peoples" }],
+      "chapter": null,
+      "notes": "The text calls Gunderland 'the northern-most province of Aquilonia'; the entry takes the within link from that phrase."
+    },
+    {
+      "name": "Bossonian marches",
+      "kind": "region",
+      "within": null,
+      "relations": [],
+      "facts": [{ "quote": "across the Bossonian marches from the borders of Cimmeria", "about": "Lie between Gunderland and Cimmeria" }],
+      "chapter": null
+    },
+    {
+      "name": "Cimmeria",
+      "kind": "region",
+      "within": null,
+      "relations": [],
+      "facts": [{ "quote": "one of those fierce moody hillmen who dwelt in their gloomy, cloudy land in the north", "about": "A gloomy, cloudy land in the north, home of fierce hillmen" }],
+      "chapter": null
+    },
+    {
+      "name": "Zamora",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [],
+      "facts": [{ "quote": "slim black-haired wenches from Zamora, Zingara and Hyrkania", "about": "Women from Zamora, among captives in Conan's pleasure-palace" }],
+      "chapter": null
+    },
+    {
+      "name": "Zingara",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [],
+      "facts": [{ "quote": "slim black-haired wenches from Zamora, Zingara and Hyrkania", "about": "Women from Zingara, among captives in Conan's pleasure-palace" }],
+      "chapter": null
+    },
+    {
+      "name": "Hyrkania",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [],
+      "facts": [{ "quote": "slim black-haired wenches from Zamora, Zingara and Hyrkania", "about": "Women from Hyrkania, among captives in Conan's pleasure-palace" }],
+      "chapter": null
+    },
+    {
+      "name": "Brythunia",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [],
+      "facts": [{ "quote": "Brythunian girls with tousled yellow heads", "about": "Brythunian girls were among the women seized in Tamar" }],
+      "chapter": null
+    },
+    {
+      "name": "Stygia",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "the ghost-haunted swamps of southern Stygia", "about": "Southern Stygia has ghost-haunted swamps where the purple lotus grows" },
+        { "quote": "before the Stygians took me and sold me into the north", "about": "Conan was once sold by Stygians into the north" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Shadizar",
+      "kind": "city",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "the salacious women of Shadizar, City of Wickedness", "about": "Called the City of Wickedness" },
+        { "quote": "from that unholy union was spawned an accursed hybrid men call Tsotha-lanti", "about": "In one rumour, Tsotha-lanti was born of a dancing-girl of Shadizar and a black demon" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Dagoth Hill",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "facts": [{ "quote": "slept too near the pre-human ruins on Dagoth Hill", "about": "Pre-human ruins lie on Dagoth Hill" }],
+      "chapter": null,
+      "notes": "'Hill' is named in the text; no kind is given, so 'other' is used."
+    },
+    {
+      "name": "Halls of Horror",
+      "kind": "other",
+      "within": "scarlet citadel",
+      "relations": [],
+      "facts": [{ "quote": "these must be the very Halls of Horror named in shuddering legendry", "about": "Tsotha's dungeons and tunnels, beneath the hill of the citadel" }],
+      "chapter": null,
+      "notes": "The pits are reached by a stair 'into the very bowels of the hill on which the citadel stood', which gives the within link."
+    },
+    {
+      "name": "Kush",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "facts": [{ "quote": "learned the jargon while a corsair on the coasts of Kush", "about": "Conan learned a sea-coast jargon there while a corsair" }],
+      "chapter": null,
+      "notes": "Named as 'the coasts of Kush'; the text gives no kind."
+    },
+    {
+      "name": "Abombi",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "facts": [{ "quote": "Do you not remember the sack of Abombi", "about": "Conan sacked Abombi with his sea-wolves" }],
+      "chapter": null,
+      "notes": "The text does not state whether Abombi is a city, town or other place, so 'other' is used."
+    },
+    {
+      "name": "Shamu's plain",
+      "kind": "plain",
+      "within": null,
+      "relations": [],
+      "facts": [{ "quote": "They trapped the Lion on Shamu's plain;", "about": "The ballad says the Lion was trapped on Shamu's plain" }],
+      "chapter": null,
+      "notes": "The battle at Shamu is the battle where Conan's five thousand were cut down. The text does not state whether Shamu's plain is the grassy meadowland of Ophir."
+    }
+  ],
+  "peoples": [
+    { "name": "Shemites", "facts": [{ "quote": "Strabonus' Shemitish bowmen had wrought havoc among his knights", "about": "Strabonus's Shemitish bowmen" }] },
+    { "name": "Kothians", "facts": [{ "quote": "the Kothian pikemen rushing in to spear the fallen riders", "about": "Kothian pikemen" }] },
+    { "name": "Bossonians", "facts": [{ "quote": "stolid Bossonian archers", "about": "Stolid archers who held firm against the Shemites" }] },
+    { "name": "Gundermen", "facts": [{ "quote": "No infantry was a match for the wild Gundermen", "about": "Wild Gundermen; the purest blood of the Hyborian peoples" }] },
+    { "name": "Cimmerians", "facts": [{ "quote": "Conan was a Cimmerian by birth, one of those fierce moody hillmen who dwelt in their gloomy, cloudy land in the north", "about": "Conan's people, hillmen of the north" }] },
+    { "name": "Poitanians", "facts": [{ "quote": "These are Poitanians", "about": "Trocero's knights from Poitain" }] },
+    { "name": "Picts", "facts": [{ "quote": "trained by a thousand years of merciless warfare with the Pictish savages", "about": "The Bossonian archers were trained against the Picts for a thousand years" }] }
+  ],
+  "notes": "Story text (Conan of Aquilonia). The text's chapter headings (Chapter I to Chapter V) appear only as a list at the top with no section text under them, so 'chapter' is null. The Kush, Abombi and Dagoth Hill kinds are 'other' because the text does not give them. Relations are stated only where the text gives a spatial or distance link. 'Yothga', 'Yag the Accursed' and 'Shukeli' are not listed as places."
+}

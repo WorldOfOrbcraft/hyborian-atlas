@@ -1,0 +1,31 @@
+{
+  "id": "poitain",
+  "summary": {
+    "en": "Poitain is the southernmost province of Aquilonia, according to the Hyborian essay.",
+    "zh": "据原文，普瓦坦是阿奎罗尼亚最南端的行省。"
+  },
+  "body": {
+    "en": "The Hyborian essay calls Poitain the southernmost province of Aquilonia and says black hair and brown eyes are the dominant type there. The site places it in the south of Aquilonia, derived from that statement.\n\nIn The Hour of the Dragon, Poitain lies far to the south. A speaker says Count Trocero of Poitain commands the kingdom in the king's absence, and the knights of Poitain arrive late because they had far to ride. The texts do not describe its towns.",
+    "zh": "《海伯利亚时代》称普瓦坦是阿奎罗尼亚最南的行省，并说其居民以黑发棕眼为主。本站按此将其置于阿奎罗尼亚南部，该位置由原文推出。\n\n《龙之时刻》中，普瓦坦位于遥远的南方。故事中有人说，国王不在时，特罗塞罗（Trocero）伯爵代管王国；普瓦坦的骑士因路途遥远而晚到。原文没有描述其城镇。"
+  },
+  "facts": [
+    {
+      "en": "The essay calls Poitain the southernmost province and says its dominant type has black hair and brown eyes.",
+      "zh": "原文称普瓦坦是最南的行省，其主要人群为黑发棕眼。",
+      "work": "hyborian-age",
+      "quote": "black hair and brown eyes are the dominant type in Poitain, the southern-most province"
+    },
+    {
+      "en": "The Hour of the Dragon places Poitain far to the south, opposite Gunderland.",
+      "zh": "《龙之时刻》把普瓦坦置于遥远的南方，与冈德兰相对。",
+      "work": "hour-of-the-dragon",
+      "quote": "Gunderland is far to the north, Poitain far to the south."
+    },
+    {
+      "en": "A speaker says Count Trocero of Poitain is governing the kingdom in the king's absence.",
+      "zh": "有人说，国王外出时由普瓦坦伯爵特罗塞罗（Trocero）代管王国。",
+      "work": "hour-of-the-dragon",
+      "quote": "Count Trocero of Poitain commands the kingdom in my absence"
+    }
+  ]
+}

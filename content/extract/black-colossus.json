@@ -1,0 +1,320 @@
+{
+  "work": "black-colossus",
+  "places": [
+    {
+      "name": "Kuthchemes",
+      "kind": "ruin",
+      "within": "the desert",
+      "relations": [
+        { "type": "on-river", "of": "the ancient river", "quote": "rising from what had once been a terraced eminence on the banks of the ancient river" }
+      ],
+      "facts": [
+        { "quote": "the dark sorcerer who had reigned in Kuthchemes three thousand years ago", "about": "Kuthchemes was a city ruled by Thugra Khotan three thousand years ago" },
+        { "quote": "the ruins of mysterious Kuthchemes", "about": "Kuthchemes is now a ruined city in the desert" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "the ivory dome",
+      "kind": "ruin",
+      "within": "Kuthchemes",
+      "relations": [],
+      "facts": [
+        { "quote": "before the ivory dome of Kuthchemes", "about": "the ivory dome is a tomb-structure at Kuthchemes" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "the desert",
+      "kind": "desert",
+      "within": null,
+      "relations": [
+        { "type": "southeast-of", "of": "Shem", "quote": "This desert was the mysterious expanse lying southeast of the lands of Shem." },
+        { "type": "east-of", "of": "Stygia", "quote": "They were rumors from the desert that lies east of Stygia, far south of the Kothian hills." },
+        { "type": "south-of", "of": "the Kothian hills", "quote": "They were rumors from the desert that lies east of Stygia, far south of the Kothian hills." }
+      ],
+      "facts": [
+        { "quote": "A week's ride northward the desert ran into a tangle of barren hills", "about": "the desert runs north into barren hills" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Shem",
+      "kind": "region",
+      "within": null,
+      "relations": [
+        { "type": "west-of", "of": "the desert", "quote": "Westward the desert merged into the meadowlands of Shem, which stretched away to the ocean." }
+      ],
+      "facts": [
+        { "quote": "Westward the desert merged into the meadowlands of Shem, which stretched away to the ocean.", "about": "the meadowlands of Shem stretch west to the ocean" },
+        { "quote": "this sorcerer screaming hell-fire and destruction down in Shem", "about": "the sorcerer Natohk was active in Shem" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Stygia",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [
+        { "type": "on-river", "of": "Styx", "quote": "whose domains, watered by the great river, rose sheer out of the surrounding desert" }
+      ],
+      "facts": [
+        { "quote": "At the point of its bend began the land of Stygia, the dark-bosomed mistress of the south", "about": "Stygia begins at the bend of the Styx, called the dark-bosomed mistress of the south" },
+        { "quote": "when the kingdoms of Stygia stretched far northward of the great river, over the meadows of Shem, and into the uplands", "about": "in Thugra Khotan's time Stygian kingdoms reached far north of the Styx" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Styx",
+      "kind": "river",
+      "within": null,
+      "relations": [
+        { "type": "flows-into", "of": "the distant sea", "quote": "flowed westward to empty at last into the distant sea" }
+      ],
+      "facts": [
+        { "quote": "the great river Styx at the point where it turned at right angles with its former course", "about": "the Styx turns at right angles at a bend, then flows west" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Koth",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [
+        { "type": "north-of", "of": "the desert", "quote": "A week's ride northward the desert ran into a tangle of barren hills, beyond which lay the fertile uplands of Koth" }
+      ],
+      "facts": [
+        { "quote": "the fertile uplands of Koth, the southernmost realm of the Hyborian races", "about": "Koth is the southernmost realm of the Hyborian races, with fertile uplands" },
+        { "quote": "gray-eyed, tawny-haired barbarians in wolfskins and scale-mail had ridden from the north into the rich uplands to carve out the kingdom of Koth", "about": "Koth was carved out by northern barbarians in Thugra Khotan's time" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Turan",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [
+        { "type": "east-of", "of": "the desert", "quote": "Eastward, Shevatas knew, the desert shaded into steppes stretching to the Hyrkanian kingdom of Turan" },
+        { "type": "on-sea", "of": "the great inland sea", "quote": "rising in barbaric splendor on the shores of the great inland sea" }
+      ],
+      "facts": [
+        { "quote": "the Hyrkanian kingdom of Turan", "about": "Turan is a Hyrkanian kingdom" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "the great inland sea",
+      "kind": "sea",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "rising in barbaric splendor on the shores of the great inland sea", "about": "Turan rises on the shores of the great inland sea" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Kush",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [
+        { "type": "south-of", "of": "Stygia", "quote": "the first of the great black kingdoms of the grasslands south of Stygia" }
+      ],
+      "facts": [
+        { "quote": "the first of the great black kingdoms of the grasslands south of Stygia", "about": "Kush is one of the great black kingdoms of the grasslands" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Khoraja",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [
+        { "type": "southeast-of", "of": "Koth", "quote": "Lying southeast of Koth, it would bear the brunt of the invasion." }
+      ],
+      "facts": [
+        { "quote": "carved out of Shemite lands by the swords of Kothic adventurers", "about": "Khoraja was carved out of Shemite lands by Kothic adventurers" },
+        { "quote": "the struggling kingdom", "about": "Khoraja is a struggling kingdom ruled by Yasmela's family" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Ophir",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "its young king was captive to the treacherous king of Ophir", "about": "the king of Ophir held the young king of Khoraja captive" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Akbatana",
+      "kind": "city",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "I sleep in the palace chamber of Akbatana", "about": "Natohk's body lies in a palace chamber at Akbatana" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Nippr",
+      "kind": "city",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "the asshuri of Nippr, Shumir and Eruk and their sister cities", "about": "the asshuri horsemen came from Nippr" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Shumir",
+      "kind": "city",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "the asshuri of Nippr, Shumir and Eruk and their sister cities", "about": "the asshuri horsemen came from Shumir" },
+        { "quote": "I am a thief of Shumir", "about": "the Shemite speaker is a thief of Shumir" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Eruk",
+      "kind": "city",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "the asshuri of Nippr, Shumir and Eruk and their sister cities", "about": "the asshuri horsemen came from Eruk" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Shushan",
+      "kind": "city",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "I will show you an image of what I saw that day by Shushan when the wind blew aside his veil", "about": "the Shemite saw Natohk's veil blown aside near Shushan" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "the oasis of Aphaka",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "by the oasis of Aphaka", "about": "Set's shrine, where Natohk dismounted, lies by the oasis of Aphaka" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "the Well of Altaku",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "encamped at the Well of Altaku", "about": "the desert horde camped at the Well of Altaku" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "the Pass of Shamla",
+      "kind": "pass",
+      "within": null,
+      "relations": [
+        { "type": "between", "of": "the Kothian uplands and the southern desert", "quote": "marking a distinct geographical division between the Kothian uplands and the southern desert" }
+      ],
+      "facts": [
+        { "quote": "The army looked down on the Pass of Shamla, through which flowed the wealth of the north and the south", "about": "the Pass of Shamla carried trade between north and south" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "the Kothian hills",
+      "kind": "mountains",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "far south of the Kothian hills", "about": "the desert lies far south of the Kothian hills" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "the Stygian ruins",
+      "kind": "ruin",
+      "within": "the desert",
+      "relations": [],
+      "facts": [
+        { "quote": "a jutting tangle of stone ruins, some miles out on the desert, reputedly the remnants of an ancient Stygian temple", "about": "stone ruins, reputedly an ancient Stygian temple, stand some miles out on the desert" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Zamora",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "as became a master-thief of Zamora", "about": "Shevatas was a master-thief of Zamora" },
+        { "quote": "in the land of Zamora, before you donned hauberk", "about": "the Shemite and Conan were thieves together in the land of Zamora" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "the Maul",
+      "kind": "other",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "whose name was spoken with awe in the dives of the Maul", "about": "Shevatas was known in the dives of the Maul" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Cimmeria",
+      "kind": "region",
+      "within": null,
+      "relations": [
+        { "type": "north-of", "of": "the Hyborian nations", "quote": "a wild grim hill-country which lay far to the north, beyond the last outposts of the Hyborian nations" }
+      ],
+      "facts": [
+        { "quote": "I was born in Cimmeria.", "about": "Conan was born in Cimmeria" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Corinthia",
+      "kind": "kingdom",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "When I served with the mercenaries of Corinthia", "about": "Conan served as a mercenary in Corinthia" }
+      ],
+      "chapter": null
+    },
+    {
+      "name": "Zingara",
+      "kind": "region",
+      "within": null,
+      "relations": [],
+      "facts": [
+        { "quote": "the fiend-haunted swamps of Zingara", "about": "the swamps of Zingara are haunted, a source of serpent venom" }
+      ],
+      "chapter": null
+    }
+  ],
+  "peoples": [
+    { "name": "Hyborians", "facts": [ { "quote": "the southernmost realm of the Hyborian races", "about": "the Hyborian races include Koth, the southernmost realm" } ] },
+    { "name": "Hyperboreans", "facts": [ { "quote": "There were tall Hyperboreans, gaunt, big-boned, of slow speech and violent natures", "about": "Hyperboreans are tall, gaunt and violent in the mercenary host" } ] },
+    { "name": "Zingarians", "facts": [ { "quote": "swarthy Zingarians, with bristling black mustaches and fiery tempers", "about": "Zingarians are swarthy, with fiery tempers, in the mercenary host" } ] },
+    { "name": "Gundermen", "facts": [ { "quote": "tawny-haired Gundermen from the hills of the northwest", "about": "Gundermen come from the hills of the northwest" } ] },
+    { "name": "Aquilonians", "facts": [ { "quote": "Aquilonians from the distant west", "about": "Aquilonians come from the distant west" } ] },
+    { "name": "Stygians", "facts": [ { "quote": "The Stygians, ever a menace to the northern nations", "about": "the Stygians have long threatened the northern nations" } ] },
+    { "name": "Kushites", "facts": [ { "quote": "They were shining ebony, supple and lithe, riding stark naked and without saddle or bridle.", "about": "Kushite warriors ride naked, without saddle or bridle" } ] },
+    { "name": "Shemites", "facts": [ { "quote": "Thousands on thousands of the war-like Sons of Shem", "about": "the Sons of Shem are war-like horsemen and nomads" } ] },
+    { "name": "Zaheemi", "facts": [ { "quote": "inhabited only by the Zaheemi clan, whose duty it was to guard the caravan road", "about": "the Zaheemi clan guards the caravan road in the hills" } ] },
+    { "name": "Cimmerians", "facts": [ { "quote": "was peopled by a fierce moody race", "about": "the Cimmerians are a fierce moody race" } ] }
+  ],
+  "notes": "Chapter headings are present with no text between them, so chapter fields are null. The Styx is named as a river in the text; 'the great river' refers to it in several places. The desert is unnamed; the place name 'the desert' is used for it and the desert's relations come from three separate sentences. Shem's relation to the desert is stated in the text from the desert's side ('Westward the desert merged into the meadowlands of Shem'); it is recorded on Shem as west-of the desert. Kuthchemes is placed in the desert by the text ('the mysterious expanse'); the within value is an inference from the description. The text uses 'the ancient river' for the watercourse beside Kuthchemes, which is not named; it is not identified with the Styx. Khoraja and Akbatana are the only named Shemite-region cities besides Nippr, Shumir, Eruk and Shushan. The kingdom 'Koth' is called the southernmost Hyborian realm, and the text says the Kothian hills are south of the desert's north edge. Peoples entries for Shemites and Stygians come from the military scenes."
+}
