@@ -8,7 +8,7 @@ import { defineSite } from '@dajiaohuang/orbcraft/site'
 const map = { mark: 'map-drawn', canvas: true }
 export default defineSite({
   vercel: { buildCommand: 'bun run build:vercel' },
-  firstScreen: { from: 'html', include: [/\/MapPage-[^/]*\.js$/], budget: 160 * 1024 },
+  firstScreen: { from: 'html', include: ['MapPage'], budget: 160 * 1024 },
   routes: ['/', '/entries/aquilonia', '/works/beyond-the-black-river', '/ages', '/search', '/about'],
   smoke: {
     waitUntil: 'networkidle',
