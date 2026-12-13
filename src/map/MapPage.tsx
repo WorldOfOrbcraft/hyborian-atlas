@@ -1,3 +1,4 @@
+import { createDrawMarker } from '@dajiaohuang/orbcraft/view'
 // The atlas map: the site's drawing of the Hyborian world in seven time slices, from the Thurian age before the
 // Cataclysm to "the world of Conan's time" (the essay's own sequence). Everything drawn is ILLUSTRATIVE: the texts
 // give relative positions, never coordinates. Coordinates are east-positive longitude and north-positive latitude in
@@ -266,7 +267,7 @@ export default function MapPage({ slice: initialSlice, focus }: { slice: string 
       })
       for (const id of regionIds(s.selected).slice(1)) painter.outline(ctx, proj, [id], { stroke: '#ffd38a', strokeWidth: 2 })
       // The first frame with the map drawn (the smoke test and phone measurements wait for it).
-      if (!performance.getEntriesByName('map-drawn', 'mark').length) performance.mark('map-drawn')
+      markDrawn()
     }
     if (s.data.lines) for (const line of s.data.lines) {
       if (!line.slices.split(' ').includes(s.slice)) continue
@@ -406,3 +407,5 @@ function ItemPanel({ item, lang, index, slice }: { item: Item; lang: Lang; index
     </div>
   )
 }
+
+const markDrawn = createDrawMarker('map-drawn', 'page')
