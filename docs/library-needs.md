@@ -48,3 +48,9 @@ axis is not migrated. Still open:
   its detail levels and selection outlines.
 - `firstScreen.include` names a chunk by its manifest key or name; without a manifest (`from: 'html'`) only a file
   pattern matches, which is easy to get wrong (`'MapPage'` silently matched nothing).
+
+## After Orbcraft 0.23.0 (2026-12-15)
+
+The map build's even-odd `inRing` is now `pointInRing` of `./geometry/planar` and its angle constants are `RAD`/`DEG`;
+`bun run map` rewrites identical files. Kept: the build's own integer hash and value noise for the domain warp, since
+`./terrain/value-noise` uses a different hash and would move every border (the committed map would change).

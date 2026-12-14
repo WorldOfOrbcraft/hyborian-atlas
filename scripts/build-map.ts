@@ -19,6 +19,8 @@ import {
   type Region, type RegionLayer,
 } from '@dajiaohuang/orbcraft/content'
 import { roundingGuardWith } from '@dajiaohuang/orbcraft/content/repair'
+import { DEG, RAD } from '@dajiaohuang/orbcraft'
+import { pointInRing } from '@dajiaohuang/orbcraft/geometry/planar'
 import { sphereArea, windForSphere } from '@dajiaohuang/orbcraft/geodesy'
 import type { MultiPolygon, Polygon, Position } from 'geojson'
 import { LINES, MASKS, SLICES, type P } from './map/world'
@@ -40,14 +42,6 @@ function valueNoise(x: number, y: number, k: number): number {
 }
 const fbm = (x: number, y: number, k: number) => valueNoise(x, y, k) * 0.6 + valueNoise(x * 2.1, y * 2.1, k + 7) * 0.3 + valueNoise(x * 4.3, y * 4.3, k + 13) * 0.1
 
-function inRing(p: P, ring: P[]): boolean {
-  let inside = false
-  for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) {
-    const [xi, yi] = ring[i]!, [xj, yj] = ring[j]!
-    if ((yi > p[1]) !== (yj > p[1]) && p[0] < ((xj - xi) * (p[1] - yi)) / (yj - yi) + xi) inside = !inside
-  }
-  return inside
-}
 function crosses(a: P, b: P, c: P, d: P): boolean {
   const o = (p: P, q: P, r: P) => (q[0] - p[0]) * (r[1] - p[1]) - (q[1] - p[1]) * (r[0] - p[0])
   return o(a, b, c) * o(a, b, d) < 0 && o(c, d, a) * o(c, d, b) < 0
@@ -72,7 +66,7 @@ const summaries: { id: string; year: number; regions: { id: string; entity: stri
 for (const slice of SLICES) {
   const mask = MASKS.find(m => m.id === slice.mask)!
   const barriers = slice.barriers.flatMap(id => { const l = lineById.get(id)!; return l.points.slice(1).map((b, k) => [l.points[k]!, b] as [P, P]) })
-  const component = (p: P) => mask.land.findIndex(ring => inRing(p, ring))
+  const component = (p: P) => mask.land.findIndex(ring => pointInRing(ring, p[0], p[1]))
   const seeds = slice.regions.flatMap(region => region.seeds.map(s => ({ region, s, comp: component(s) })))
   for (const s of seeds) if (s.comp < 0) throw Error(`${slice.id}/${s.region.id}: seed ${s.s} is not on land`)
   const cells: Region[] = []
@@ -80,13 +74,13 @@ for (const slice of SLICES) {
     const ring = [cornerAt(i, j), cornerAt(i + 1, j), cornerAt(i + 1, j + 1), cornerAt(i, j + 1)]
     const c: P = [(ring[0]![0] + ring[1]![0] + ring[2]![0] + ring[3]![0]) / 4, (ring[0]![1] + ring[1]![1] + ring[2]![1] + ring[3]![1]) / 4]
     const comp = component(c)
-    if (comp < 0 || mask.holes.some(h => inRing(c, h))) continue
+    if (comp < 0 || mask.holes.some(h => pointInRing(h, c[0], c[1]))) continue
     // Domain warp, so that borders wander like drawn ones.
     const q: P = [c[0] + (fbm(c[0] / 6, c[1] / 6, 3) - 0.5) * 5, c[1] + (fbm(c[0] / 6, c[1] / 6, 5) - 0.5) * 4]
     let best: string | null = null, bestD = Infinity
     for (const s of seeds) {
       if (s.comp !== comp && seeds.some(t => t.comp === comp)) continue
-      const k = Math.cos(((q[1] + s.s[1]) / 2) * Math.PI / 180)
+      const k = Math.cos(((q[1] + s.s[1]) / 2) * RAD)
       let d = Math.hypot((q[0] - s.s[0]) * k, q[1] - s.s[1]) / (s.region.weight ?? 1)
       if (barriers.some(([a, b]) => crosses(c, s.s, a, b))) d += 1000
       if (d < bestD) { bestD = d; best = s.region.id }
@@ -139,7 +133,7 @@ console.log('detail', detail.stats.map(s => `${s.tolerance}: ${s.points} pts`).j
 // Label points and areas (square degrees of the sphere: windForSphere reads each polygon by its figure, whichever way
 // its rings run, and sphereArea measures it on the unit sphere).
 function polygons(g: Polygon | MultiPolygon): Position[][][] { return g.type === 'Polygon' ? [g.coordinates] : g.coordinates }
-const SQ_DEG = (180 / Math.PI) ** 2
+const SQ_DEG = DEG ** 2
 const partArea = (part: Position[][]) => sphereArea(windForSphere({ type: 'Polygon', coordinates: part } as Polygon), 1) * SQ_DEG
 // Label points are the painter's own (regionLabelPoint on the decoded geometry), so the page can keep place names
 // clear of the kingdom names it will draw.
