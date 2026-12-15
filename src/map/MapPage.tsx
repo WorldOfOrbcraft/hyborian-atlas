@@ -18,7 +18,8 @@ import { topologyToLayers, type DecodedRegions } from '@dajiaohuang/orbcraft/con
 import type { GeoProjection } from 'd3-geo'
 import { t, tr, useLang, type Lang } from '../i18n'
 import { A, Notice } from '../shell'
-import { BASIS, loadIndex, type AtlasIndex, type Item, type Period } from '../content/data'
+import { PlacementBadge, PlacementLegend } from '@dajiaohuang/orbcraft/react/model'
+import { BASIS_GLYPHS, BASIS_REGISTRY, loadIndex, PLACEMENT_BASIS, type AtlasIndex, type Item, type Period } from '../content/data'
 import { loadLines, loadSlices, loadWorld, type LineRecord, type SliceSummary } from './geodata'
 
 const PROJECTIONS: { id: ProjectionId; zh: string; en: string }[] = [
@@ -27,10 +28,13 @@ const PROJECTIONS: { id: ProjectionId; zh: string; en: string }[] = [
   { id: 'mercator', zh: '墨卡托', en: 'Mercator' },
   { id: 'conic-equal-area', zh: '等积圆锥', en: 'Conic equal-area' },
   { id: 'azimuthal-equal-area', zh: '方位等积', en: 'Azimuthal equal-area' },
+  // A polar view (0.24 round): the northern ice of the Thurian Age and the Hyborian north, conformal about the centre.
+  { id: 'stereographic', zh: '球极平面', en: 'Stereographic' },
 ]
 const LAZY: Partial<Record<ProjectionId, () => Promise<{ definition: Parameters<typeof registerProjection>[0] }>>> = {
   'conic-equal-area': () => import('@dajiaohuang/orbcraft/projections/conic-equal-area'),
   'azimuthal-equal-area': () => import('@dajiaohuang/orbcraft/projections/azimuthal-equal-area'),
+  stereographic: () => import('@dajiaohuang/orbcraft/projections/stereographic'),
 }
 const registered = new Set<ProjectionId>(['orthographic', 'mercator', 'equal-earth', 'equirectangular'])
 const LIMITS = { min: 0.4, max: 9 }
@@ -382,11 +386,7 @@ function PeriodPanel({ period, lang }: { period: Period; lang: Lang }) {
       <p className="period-quote">“{period.quote}”</p>
       <p>{tr(period.body, lang)}</p>
       <p className="muted">{t('地图为本站据霍华德随笔《海伯利亚时代》第一部分（1936）及公有领域故事绘制的示意图：疆界与坐标都是推定，不是作者给出的地图。点击地区或地点查看依据。', 'The map is the site’s illustrative drawing from the first part of Howard’s essay “The Hyborian Age” (1936) and the public-domain stories: borders and coordinates are inferred, not a map the author gave. Click a region or place for the evidence.', lang)}</p>
-      <ul className="legend">
-        <li><span className="dot stated" />{t(BASIS.stated[0], BASIS.stated[1], lang)}</li>
-        <li><span className="dot derived" />{t(BASIS.derived[0], BASIS.derived[1], lang)}</li>
-        <li><span className="dot assumed" />{t(BASIS.assumed[0], BASIS.assumed[1], lang)}</li>
-      </ul>
+      <PlacementLegend className="legend" bases={Object.values(PLACEMENT_BASIS)} language={lang} registry={BASIS_REGISTRY} glyphs={BASIS_GLYPHS} />
       <p><A href="/ages" className="button">{t('七个时代', 'The seven ages', lang)}</A></p>
     </div>
   )
@@ -397,7 +397,7 @@ function ItemPanel({ item, lang, index, slice }: { item: Item; lang: Lang; index
   const shown = item.slices.includes(slice)
   return (
     <div>
-      <p className="kicker">{item.kind === 'place' ? t('地点', 'Place', lang) : t('地区', 'Region', lang)} · {t(BASIS[item.basis][0], BASIS[item.basis][1], lang)}</p>
+      <p className="kicker">{item.kind === 'place' ? t('地点', 'Place', lang) : t('地区', 'Region', lang)} · <PlacementBadge basis={PLACEMENT_BASIS[item.basis]} language={lang} registry={BASIS_REGISTRY} glyphs={BASIS_GLYPHS} /></p>
       <h2>{tr(item.name, lang)}</h2>
       {item.summary && <p>{tr(item.summary, lang)}</p>}
       {!shown && <p className="muted">{t('不在当前时代的地图上。', 'Not drawn in the age shown.', lang)}</p>}

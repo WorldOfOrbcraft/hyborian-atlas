@@ -44,10 +44,14 @@ select { font: inherit; color: var(--ink); background: #2a2117; border: 1px soli
 .works { display: flex; flex-wrap: wrap; gap: 6px 12px; }
 .legend { list-style: none; padding: 0; margin: 10px 0; font-size: 13px; }
 .legend li { display: flex; gap: 8px; align-items: center; margin: 4px 0; }
-.dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; border: 1.6px solid var(--gold); }
-.dot.stated { background: var(--gold); }
-.dot.assumed { border-style: dashed; }
-.dot.realsq { border-radius: 1px; background: #8fc0c9; border-color: #8fc0c9; }
+/* The entry's placement badge (PlacementBadge with its note): label — explanation, as before. */
+.badge .oc-placement-note { font-size: inherit; font-weight: normal; }
+.badge .oc-placement-note::before { content: '\00a0— '; }
+/* The placement legend (PlacementLegend): each basis keyed by the map marker it is drawn with. */
+.legend .oc-placement { display: inline-flex; gap: 8px; align-items: center; }
+.legend .oc-placement::before { content: ''; width: 10px; height: 10px; border-radius: 50%; display: inline-block; border: 1.6px solid var(--gold); box-sizing: border-box; }
+.legend .oc-placement[data-basis="stated"]::before { background: var(--gold); }
+.legend .oc-placement[data-basis="schematic"]::before { border-style: dashed; }
 .page { max-width: 860px; margin: 0 auto; padding: 20px 18px 40px; width: 100%; box-sizing: border-box; min-height: calc(100vh - 56px); }
 .page h1 { font: 600 30px/1.2 Georgia, "Songti SC", serif; margin: 8px 0 12px; }
 .page h1 small { font-size: 16px; color: var(--muted); }
