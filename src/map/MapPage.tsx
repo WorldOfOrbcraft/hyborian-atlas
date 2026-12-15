@@ -11,10 +11,7 @@ import { defaultGestures, doubleTapZoom, mapCameras, mountCameraView, tapPick, t
 import { createRegionPainter, type RegionPainter } from '@dajiaohuang/orbcraft/overlays'
 import { pickFirst, pickPoint, regionPicker, type Picker } from '@dajiaohuang/orbcraft/overlays/pick'
 import { graticule } from '@dajiaohuang/orbcraft/guides'
-import {
-  graticuleLabelRequests, layoutLabels, pointLabelCandidates, regionLabelAnchors, regionLabelCandidates,
-  type LabelBox, type LabelRequest, type RegionLabelAnchor,
-} from '@dajiaohuang/orbcraft/labels'
+import { addAreaLabels, addCurvedLineLabels, createMapLabels, drawCurvedLabel, drawMapLabel, type LabelBox } from '@dajiaohuang/orbcraft/labels'
 import { topologyToLayers, type DecodedRegions } from '@dajiaohuang/orbcraft/content'
 import type { GeoProjection } from 'd3-geo'
 import { t, tr, useLang, type Lang } from '../i18n'
@@ -46,14 +43,14 @@ const fillOf = (kind: string, hue: number) =>
 
 interface Drawn { id: string; x: number; y: number; radius: number }
 interface Data { index: AtlasIndex | null; world: DecodedRegions | null; slices: SliceSummary[] | null; lines: LineRecord[] | null }
-// One label layout for every kind (./labels), in this order: the names of regions large on screen (a region has few
-// places for its name, a place eight), the selected or hovered place, places by rank, the other regions by room, then
-// the graticule.
-type LabelData = { text: string; color: string; font: string }
-const ORDER = ['major', 'focus', 'point', 'region', 'graticule']
+// One label set for every kind (createMapLabels of ./labels, 0.26), laid out once in this order: the names of regions
+// large on screen (a region has few places for its name, a place eight), the selected or hovered place, places by rank,
+// the other regions by room, the rivers (along their lines), then the graticule.
+const ORDER = ['major', 'focus', 'point', 'region', 'line', 'graticule']
 const REGION_FONT = '600 12px Georgia, "Songti SC", serif'
 const PLACE_FONT = '600 12.5px Georgia, "Songti SC", serif'
 const GRID_FONT = '10.5px ui-monospace, monospace'
+const RIVER_FONT = 'italic 12px Georgia, "Songti SC", serif'
 // Label widths (with 2 px each side), measured once per font and text.
 const widths = new Map<string, number>()
 function textWidth(ctx: CanvasRenderingContext2D, text: string, font: string): number {
@@ -81,8 +78,6 @@ export default function MapPage({ slice: initialSlice, focus }: { slice: string 
   const painters = useRef(new Map<string, RegionPainter>())
   const view = useRef<ReturnType<typeof mountCameraView> | null>(null)
   const drawn = useRef<{ points: Drawn[]; projection: GeoProjection | null }>({ points: [], projection: null })
-  // Where in each region of a slice its name may go (pole of the largest part, its centre, the poles of other parts).
-  const anchors = useRef(new Map<string, Map<string, RegionLabelAnchor[]>>())
   const layers = useRef<ReturnType<typeof topologyToLayers> | null>(null)
 
   useEffect(() => {
@@ -167,19 +162,6 @@ export default function MapPage({ slice: initialSlice, focus }: { slice: string 
     }
     return pickFirst(pickers, pixel, 10)?.item ?? null
   }
-  function anchorsOf(slice: string): Map<string, RegionLabelAnchor[]> | null {
-    const { world, slices } = state.current.data
-    const k = slices?.findIndex(s => s.id === slice) ?? -1
-    if (!world || k < 0) return null
-    let m = anchors.current.get(slice)
-    if (!m) {
-      layers.current ??= topologyToLayers(world.topology)
-      m = new Map(layers.current[k]!.regions.map(r => [r.id, regionLabelAnchors(r.geometry)]))
-      anchors.current.set(slice, m)
-    }
-    return m
-  }
-
   function render(cv: HTMLCanvasElement, frame: CameraViewFrame) {
     const s = state.current
     const ctx = prepareMapCanvas(cv, frame)
@@ -193,13 +175,13 @@ export default function MapPage({ slice: initialSlice, focus }: { slice: string 
     ctx.beginPath(); path({ type: 'Sphere' }); ctx.fillStyle = C.sea; ctx.fill()
 
     const project = visiblePointProjector(proj)
-    const requests: LabelRequest<LabelData>[] = []
+    const labels = createMapLabels()
     const measure = (text: string, font: string) => textWidth(ctx, text, font)
-    // Places (last slice only).
+    // Places (last slice only). A river is named along its line, not marked.
     const points: (Drawn & { item: Item })[] = []
     if (s.slice === LAST) {
       const minor = zoom >= 4.2, small = zoom >= 3.2
-      for (const item of (s.data.index?.items ?? []).filter(i => i.kind === 'place' && i.point).sort((a, b) => (a.rank ?? 9) - (b.rank ?? 9))) {
+      for (const item of (s.data.index?.items ?? []).filter(i => i.kind === 'place' && i.type !== 'river' && i.point).sort((a, b) => (a.rank ?? 9) - (b.rank ?? 9))) {
         const on = item.id === s.selected || item.id === s.hovered
         const rank = item.rank ?? 3
         if (!on && ((rank >= 3 && !minor) || (rank === 2 && !small))) continue
@@ -207,52 +189,60 @@ export default function MapPage({ slice: initialSlice, focus }: { slice: string 
         if (!p || p[0] < -20 || p[1] < -20 || p[0] > width + 20 || p[1] > height + 20) continue
         const r = on ? 5.5 : rank <= 1 ? 4.5 : 3.5
         points.push({ id: item.id, x: p[0], y: p[1], radius: r, item })
-        // At the opening zoom the kingdoms carry the names; places are named once the reader zooms in.
-        if (!on && !small) continue
-        const text = tr(item.name, s.lang), w = measure(text, PLACE_FONT)
-        requests.push({ kind: on ? 'focus' : 'point', priority: -rank, width: w, height: 16, candidates: pointLabelCandidates(p[0], p[1], w, 16, { offset: r + 1 }), data: { text, color: C.place, font: PLACE_FONT } })
+        // The dot is an obstacle the names keep off. At the opening zoom the kingdoms carry the names; places are named
+        // once the reader zooms in.
+        if (!on && !small) { labels.marker(p[0], p[1], r + 1); continue }
+        const text = tr(item.name, s.lang)
+        labels.point(p[0], p[1], measure(text, PLACE_FONT), 16, text, { kind: on ? 'focus' : 'point', priority: -rank, offset: r + 1, marker: r + 1, font: PLACE_FONT, id: item.id })
       }
     }
-    // Region names: at the pole of the largest part, else its centre or another part.
+    // Region names, from where each region has room for one (areaLabelAnchors: the pole of its largest part, its centre,
+    // the poles of other parts): the names of regions large on screen first, so that place names do not crowd out the
+    // kingdoms.
     const summary = sliceOf(s.slice)
-    const regionAnchors = anchorsOf(s.slice)
-    if (summary && regionAnchors) {
-      for (const r of summary.regions) {
-        const item = names.get(r.entity), a = regionAnchors.get(r.id)
-        if (!item || !a?.length) continue
-        const text = tr(item.name, s.lang), w = measure(text, REGION_FONT)
-        const candidates = regionLabelCandidates(a, proj, w, 15, { minSize: 34 })
-        if (!candidates.length) continue
-        // Large on screen: named before places, so place names do not crowd out the kingdoms.
+    const slayer = (layers.current ??= s.data.world ? topologyToLayers(s.data.world.topology) : null)?.[s.data.slices?.findIndex(x => x.id === s.slice) ?? -1]
+    if (summary && slayer) {
+      const geometry = new Map(slayer.regions.map(r => [r.id, r.geometry]))
+      const areas = summary.regions.map(r => {
+        const item = names.get(r.entity)
         const p0 = project(r.label), p1 = project([r.label[0] + 1, r.label[1]])
         const major = r.kind !== 'wild' && !!p0 && !!p1 && Math.sqrt(r.area) * Math.hypot(p0[0] - p1[0], p0[1] - p1[1]) >= 110
-        requests.push({ kind: major ? 'major' : 'region', priority: a[0]!.distance, width: w, height: 15, candidates, data: { text, color: C.label, font: REGION_FONT } })
-      }
+        return { id: r.id, text: item ? tr(item.name, s.lang) : null, geometry: geometry.get(r.id), major }
+      })
+      for (const major of [true, false]) addAreaLabels(labels, areas.filter(a => a.major === major), proj, {
+        measure: text => [measure(text, REGION_FONT), 15], font: REGION_FONT, kind: major ? 'major' : 'region', minSize: 34,
+      })
+    }
+    // Rivers: the name runs along the line where it fits; a name with no room along its line is left off.
+    if (s.data.lines) {
+      ctx.font = RIVER_FONT
+      const rivers = s.data.lines.filter(line => line.kind === 'river' && line.slices.split(' ').includes(s.slice))
+      addCurvedLineLabels(labels, rivers.map(line => ({ id: line.id, line: line.geometry })), proj, {
+        text: item => { const river = names.get(item.id); return river ? tr(river.name, s.lang) : null },
+        measure: glyph => ctx.measureText(glyph).width, height: 12, font: RIVER_FONT,
+      })
     }
     const lines = s.grid ? (() => { const step = zoom >= 5 ? 2 : zoom >= 3.5 ? 5 : 10; return graticule({ step: [step, step], precision: Math.min(1, step / 4) }) })() : []
     if (lines.length) {
-      for (const g of graticuleLabelRequests(lines, proj, {
-        measure: text => [textWidth(ctx, text, GRID_FONT), 12], extent: [[0, 0], [width, height]],
+      labels.graticule(lines, proj, {
+        measure: text => [textWidth(ctx, text, GRID_FONT), 12], extent: [[0, 0], [width, height]], font: GRID_FONT,
         // On the line through the middle of the view, not along the globe's rim.
         meridianLatitude: frame.camera.latitude, parallelLongitude: frame.camera.longitude, samples: 1,
-      }))
-        requests.push({ ...g, data: { text: g.data!.text, color: C.gridLabel, font: GRID_FONT } })
+      })
     }
-    // The age strip at the foot and the floating map controls cover the canvas; keep labels out from under them, and
-    // off the places' dots.
-    const keepOut: LabelBox[] = [[0, height - 64, width, height], ...points.map(p => [p.x - p.radius - 1, p.y - p.radius - 1, p.x + p.radius + 1, p.y + p.radius + 1] as const)]
+    // The age strip at the foot and the floating map controls cover the canvas; keep labels out from under them (the
+    // places' dots are the set's markers).
+    const keepOut: LabelBox[] = [[0, height - 64, width, height]]
     const host = ctx.canvas.getBoundingClientRect()
     const box = ctx.canvas.closest('.map-page')?.querySelector('.map-controls')?.getBoundingClientRect()
     if (box && host.width) {
       const k = width / host.width
       keepOut.push([(box.left - host.left) * k - 4, (box.top - host.top) * k - 4, (box.right - host.left) * k + 4, (box.bottom - host.top) * k + 4])
     }
-    // On the globe, graticule labels keep off its rim, where the meridians crowd together.
+    // On the globe, graticule labels keep off its rim, where the meridians crowd together (the library's default `limb` of
+    // 15° does not keep them off it: the labels along the rim stayed in the 0.26 check).
     const [cx, cy] = proj.translate(), rim = s.projection === 'orthographic' ? proj.scale() * 0.88 : Infinity
-    const placed = layoutLabels(requests, {
-      width, height, order: ORDER, keepOut, gap: 1,
-      cost: (x, y, c, r) => (r.kind === 'graticule' && Math.hypot(x - cx, y - cy) > rim ? Infinity : c),
-    })
+    const placed = labels.layout({ width, height, order: ORDER, keepOut, gap: 1, cost: (x, y, c, r) => (r.kind === 'graticule' && Math.hypot(x - cx, y - cy) > rim ? Infinity : c) })
 
     const painter = painterFor(s.slice)
     if (painter && summary) {
@@ -290,13 +280,13 @@ export default function MapPage({ slice: initialSlice, focus }: { slice: string 
       if (p.id === s.selected || p.id === s.hovered) { ctx.beginPath(); ctx.arc(p.x, p.y, p.radius + 3.5, 0, Math.PI * 2); ctx.strokeStyle = '#fff'; ctx.lineWidth = 1.2; ctx.stroke() }
     }
     drawn.current.points = points
-    // Labels last: region and graticule names plain, place names with a halo.
-    ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round'
+    // Labels last: region and graticule names plain, place names and the rivers' with a halo.
+    ctx.lineJoin = 'round'
     for (const label of placed) {
-      const { text, color, font } = label.request.data!
-      ctx.font = font
-      if (label.request.kind === 'point' || label.request.kind === 'focus') { ctx.lineWidth = 3; ctx.strokeStyle = C.halo; ctx.strokeText(text, label.x, label.y) }
-      ctx.fillStyle = color; ctx.fillText(text, label.x, label.y)
+      const kind = label.request.data!.kind
+      if (kind === 'line') drawCurvedLabel(ctx, label, { fill: '#b9dbe8', halo: C.halo })
+      else if (kind === 'point' || kind === 'focus') drawMapLabel(ctx, label, { fill: C.place, halo: C.halo })
+      else drawMapLabel(ctx, label, { fill: kind === 'graticule' ? C.gridLabel : C.label })
     }
     ctx.textAlign = 'start'; ctx.textBaseline = 'alphabetic'
   }

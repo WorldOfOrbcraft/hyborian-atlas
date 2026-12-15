@@ -1,0 +1,19 @@
+{
+  "id": "alimane",
+  "summary": {
+    "en": "The Alimane is the river that separates the plains of Poitain from the plains of Zingara.",
+    "zh": "阿利曼河把普瓦坦平原与辛加拉平原隔开。"
+  },
+  "body": {
+    "en": "The Alimane is the river that separates the plains of Poitain from the plains of Zingara.\n\nThe site draws the river as its own arrangement: The text puts the river between Poitain and Zingara; the site draws it east to west along that border.",
+    "zh": "阿利曼河把普瓦坦平原与辛加拉平原隔开。\n\n本站对河的绘制属于本站安排：原文把河置于普瓦坦与辛加拉之间；本站沿这一边界自东向西绘出。"
+  },
+  "facts": [
+    {
+      "en": "The Hour of the Dragon says that to the south only the Alimane separated the plains of Poitain from the plains of Zingara.",
+      "zh": "《龙之时刻》称南面只有阿利曼河隔开普瓦坦平原与辛加拉平原。",
+      "work": "hour-of-the-dragon",
+      "quote": "to the south only the Alimane separated the plains of Poitain from the plains of Zingara"
+    }
+  ]
+}

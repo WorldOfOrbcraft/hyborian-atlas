@@ -7,7 +7,7 @@ export const TYPES: Record<string, [string, string]> = {
   kingdom: ['王国', 'Kingdom'], province: ['行省', 'Province'], people: ['民族与地域', 'People and land'], wild: ['荒野', 'Wilds'],
   city: ['城市', 'City'], town: ['城镇', 'Town'], village: ['村落', 'Village'], fort: ['要塞', 'Fort'], ruin: ['遗址', 'Ruin'],
   pass: ['山口', 'Pass'], mountain: ['山', 'Mountain'], lake: ['湖', 'Lake'], island: ['岛', 'Island'], desert: ['沙漠', 'Desert'],
-  'people-land': ['地域', 'Land'], other: ['其他', 'Other'],
+  river: ['河流', 'River'], 'people-land': ['地域', 'Land'], other: ['其他', 'Other'],
 }
 export const typeName = (type: string, l: Lang) => { const k = TYPES[type]; return k ? t(k[0], k[1], l) : type }
 const KINDS: [string, string, string][] = [['region', '地区', 'Regions'], ['place', '地点', 'Places'], ['work', '作品', 'Texts']]
