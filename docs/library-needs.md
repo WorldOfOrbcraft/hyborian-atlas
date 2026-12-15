@@ -54,3 +54,25 @@ axis is not migrated. Still open:
 The map build's even-odd `inRing` is now `pointInRing` of `./geometry/planar` and its angle constants are `RAD`/`DEG`;
 `bun run map` rewrites identical files. Kept: the build's own integer hash and value noise for the domain warp, since
 `./terrain/value-noise` uses a different hash and would move every border (the committed map would change).
+
+## After Orbcraft 0.24.0 (2026-12-15)
+
+Closed: `firstScreen.include` without a manifest. Since 0.21 a chunk name matches `Name-HASH.js` in HTML mode and an
+unmatched selector is an error; `orbcraft-site size` counts `MapPage-*.js` (first screen 126.6 of 160 KiB).
+
+Adopted this round:
+
+- The placement badges and the map legend are the library's (`PlacementBadge`, `PlacementLegend` of `./react/model`).
+  The site's three bases map to the pack's (stated, inferred, schematic); their labels are the site's words through a
+  registry's `relabel.placementBases` (0.24), the explanations are each placement's note. The `BASIS` table is gone.
+- `src/map/geodata.ts` reads the map's binaries with `fetchBytes` of `./data/bytes` (same limits) in place of its own
+  fetch and `readMaybeGzip`.
+- The stereographic projection for the northern ice (lazy chunk).
+
+Still open: 5 (the numeric age axis onto `relativeOlder` / `relativeYounger`) and 7 (a Worker path for
+`createRegionPainter`). Left for later rounds, each needing its own check: solving the derived places with
+`locateOnSphere` from cited distances and bearings, and `placeDescribed` for the assumed ones (both move places and
+rewrite the map); the seed partition on `./content/seed-distance` (redraws every border: needs the owner's consent);
+curved river labels; `EraList` on the ages page (the page's own list already carries the quote, the regions and the
+map link per age); the label order (`ORDER` has the site's own `major` and `focus` categories, and the globe-rim cost
+still needs a visual check against the library's limb handling).
