@@ -90,3 +90,36 @@ still needs a visual check against the library's limb handling).
   entries in the pack yet; naming them needs entries with citations first (content work, not the library).
 - Still open: 5 (the age axis onto `relativeOlder` / `relativeYounger`); `locateOnSphere`, `placeDescribed` and the
   seed partition (each moves places or borders, see 0.24); `EraList` on the ages page; the label order.
+
+## After Orbcraft 0.26.0 (2026-12-15)
+
+Adopted:
+
+- One label set (`createMapLabels` of `./labels`): the region names (`addAreaLabels` with the layer's geometry, anchors
+  kept by `areaLabelAnchors`), the place names (`labels.point` with the dot as a marker), the graticule's
+  (`labels.graticule`) and the rivers' go into one `labels.layout`; the site's anchor cache, its candidate building and
+  its request type are gone (`regionLabelAnchors`, `regionLabelCandidates`, `pointLabelCandidates`, `layoutLabels`).
+  Kept on purpose: the order's own `major` and `focus` categories (large regions first, the selected place first), and the
+  layout's `cost` that keeps graticule labels off the globe's rim: the library's default `limb` does not do it.
+- Curved river names (`addCurvedLineLabels`, `drawCurvedLabel`): the twelve rivers of the map are named entries now
+  (`content/places.json`, kind `river`, each with verbatim quotations from the texts that name it, checked by
+  `bun run check`, and a bilingual entry). The pack carries each as its line (`PlaceRef.geometry`), drawn the way the
+  map draws it; a river is named along its line where it fits and is not marked with a dot. The courses stay the site's
+  (basis derived or the site's choice), so none is given as the text's.
+- `EraList` (`./react/model`) is the ages page's index (an ordinal calendar of the seven ages on the pack's axis). The
+  page's own list stays: `EraList` shows names only, and the list carries each age's quotation, regions and map link.
+
+Not done:
+
+- 5, the numeric age axis onto `relativeOlder` / `relativeYounger`: a relative statement needs an amount with
+  `approx` and a tolerance, and the essay gives only "about" without one; a tolerance would be made up (data we would
+  have to fabricate). The ages keep their axis and their `qualifier: 'approximate'`.
+- `locateOnSphere` and `placeDescribed`: the distances in the texts are miles and days' rides on a world with no
+  radius; converting them needs the Earth's radius (the frame's, illustrative) and a speed for a ride, which applies
+  Earth's data to a fictional world and invents the speed.
+- The seed partition on `./content/seed-distance`: it redraws every border of the seven ages; 0.23 and 0.24 kept the
+  site's own because the committed borders would all change and need the owner's consent first.
+- A Worker path for `createRegionPainter` (7): the plan lists it as not recommended; `serveRegionRaster` covers
+  `drawRegions` layers, not the painter's detail levels and selection.
+
+Open (library): nothing new.
