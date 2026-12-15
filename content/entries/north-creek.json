@@ -1,0 +1,19 @@
+{
+  "id": "north-creek",
+  "summary": {
+    "en": "North Creek forms the other boundary of Conajohara, nine miles above Fort Tuscelan.",
+    "zh": "北溪是科纳约哈拉的另一条界线，在图塞兰堡上游九英里处。"
+  },
+  "body": {
+    "en": "North Creek forms the other boundary of Conajohara, nine miles above Fort Tuscelan.\n\nThe site draws the river as its own arrangement: The text gives the distance above the fort; the site draws it into Black River from the east.",
+    "zh": "北溪是科纳约哈拉的另一条界线，在图塞兰堡上游九英里处。\n\n本站对河的绘制属于本站安排：原文给出它在堡垒上游的距离；本站绘其自东汇入黑河。"
+  },
+  "facts": [
+    {
+      "en": "A character in Beyond the Black River says North Creek forms the other boundary, nine miles above the fort.",
+      "zh": "《黑河彼岸》中的一名角色说，北溪在堡垒上游九英里处构成另一条界线。",
+      "work": "beyond-the-black-river",
+      "quote": "Nine miles above the fort North Creek forms the other boundary."
+    }
+  ]
+}

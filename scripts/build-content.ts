@@ -12,6 +12,7 @@ import {
   type Claim, type ContentEntity, type ContentEvent, type ContentPack, type Placement, type SearchDocument, type SourceRecord, type WorldFrame,
 } from '@dajiaohuang/orbcraft/content'
 import { modelProfile } from '@dajiaohuang/orbcraft/content/model'
+import { LINES } from './map/world'
 
 interface L { en: string; zh?: string }
 interface Work { id: string; en: string; zh: string; published: string; venue: string; text: string; series: string; note?: string }
@@ -91,6 +92,10 @@ for (const e of entities) {
     attributes: { basis: e.basis, slices: (drawn.get(e.id) ?? []).map(d => d.slice).join(' ') }, claims: [...c, placementClaim],
   })
 }
+const riverLine = (p: Place) => {
+  const line = p.kind === 'river' ? LINES.find(l => l.id === p.id) : undefined
+  return line ? { geometry: { type: 'LineString' as const, coordinates: line.points.map(point => [...point]) } } : {}
+}
 for (const p of places) {
   const t = texts.get(p.id)
   const c = p.evidence.map((ev, i) => claim(`c-${p.id}-q${i}`, ref('place', p.id), { en: `“${ev.quote}”` }, 'editorial', `work-${ev.work}`))
@@ -98,7 +103,8 @@ for (const p of places) {
   for (const [i, f] of (t?.facts ?? []).entries()) c.push(claim(`c-${p.id}-f${i}`, ref('place', p.id), { en: f.en, zh: f.zh }, 'editorial', `work-${f.work}`, f.quote))
   packEntities.push({
     id: p.id, ref: ref('place', p.id), type: 'place', name: p.name, summary: t?.summary, body: t?.body,
-    places: [{ kind: 'place', position: p.point, frame: frame.id, claims: [placementClaim], placement: placement(p.basis, placementClaim) }],
+    // A river is drawn as its line (the map's, scripts/map/world.ts); its point is one position on it.
+    places: [{ kind: 'place', position: p.point, frame: frame.id, ...riverLine(p), claims: [placementClaim], placement: placement(p.basis, placementClaim) }],
     attributes: { kind: p.kind, basis: p.basis, slice: p.slice, works: p.works.join(' ') }, claims: [...c, placementClaim],
   })
 }

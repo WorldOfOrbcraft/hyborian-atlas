@@ -1,0 +1,25 @@
+{
+  "id": "khorotas",
+  "summary": {
+    "en": "The Khorotas is the broad river of Aquilonia; in The Hour of the Dragon it swings eastward, skirting the Poitanian mountains.",
+    "zh": "霍罗塔斯河是阿奎罗尼亚的宽阔大河；《龙之时刻》中它向东转弯，绕过普瓦坦山脉。"
+  },
+  "body": {
+    "en": "The Khorotas is the broad river of Aquilonia; in The Hour of the Dragon it swings eastward, skirting the Poitanian mountains.\n\nThe site draws the river as its own arrangement: The text has it curve past Tarantia and swing east below the Poitanian mountains; the site draws that course and carries it to the sea, which is its own arrangement.",
+    "zh": "霍罗塔斯河是阿奎罗尼亚的宽阔大河；《龙之时刻》中它向东转弯，绕过普瓦坦山脉。\n\n本站对河的绘制属于本站安排：原文写它流经塔兰提亚附近，并在普瓦坦山脉下向东转弯；本站据此绘出河道并延伸入海，延伸部分为本站安排。"
+  },
+  "facts": [
+    {
+      "en": "The Hour of the Dragon speaks of the broad Khorotas.",
+      "zh": "《龙之时刻》提到宽阔的霍罗塔斯河。",
+      "work": "hour-of-the-dragon",
+      "quote": "the broad Khorotas"
+    },
+    {
+      "en": "The Hour of the Dragon has the Khorotas swing eastward, skirting the Poitanian mountains.",
+      "zh": "《龙之时刻》写霍罗塔斯河向东转弯，绕过普瓦坦山脉。",
+      "work": "hour-of-the-dragon",
+      "quote": "where the Khorotas swings eastward, skirting the Poitanian mountains"
+    }
+  ]
+}

@@ -2,8 +2,9 @@
 // statements keep their natures apart, and search works in both languages.
 import { describe, expect, test } from 'bun:test'
 import { readFileSync } from 'node:fs'
-import { checkRegionTopology, coreProfile, createRegistry, decodeRecords, decodeRegionTopology, parseContentPack, searchContent, settingProfile, topologyToLayers, validateContentPack, type SearchIndex } from '@dajiaohuang/orbcraft/content'
+import { checkRegionTopology, coreProfile, createRegistry, decodeRecords, decodeRegionTopology, parseContentPack, searchContent, settingProfile, topologyToLayers, validateContentPack, type RecordGeometry, type SearchIndex } from '@dajiaohuang/orbcraft/content'
 import { modelProfile } from '@dajiaohuang/orbcraft/content/model'
+import { LINES } from '../scripts/map/world'
 
 const bin = (name: string) => new Uint8Array(readFileSync(`src/generated/${name}`))
 const index = JSON.parse(readFileSync('src/generated/index.json', 'utf8'))
@@ -33,6 +34,19 @@ describe('age maps', () => {
   })
   test('rivers and mountains decode', () => {
     expect(decodeRecords(bin('lines.bin')).length).toBeGreaterThan(8)
+  })
+  test('every river that is drawn has a named entry with its line, and the pack carries that line', () => {
+    const lines = decodeRecords<{ id: string; kind: string; geometry: RecordGeometry | null }>(bin('lines.bin'))
+    const rivers = lines.filter(l => l.kind === 'river')
+    const named = index.items.filter((i: { type: string }) => i.type === 'river')
+    expect(named.map((i: { id: string }) => i.id).sort()).toEqual(rivers.map(l => l.id).sort())
+    const pack = parseContentPack(readFileSync('public/data/hyborian-atlas.pack.json', 'utf8'))
+    for (const river of rivers) {
+      const entity = pack.entities!.find(e => e.id === river.id)!
+      // The pack carries the river as the map's source gives it (scripts/map/world.ts); lines.bin holds it densified.
+      expect(entity.places![0].geometry).toEqual({ type: 'LineString', coordinates: LINES.find(l => l.id === river.id)!.points.map(p => [...p]) })
+      expect(entity.claims.some(c => /-q\d+$/.test(c))).toBe(true)
+    }
   })
 })
 

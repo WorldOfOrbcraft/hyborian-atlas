@@ -1856,6 +1856,360 @@
     "en": "Capital of the fallen empire of Acheron, which once ruled Ophir, Corinthia and western Koth; marked as a ruin in the Hyborian west.",
     "zh": "已覆灭的阿刻戎帝国的都城，阿刻戎曾统治俄斐、科林西亚与科斯西部；标为海伯利亚西部的遗址。"
    }
+  },
+  {
+   "id": "styx",
+   "kind": "river",
+   "name": {
+    "en": "Styx",
+    "zh": "冥河"
+   },
+   "slice": "ac4000",
+   "point": [
+    10.2,
+    29.1
+   ],
+   "basis": "derived",
+   "rank": 9,
+   "works": [
+    "hour-of-the-dragon",
+    "black-colossus"
+   ],
+   "evidence": [
+    {
+     "work": "hour-of-the-dragon",
+     "quote": "The river was the Styx, the real border of Stygia."
+    },
+    {
+     "work": "black-colossus",
+     "quote": "the great river Styx at the point where it turned at right angles with its former course, and flowed westward"
+    }
+   ],
+   "note": {
+    "en": "The texts give the right-angled turn and the westward flow; the site draws about 14.5° north and then 14° west, its own arrangement.",
+    "zh": "原文只给出直角转弯与向西的流向；本站按约向北 14.5°、再向西 14° 绘出，路线为本站安排。"
+   }
+  },
+  {
+   "id": "khorotas",
+   "kind": "river",
+   "name": {
+    "en": "Khorotas",
+    "zh": "霍罗塔斯河"
+   },
+   "slice": "ac4000",
+   "point": [
+    3.6,
+    43.9
+   ],
+   "basis": "derived",
+   "rank": 9,
+   "works": [
+    "hour-of-the-dragon"
+   ],
+   "evidence": [
+    {
+     "work": "hour-of-the-dragon",
+     "quote": "the broad Khorotas"
+    },
+    {
+     "work": "hour-of-the-dragon",
+     "quote": "where the Khorotas swings eastward, skirting the Poitanian mountains"
+    }
+   ],
+   "note": {
+    "en": "The text has it curve past Tarantia and swing east below the Poitanian mountains; the site draws that course and carries it to the sea, which is its own arrangement.",
+    "zh": "原文写它流经塔兰提亚附近，并在普瓦坦山脉下向东转弯；本站据此绘出河道并延伸入海，延伸部分为本站安排。"
+   }
+  },
+  {
+   "id": "shirki",
+   "kind": "river",
+   "name": {
+    "en": "Shirki",
+    "zh": "希尔基河"
+   },
+   "slice": "ac4000",
+   "point": [
+    9,
+    48
+   ],
+   "basis": "derived",
+   "rank": 9,
+   "works": [
+    "hour-of-the-dragon"
+   ],
+   "evidence": [
+    {
+     "work": "hour-of-the-dragon",
+     "quote": "Galparan, on the river Shirki"
+    },
+    {
+     "work": "hour-of-the-dragon",
+     "quote": "The Shirki was a swift, turbulent river rushing southwestward"
+    }
+   ],
+   "note": {
+    "en": "The text puts Galparan on the river and has it run southwestward; the site draws it into the Khorotas, which is its own arrangement.",
+    "zh": "原文把加尔帕兰置于河畔，并写河向西南流；本站绘其汇入霍罗塔斯河，这一点为本站安排。"
+   }
+  },
+  {
+   "id": "alimane",
+   "kind": "river",
+   "name": {
+    "en": "Alimane",
+    "zh": "阿利曼河"
+   },
+   "slice": "ac4000",
+   "point": [
+    0.4,
+    41.5
+   ],
+   "basis": "derived",
+   "rank": 9,
+   "works": [
+    "hour-of-the-dragon"
+   ],
+   "evidence": [
+    {
+     "work": "hour-of-the-dragon",
+     "quote": "to the south only the Alimane separated the plains of Poitain from the plains of Zingara"
+    }
+   ],
+   "note": {
+    "en": "The text puts the river between Poitain and Zingara; the site draws it east to west along that border.",
+    "zh": "原文把河置于普瓦坦与辛加拉之间；本站沿这一边界自东向西绘出。"
+   }
+  },
+  {
+   "id": "tybor",
+   "kind": "river",
+   "name": {
+    "en": "Tybor",
+    "zh": "提伯河"
+   },
+   "slice": "ac4000",
+   "point": [
+    7.2,
+    43.95
+   ],
+   "basis": "derived",
+   "rank": 9,
+   "works": [
+    "scarlet-citadel"
+   ],
+   "evidence": [
+    {
+     "work": "scarlet-citadel",
+     "quote": "the placid waters of the Tybor, washing the southern bastions of Shamar"
+    }
+   ],
+   "note": {
+    "en": "The text puts the river at the southern side of Shamar; the rest of the course is the site’s own arrangement.",
+    "zh": "原文把河置于沙马尔南侧；其余河道为本站安排。"
+   }
+  },
+  {
+   "id": "thunder-river",
+   "kind": "river",
+   "name": {
+    "en": "Thunder River",
+    "zh": "雷河"
+   },
+   "slice": "ac4000",
+   "point": [
+    -6.99,
+    48.25
+   ],
+   "basis": "derived",
+   "rank": 9,
+   "works": [
+    "beyond-the-black-river"
+   ],
+   "evidence": [
+    {
+     "work": "beyond-the-black-river",
+     "quote": "No settler between Thunder River and Fort Tuscelan is really safe."
+    }
+   ],
+   "note": {
+    "en": "The text puts Velitrium on the river and the settlers between it and Fort Tuscelan; the course is the site’s arrangement.",
+    "zh": "原文把维利特里乌姆置于河畔，移民地在它与图塞兰堡之间；河道为本站安排。"
+   }
+  },
+  {
+   "id": "black-river",
+   "kind": "river",
+   "name": {
+    "en": "Black River",
+    "zh": "黑河"
+   },
+   "slice": "ac4000",
+   "point": [
+    -7.5,
+    47.3
+   ],
+   "basis": "derived",
+   "rank": 9,
+   "works": [
+    "beyond-the-black-river"
+   ],
+   "evidence": [
+    {
+     "work": "beyond-the-black-river",
+     "quote": "Fort Tuscelan stood on the eastern bank of Black River"
+    }
+   ],
+   "note": {
+    "en": "The text puts the fort on the eastern bank, about nineteen miles from Velitrium; the course is the site’s arrangement.",
+    "zh": "原文把堡垒置于东岸，距维利特里乌姆约十九英里；河道为本站安排。"
+   }
+  },
+  {
+   "id": "south-creek",
+   "kind": "river",
+   "name": {
+    "en": "South Creek",
+    "zh": "南溪"
+   },
+   "slice": "ac4000",
+   "point": [
+    -7.25,
+    48.03
+   ],
+   "basis": "derived",
+   "rank": 9,
+   "works": [
+    "beyond-the-black-river"
+   ],
+   "evidence": [
+    {
+     "work": "beyond-the-black-river",
+     "quote": "That’s South Creek; it’s ten miles from its mouth to the fort."
+    }
+   ],
+   "note": {
+    "en": "The text gives the distance from its mouth to the fort; the site draws it into Black River from the east.",
+    "zh": "原文给出河口到堡垒的距离；本站绘其自东汇入黑河。"
+   }
+  },
+  {
+   "id": "north-creek",
+   "kind": "river",
+   "name": {
+    "en": "North Creek",
+    "zh": "北溪"
+   },
+   "slice": "ac4000",
+   "point": [
+    -7.22,
+    48.37
+   ],
+   "basis": "derived",
+   "rank": 9,
+   "works": [
+    "beyond-the-black-river"
+   ],
+   "evidence": [
+    {
+     "work": "beyond-the-black-river",
+     "quote": "Nine miles above the fort North Creek forms the other boundary."
+    }
+   ],
+   "note": {
+    "en": "The text gives the distance above the fort; the site draws it into Black River from the east.",
+    "zh": "原文给出它在堡垒上游的距离；本站绘其自东汇入黑河。"
+   }
+  },
+  {
+   "id": "zaporoska",
+   "kind": "river",
+   "name": {
+    "en": "Zaporoska",
+    "zh": "扎波罗斯卡河"
+   },
+   "slice": "ac4000",
+   "point": [
+    41.5,
+    51.6
+   ],
+   "basis": "assumed",
+   "rank": 9,
+   "works": [
+    "devil-in-iron",
+    "hour-of-the-dragon"
+   ],
+   "evidence": [
+    {
+     "work": "devil-in-iron",
+     "quote": "war camp is at present pitched somewhere on the lower reaches of the Zaporoska River"
+    },
+    {
+     "work": "hour-of-the-dragon",
+     "quote": "a het-man of the kozaki who dwell along the Zaporoska River"
+    }
+   ],
+   "note": {
+    "en": "The texts name the river and its lower reaches near the inland sea; the course is the site’s arrangement, for illustration only.",
+    "zh": "原文只写出河名及其近内陆海的下游；河道为本站安排，仅作示意。"
+   }
+  },
+  {
+   "id": "jhumda",
+   "kind": "river",
+   "name": {
+    "en": "Jhumda",
+    "zh": "朱姆达河"
+   },
+   "slice": "ac4000",
+   "point": [
+    78.5,
+    22.6
+   ],
+   "basis": "assumed",
+   "rank": 9,
+   "works": [
+    "people-of-the-black-circle"
+   ],
+   "evidence": [
+    {
+     "work": "people-of-the-black-circle",
+     "quote": "defeated their host on the Jhumda River"
+    }
+   ],
+   "note": {
+    "en": "The text names the river only; the course is the site’s arrangement, for illustration only.",
+    "zh": "原文只写出河名；河道为本站安排，仅作示意。"
+   }
+  },
+  {
+   "id": "zarkheba",
+   "kind": "river",
+   "name": {
+    "en": "Zarkheba",
+    "zh": "扎尔赫巴河"
+   },
+   "slice": "ac4000",
+   "point": [
+    2,
+    4.2
+   ],
+   "basis": "assumed",
+   "rank": 9,
+   "works": [
+    "queen-of-the-black-coast"
+   ],
+   "evidence": [
+    {
+     "work": "queen-of-the-black-coast",
+     "quote": "This is the river Zarkheba, which is Death"
+    }
+   ],
+   "note": {
+    "en": "The text names the river and reaches it along the Black Coast; the course is the site’s arrangement, for illustration only.",
+    "zh": "原文写出河名，并说沿黑海岸可达；河道为本站安排，仅作示意。"
+   }
   }
  ]
 }
