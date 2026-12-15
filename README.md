@@ -27,7 +27,7 @@ bun run dev
 bun run check       # typecheck, content rules (quotes matched against data/texts when present), tests
 bun run build:vercel  # vite build, then orbcraft-site precompress (Brotli 11, .bin map data included)
 bun run site        # orbcraft-site check: vercel.json, .vercelignore, docs/licensing.md
-bun run size        # first-screen JS, Brotli (budget 160 KB)
+bun run size        # first-screen JS, Brotli (reported only, no budget)
 bun run smoke       # orbcraft-site smoke: the routes of site.config.mjs in headless Chrome, served by vercel.json
 bun run phone       # page loads on a simulated phone (./perf measurePages), one browser at a time
 bun run vercel      # regenerate vercel.json from site.config.mjs
