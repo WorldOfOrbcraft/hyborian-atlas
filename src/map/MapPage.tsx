@@ -4,7 +4,8 @@ import { createDrawMarker } from '@dajiaohuang/orbcraft/view'
 // give relative positions, never coordinates. Coordinates are east-positive longitude and north-positive latitude in
 // degrees on a sphere of the Earth's radius (frame `hyboria`, 6,371,008.8 m).
 import { useEffect, useMemo, useRef, useState } from 'react'
-import { invertPoint, matchZoom, normalizeCamera, registerProjection, visiblePointProjector, type Camera, type ProjectionId } from '@dajiaohuang/orbcraft'
+import { invertPoint, matchZoom, normalizeCamera, visiblePointProjector, type Camera, type ProjectionId } from '@dajiaohuang/orbcraft'
+import { azimuthalEqualAreaChoice, conicEqualAreaChoice, equalEarthChoice, mercatorChoice, orthographicChoice, stereographicChoice } from '@dajiaohuang/orbcraft/projections/catalog'
 import { afterFirstPaint, mapPath, prepareMapCanvas } from '@dajiaohuang/orbcraft/view'
 import { defaultGestures, doubleTapZoom, mapCameras, mountCameraView, tapPick, type CameraViewFrame } from '@dajiaohuang/orbcraft/view/interact'
 import { createRegionPainter, type RegionPainter } from '@dajiaohuang/orbcraft/overlays'
@@ -22,21 +23,14 @@ import { PlacementBadge, PlacementLegend } from '@dajiaohuang/orbcraft/react/mod
 import { BASIS_GLYPHS, BASIS_REGISTRY, loadIndex, PLACEMENT_BASIS, type AtlasIndex, type Item, type Period } from '../content/data'
 import { loadLines, loadSlices, loadWorld, type LineRecord, type SliceSummary } from './geodata'
 
-const PROJECTIONS: { id: ProjectionId; zh: string; en: string }[] = [
-  { id: 'orthographic', zh: '球面', en: 'Globe' },
-  { id: 'equal-earth', zh: '等面积世界', en: 'Equal Earth' },
-  { id: 'mercator', zh: '墨卡托', en: 'Mercator' },
-  { id: 'conic-equal-area', zh: '等积圆锥', en: 'Conic equal-area' },
-  { id: 'azimuthal-equal-area', zh: '方位等积', en: 'Azimuthal equal-area' },
+// The library's projection choices (./projections/catalog, 0.25 round): names and loaders (each extended one is a chunk
+// of its own, registered when chosen). The globe keeps the site's short label.
+const PROJECTIONS = [
+  { ...orthographicChoice, label: { zh: '球面', en: 'Globe' } },
+  equalEarthChoice, mercatorChoice, conicEqualAreaChoice, azimuthalEqualAreaChoice,
   // A polar view (0.24 round): the northern ice of the Thurian Age and the Hyborian north, conformal about the centre.
-  { id: 'stereographic', zh: '球极平面', en: 'Stereographic' },
-]
-const LAZY: Partial<Record<ProjectionId, () => Promise<{ definition: Parameters<typeof registerProjection>[0] }>>> = {
-  'conic-equal-area': () => import('@dajiaohuang/orbcraft/projections/conic-equal-area'),
-  'azimuthal-equal-area': () => import('@dajiaohuang/orbcraft/projections/azimuthal-equal-area'),
-  stereographic: () => import('@dajiaohuang/orbcraft/projections/stereographic'),
-}
-const registered = new Set<ProjectionId>(['orthographic', 'mercator', 'equal-earth', 'equirectangular'])
+  stereographicChoice,
+].map(choice => ({ label: choice.name, ...choice }))
 const LIMITS = { min: 0.4, max: 9 }
 const HOME: Camera = { longitude: 18, latitude: 40, zoom: 2.4 }
 const LAST = 'ac4000'
@@ -309,8 +303,7 @@ export default function MapPage({ slice: initialSlice, focus }: { slice: string 
 
   async function changeProjection(next: ProjectionId) {
     try {
-      const lazy = LAZY[next]
-      if (lazy && !registered.has(next)) { registerProjection((await lazy()).definition); registered.add(next) }
+      await PROJECTIONS.find(p => p.id === next)!.load()
     } catch (e) { setError(String(e)); return }
     const c = state.current.camera
     state.current.camera = normalizeCamera({ ...c, zoom: matchZoom(projection, next, c) }, next, LIMITS)
@@ -353,7 +346,7 @@ export default function MapPage({ slice: initialSlice, focus }: { slice: string 
         {settingsOpen && <>
           <label className="select">{t('投影', 'Projection', l)}
             <select value={projection} onChange={e => void changeProjection(e.target.value as ProjectionId)}>
-              {PROJECTIONS.map(p => <option key={p.id} value={p.id}>{t(p.zh, p.en, l)}</option>)}
+              {PROJECTIONS.map(p => <option key={p.id} value={p.id}>{t(p.label.zh, p.label.en, l)}</option>)}
             </select>
           </label>
           <label><input type="checkbox" checked={grid} onChange={() => setGrid(g => !g)} /> {t('经纬网（示意框架）', 'Graticule (illustrative frame)', l)}</label>

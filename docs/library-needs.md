@@ -76,3 +76,17 @@ rewrite the map); the seed partition on `./content/seed-distance` (redraws every
 curved river labels; `EraList` on the ages page (the page's own list already carries the quote, the regions and the
 map link per age); the label order (`ORDER` has the site's own `major` and `focus` categories, and the globe-rim cost
 still needs a visual check against the library's limb handling).
+
+## After Orbcraft 0.25.0 (2026-12-15)
+
+- Budgets closed: `firstScreen.budget` (160 KiB) is gone; `orbcraft-site size` reports (first screen 127.3 KiB).
+- The projection menu takes the library's choices (`./projections/catalog`); the site's `PROJECTIONS` names, its
+  `LAZY` loaders and `registerProjection` bookkeeping are gone.
+- 7 (a Worker path for `createRegionPainter`): 0.25 adds `RegionRasterLayer.outlines` to `serveRegionRaster`, which
+  covers the outline of several selected regions. Not adopted: the map draws on the page with the painter's detail
+  levels and selection; moving it into the Worker is a large change with its own measurements, left for a round of its
+  own.
+- Curved river names (`curvedLineLabelCandidates`, 0.25): not adopted. The rivers (Styx, Khorotas, ...) have no named
+  entries in the pack yet; naming them needs entries with citations first (content work, not the library).
+- Still open: 5 (the age axis onto `relativeOlder` / `relativeYounger`); `locateOnSphere`, `placeDescribed` and the
+  seed partition (each moves places or borders, see 0.24); `EraList` on the ages page; the label order.
