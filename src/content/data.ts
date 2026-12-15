@@ -27,8 +27,19 @@ export function loadDetail(id: string): Promise<EntryDetail> {
   if (!p) { p = json<EntryDetail>(`/data/e/${encodeURIComponent(id)}.json`); details.set(id, p) }
   return p
 }
-export const BASIS: Record<Basis, [string, string, string, string]> = {
-  stated: ['原文给出', 'Stated in the text', '位置或方位由原文直接给出。', 'The text itself gives the position or direction.'],
-  derived: ['据原文推定', 'Derived from the text', '原文给出方向、距离或邻接关系，本站据此推定。', 'The texts give directions, distances or neighbours; the site derives the position from them.'],
-  assumed: ['本站所定', 'The site’s choice', '原文线索很少，位置为本站安排，仅作示意。', 'The texts give few clues; the position is the site’s own arrangement, for illustration only.'],
+// The site's three bases are the library's placement bases (as scripts/build-content.ts writes them into the pack):
+// stated, inferred, schematic. The badges and the legend are the library's (PlacementBadge, PlacementLegend); the
+// site rewords their labels (a profile's relabel, 0.24) and keeps its own explanation of each as the note.
+export const PLACEMENT_BASIS = { stated: 'stated', derived: 'inferred', assumed: 'schematic' } as const satisfies Record<Basis, string>
+export const BASIS_REGISTRY = { relabel: { placementBases: {
+  stated: { zh: '原文给出', en: 'Stated in the text' },
+  inferred: { zh: '据原文推定', en: 'Derived from the text' },
+  schematic: { zh: '本站所定', en: 'The site’s choice' },
+} } }
+export const BASIS_NOTE: Record<Basis, { zh: string; en: string }> = {
+  stated: { zh: '位置或方位由原文直接给出。', en: 'The text itself gives the position or direction.' },
+  derived: { zh: '原文给出方向、距离或邻接关系，本站据此推定。', en: 'The texts give directions, distances or neighbours; the site derives the position from them.' },
+  assumed: { zh: '原文线索很少，位置为本站安排，仅作示意。', en: 'The texts give few clues; the position is the site’s own arrangement, for illustration only.' },
 }
+/** No glyphs: the map's markers (filled, hollow, dashed) are the key, drawn by the stylesheet from data-basis. */
+export const BASIS_GLYPHS = { stated: '', inferred: '', schematic: '' }

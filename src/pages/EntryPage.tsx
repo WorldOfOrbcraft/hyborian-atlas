@@ -1,7 +1,8 @@
 import { useEffect, useState } from 'react'
 import { t, tr, useLang } from '../i18n'
 import { A } from '../shell'
-import { BASIS, loadDetail, loadIndex, type AtlasIndex, type EntryDetail } from '../content/data'
+import { PlacementBadge } from '@dajiaohuang/orbcraft/react/model'
+import { BASIS_GLYPHS, BASIS_NOTE, BASIS_REGISTRY, loadDetail, loadIndex, PLACEMENT_BASIS, type AtlasIndex, type EntryDetail } from '../content/data'
 import { typeName } from './EntriesPage'
 import { Prose } from './text'
 
@@ -36,7 +37,8 @@ export default function EntryPage({ id }: { id: string }) {
           {item && (
             <section className="placement">
               <h2>{t('位置与依据（示意）', 'Placement and evidence (illustrative)', l)}</h2>
-              <p className="badge">{t(BASIS[item.basis][0], BASIS[item.basis][1], l)} — {t(BASIS[item.basis][2], BASIS[item.basis][3], l)}</p>
+              <p className="badge"><PlacementBadge placement={{ basis: PLACEMENT_BASIS[item.basis], note: BASIS_NOTE[item.basis] }} language={l}
+                registry={BASIS_REGISTRY} glyphs={BASIS_GLYPHS} showNote /></p>
               {detail.note && <p>{tr(detail.note, l)}</p>}
               {item.slices.length > 0 && <p className="muted">{t('地图上见于：', 'Drawn in: ', l)}{item.slices.map(ageName).join(l === 'zh' ? '；' : '; ')}</p>}
               {(item.point ?? item.label) && <p className="muted">{t('示意坐标', 'Illustrative coordinates', l)} {fmt(item.point ?? item.label!)}</p>}
