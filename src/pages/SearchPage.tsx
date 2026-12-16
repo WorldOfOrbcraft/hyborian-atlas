@@ -3,7 +3,7 @@ import { useEffect, useMemo, useState } from 'react'
 import { searchContent, type SearchIndex } from '@dajiaohuang/orbcraft/content'
 import searchUrl from '../generated/search.json?url'
 import { t, tr, useLang } from '../i18n'
-import { navigate } from '../nav'
+import { navigate } from '@dajiaohuang/orbcraft/react/shell'
 import { A } from '../shell'
 import { loadIndex, type AtlasIndex } from '../content/data'
 import { typeName } from './EntriesPage'
@@ -29,7 +29,7 @@ export default function SearchPage({ query }: { query: string }) {
   return (
     <main className="page">
       <h1>{t('搜索', 'Search', l)}</h1>
-      <form role="search" onSubmit={e => { e.preventDefault(); navigate(`/search?q=${encodeURIComponent(text)}`, true) }}>
+      <form role="search" onSubmit={e => { e.preventDefault(); navigate(`/search?q=${encodeURIComponent(text)}`, { replace: true }) }}>
         <input type="search" value={text} onChange={e => setText(e.target.value)} placeholder={t('王国、城市、民族、作品……', 'Kingdoms, cities, peoples, texts…', l)} aria-label={t('搜索', 'Search', l)} autoFocus />
         <button type="submit">{t('搜索', 'Search', l)}</button>
       </form>

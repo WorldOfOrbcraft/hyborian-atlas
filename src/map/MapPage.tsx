@@ -1,3 +1,5 @@
+import { LayerToggles, ProjectionSelect } from '@dajiaohuang/orbcraft/react/map-ui'
+import { labelStyle, mergeTheme, themeFor } from '@dajiaohuang/orbcraft/themes'
 import { createDrawMarker } from '@dajiaohuang/orbcraft/view'
 // The atlas map: the site's drawing of the Hyborian world in seven time slices, from the Thurian age before the
 // Cataclysm to "the world of Conan's time" (the essay's own sequence). Everything drawn is ILLUSTRATIVE: the texts
@@ -23,21 +25,28 @@ import { loadLines, loadSlices, loadWorld, type LineRecord, type SliceSummary } 
 // The library's projection choices (./projections/catalog, 0.25 round): names and loaders (each extended one is a chunk
 // of its own, registered when chosen). The globe keeps the site's short label.
 const PROJECTIONS = [
-  { ...orthographicChoice, label: { zh: '球面', en: 'Globe' } },
+  { ...orthographicChoice, name: { zh: '球面', en: 'Globe' } },
   equalEarthChoice, mercatorChoice, conicEqualAreaChoice, azimuthalEqualAreaChoice,
   // A polar view (0.24 round): the northern ice of the Thurian Age and the Hyborian north, conformal about the centre.
   stereographicChoice,
-].map(choice => ({ label: choice.name, ...choice }))
+]
 const LIMITS = { min: 0.4, max: 9 }
 const HOME: Camera = { longitude: 18, latitude: 40, zoom: 2.4 }
 const LAST = 'ac4000'
 const homeCamera = (p: ProjectionId) => normalizeCamera({ ...HOME, zoom: matchZoom('orthographic', p, HOME) }, p, LIMITS)
 
-const C = {
-  space: '#100c08', sea: '#1c2a30', grid: 'rgba(240,225,190,0.08)', gridLabel: 'rgba(240,225,190,0.45)',
-  border: 'rgba(30,20,10,0.75)', label: '#f6ecd6', halo: 'rgba(20,14,8,0.85)', river: 'rgba(130,180,200,0.85)', mountains: 'rgba(200,160,110,0.8)',
-  place: '#f3c46b', placeInk: '#2a1d0e',
-}
+const THEME = mergeTheme(themeFor('darkTerrain'), {
+  background: '#100c08', ocean: '#1c2a30',
+  graticule: { stroke: 'rgba(240,225,190,0.08)', width: 0.7, label: { fill: 'rgba(240,225,190,0.45)' } },
+  region: { stroke: { stroke: 'rgba(30,20,10,0.75)', width: 0.9 } },
+  label: {
+    region: { fill: '#f6ecd6' },
+    place: { fill: '#f3c46b', halo: 'rgba(20,14,8,0.85)' },
+    line: { fill: '#b9dbe8', halo: 'rgba(20,14,8,0.85)' },
+  },
+  line: { ridge: { stroke: 'rgba(200,160,110,0.8)', width: 2.2 }, river: { stroke: 'rgba(130,180,200,0.85)' } },
+  point: { fill: '#f3c46b' },
+})
 const fillOf = (kind: string, hue: number) =>
   kind === 'wild' ? `hsl(${hue} 14% 27%)` : kind === 'province' ? `hsl(${hue} 30% 40%)` : kind === 'people' ? `hsl(${hue} 26% 34%)` : `hsl(${hue} 36% 38%)`
 
@@ -171,8 +180,8 @@ export default function MapPage({ slice: initialSlice, focus }: { slice: string 
     const path = mapPath(frame, ctx)
     const zoom = frame.camera.zoom
     const names = new Map((s.data.index?.items ?? []).map(i => [i.id, i]))
-    ctx.fillStyle = C.space; ctx.fillRect(0, 0, width, height)
-    ctx.beginPath(); path({ type: 'Sphere' }); ctx.fillStyle = C.sea; ctx.fill()
+    ctx.fillStyle = THEME.background; ctx.fillRect(0, 0, width, height)
+    ctx.beginPath(); path({ type: 'Sphere' }); ctx.fillStyle = THEME.ocean; ctx.fill()
 
     const project = visiblePointProjector(proj)
     const labels = createMapLabels()
@@ -228,6 +237,7 @@ export default function MapPage({ slice: initialSlice, focus }: { slice: string 
         measure: text => [textWidth(ctx, text, GRID_FONT), 12], extent: [[0, 0], [width, height]], font: GRID_FONT,
         // On the line through the middle of the view, not along the globe's rim.
         meridianLatitude: frame.camera.latitude, parallelLongitude: frame.camera.longitude, samples: 1,
+        disc: s.projection === 'orthographic' ? 0.88 : undefined,
       })
     }
     // The age strip at the foot and the floating map controls cover the canvas; keep labels out from under them (the
@@ -239,10 +249,7 @@ export default function MapPage({ slice: initialSlice, focus }: { slice: string 
       const k = width / host.width
       keepOut.push([(box.left - host.left) * k - 4, (box.top - host.top) * k - 4, (box.right - host.left) * k + 4, (box.bottom - host.top) * k + 4])
     }
-    // On the globe, graticule labels keep off its rim, where the meridians crowd together (the library's default `limb` of
-    // 15° does not keep them off it: the labels along the rim stayed in the 0.26 check).
-    const [cx, cy] = proj.translate(), rim = s.projection === 'orthographic' ? proj.scale() * 0.88 : Infinity
-    const placed = labels.layout({ width, height, order: ORDER, keepOut, gap: 1, cost: (x, y, c, r) => (r.kind === 'graticule' && Math.hypot(x - cx, y - cy) > rim ? Infinity : c) })
+    const placed = labels.layout({ width, height, order: ORDER, keepOut, gap: zoom >= 4.2 ? 2 : 1 })
 
     const painter = painterFor(s.slice)
     if (painter && summary) {
@@ -250,7 +257,7 @@ export default function MapPage({ slice: initialSlice, focus }: { slice: string 
       const regionIds = (entity: string | null) => (entity ? summary.regions.filter(r => r.entity === entity).map(r => r.id) : [])
       painter.draw(ctx, proj, {
         fill: region => { const m = meta.get(region.id); return m ? fillOf(m.kind, m.hue) : '#333' },
-        stroke: C.border, strokeWidth: 0.9,
+        stroke: THEME.region.stroke.stroke, strokeWidth: THEME.region.stroke.width,
         selected: regionIds(s.selected)[0] ?? null, hovered: regionIds(s.hovered)[0] ?? null, selectedStroke: '#ffd38a',
       })
       for (const id of regionIds(s.selected).slice(1)) painter.outline(ctx, proj, [id], { stroke: '#ffd38a', strokeWidth: 2 })
@@ -260,22 +267,22 @@ export default function MapPage({ slice: initialSlice, focus }: { slice: string 
     if (s.data.lines) for (const line of s.data.lines) {
       if (!line.slices.split(' ').includes(s.slice)) continue
       ctx.beginPath(); path(line.geometry)
-      if (line.kind === 'mountains') { ctx.setLineDash([5, 4]); ctx.strokeStyle = C.mountains; ctx.lineWidth = 2.2 }
-      else { ctx.strokeStyle = C.river; ctx.lineWidth = zoom >= 4 ? 1.8 : 1.3 }
+      if (line.kind === 'mountains') { ctx.setLineDash([5, 4]); ctx.strokeStyle = THEME.line.ridge.stroke; ctx.lineWidth = THEME.line.ridge.width }
+      else { ctx.strokeStyle = THEME.line.river.stroke; ctx.lineWidth = zoom >= 4 ? 1.8 : 1.3 }
       ctx.stroke(); ctx.setLineDash([])
     }
     if (lines.length) {
       ctx.beginPath(); for (const line of lines) path(line)
-      ctx.strokeStyle = C.grid; ctx.lineWidth = 0.7; ctx.stroke()
+      ctx.strokeStyle = THEME.graticule.stroke; ctx.lineWidth = THEME.graticule.width; ctx.stroke()
     }
     // Points on top. Filled: stated; ringed: derived; dashed ring: the site's choice.
     for (const p of points) {
       ctx.beginPath(); ctx.arc(p.x, p.y, p.radius, 0, Math.PI * 2)
-      if (p.item.basis === 'stated') { ctx.fillStyle = C.place; ctx.fill() }
+      if (p.item.basis === 'stated') { ctx.fillStyle = THEME.point.fill; ctx.fill() }
       else {
         ctx.fillStyle = 'rgba(20,14,8,0.7)'; ctx.fill()
         if (p.item.basis === 'assumed') ctx.setLineDash([2, 2])
-        ctx.strokeStyle = C.place; ctx.lineWidth = 1.7; ctx.stroke(); ctx.setLineDash([])
+        ctx.strokeStyle = THEME.point.fill; ctx.lineWidth = 1.7; ctx.stroke(); ctx.setLineDash([])
       }
       if (p.id === s.selected || p.id === s.hovered) { ctx.beginPath(); ctx.arc(p.x, p.y, p.radius + 3.5, 0, Math.PI * 2); ctx.strokeStyle = '#fff'; ctx.lineWidth = 1.2; ctx.stroke() }
     }
@@ -284,9 +291,9 @@ export default function MapPage({ slice: initialSlice, focus }: { slice: string 
     ctx.lineJoin = 'round'
     for (const label of placed) {
       const kind = label.request.data!.kind
-      if (kind === 'line') drawCurvedLabel(ctx, label, { fill: '#b9dbe8', halo: C.halo })
-      else if (kind === 'point' || kind === 'focus') drawMapLabel(ctx, label, { fill: C.place, halo: C.halo })
-      else drawMapLabel(ctx, label, { fill: kind === 'graticule' ? C.gridLabel : C.label })
+      if (kind === 'line') drawCurvedLabel(ctx, label, labelStyle(THEME, 'line'))
+      else if (kind === 'point' || kind === 'focus') drawMapLabel(ctx, label, labelStyle(THEME, 'place'))
+      else drawMapLabel(ctx, label, { fill: kind === 'graticule' ? THEME.graticule.label.fill : THEME.label.region.fill })
     }
     ctx.textAlign = 'start'; ctx.textBaseline = 'alphabetic'
   }
@@ -334,12 +341,10 @@ export default function MapPage({ slice: initialSlice, focus }: { slice: string 
       <section className="map-controls" aria-label={t('地图设置', 'Map settings', l)}>
         <button type="button" className="more" aria-expanded={settingsOpen} onClick={() => setSettingsOpen(o => !o)}>{settingsOpen ? t('收起设置', 'Hide settings', l) : t('投影与图层…', 'Projection & layers…', l)}</button>
         {settingsOpen && <>
-          <label className="select">{t('投影', 'Projection', l)}
-            <select value={projection} onChange={e => void changeProjection(e.target.value as ProjectionId)}>
-              {PROJECTIONS.map(p => <option key={p.id} value={p.id}>{t(p.label.zh, p.label.en, l)}</option>)}
-            </select>
-          </label>
-          <label><input type="checkbox" checked={grid} onChange={() => setGrid(g => !g)} /> {t('经纬网（示意框架）', 'Graticule (illustrative frame)', l)}</label>
+          <ProjectionSelect choices={PROJECTIONS} value={projection} language={l} grouped={false} load={false}
+            labels={{ projection: t('\u6295\u5f71', 'Projection', l) }} onChange={choice => void changeProjection(choice.id)} />
+          <LayerToggles layers={[{ id: 'grid', label: t('\u7ecf\u7eac\u7f51\uff08\u793a\u610f\u6846\u67b6\uff09', 'Graticule (illustrative frame)', l) }]}
+            values={{ grid }} onChange={(_, shown) => setGrid(shown)} />
           <button type="button" className="home" onClick={home}>{t('复位', 'Reset view', l)}</button>
         </>}
       </section>
