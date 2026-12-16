@@ -1,0 +1,19 @@
+{
+  "id": "first-settler-cabin",
+  "summary": {
+    "en": "running east, Balthus crosses Scalp Creek and reaches this cabin before warning the others.",
+    "zh": "巴尔瑟斯过溪后先抵达这间木屋，再通知其他住户。"
+  },
+  "body": {
+    "en": "Chapter VI: running east, Balthus crosses Scalp Creek and reaches this cabin before warning the others. The map puts it just on the Velitrium side; its exact distance is unknown.",
+    "zh": "巴尔瑟斯过溪后先抵达这间木屋，再通知其他住户。木屋画在溪流靠维利特里乌姆的一边，距离不详。"
+  },
+  "facts": [
+    {
+      "en": "running east, Balthus crosses Scalp Creek and reaches this cabin before warning the others.",
+      "zh": "巴尔瑟斯过溪后先抵达这间木屋，再通知其他住户。",
+      "work": "beyond-the-black-river",
+      "quote": "came in sight of the first settler"
+    }
+  ]
+}

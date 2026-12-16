@@ -1,0 +1,19 @@
+{
+  "id": "tuscelan-road",
+  "summary": {
+    "en": "the road links the fort to Velitrium, passes settler cabins and crosses Scalp Creek.",
+    "zh": "道路连接堡垒与维利特里乌姆，经过头皮溪和定居者木屋。"
+  },
+  "body": {
+    "en": "Chapters I and VI: the road links the fort to Velitrium, passes settler cabins and crosses Scalp Creek. During the retreat Balthus warns the cabins along it. The route line records this order and its bends are illustrative.",
+    "zh": "道路连接堡垒与维利特里乌姆，经过头皮溪和定居者木屋。撤离时，巴尔瑟斯沿路通知各户。线路表达经过各处的先后顺序，弯折为示意。"
+  },
+  "facts": [
+    {
+      "en": "the road links the fort to Velitrium, passes settler cabins and crosses Scalp Creek.",
+      "zh": "道路连接堡垒与维利特里乌姆，经过头皮溪和定居者木屋。",
+      "work": "beyond-the-black-river",
+      "quote": "It was nineteen miles to Velitrium, a good five to Scalp Creek beyond which began the settlements."
+    }
+  ]
+}

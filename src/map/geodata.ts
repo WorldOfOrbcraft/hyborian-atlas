@@ -14,7 +14,7 @@ import slicesUrl from '../generated/slices.json?url'
 const bytes = (url: string) => fetchBytes(url, { maximumEncodedBytes: 8 << 20, maximumBytes: 32 << 20 })
 const once = <T>(load: () => Promise<T>) => { let p: Promise<T> | null = null; return () => (p ??= load()) }
 
-export interface LineRecord { geometry: LineString; id: string; kind: 'river' | 'mountains'; slices: string }
+export interface LineRecord { geometry: LineString; id: string; kind: 'river' | 'mountains' | 'road'; slices: string }
 export interface SliceRegion { id: string; entity: string; kind: string; realm?: string; hue: number; label: [number, number]; area: number }
 export interface SliceSummary { id: string; year: number; regions: SliceRegion[] }
 

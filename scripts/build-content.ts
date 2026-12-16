@@ -93,7 +93,7 @@ for (const e of entities) {
   })
 }
 const riverLine = (p: Place) => {
-  const line = p.kind === 'river' ? LINES.find(l => l.id === p.id) : undefined
+  const line = LINES.find(l => l.id === p.id)
   return line ? { geometry: { type: 'LineString' as const, coordinates: line.points.map(point => [...point]) } } : {}
 }
 for (const p of places) {

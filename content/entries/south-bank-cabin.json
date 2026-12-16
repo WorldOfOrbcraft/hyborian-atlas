@@ -1,0 +1,19 @@
+{
+  "id": "south-bank-cabin",
+  "summary": {
+    "en": "the dog’s former home lay on Black River a few miles south of Fort Tuscelan.",
+    "zh": "那条狗的主人曾住在黑河岸边，距图塞兰堡以南数英里。"
+  },
+  "body": {
+    "en": "Chapter VI: the dog’s former home lay on Black River a few miles south of Fort Tuscelan. Its location along the bank is approximate.",
+    "zh": "那条狗的主人曾住在黑河岸边，距图塞兰堡以南数英里。图中位置为示意。"
+  },
+  "facts": [
+    {
+      "en": "the dog’s former home lay on Black River a few miles south of Fort Tuscelan.",
+      "zh": "那条狗的主人曾住在黑河岸边，距图塞兰堡以南数英里。",
+      "work": "beyond-the-black-river",
+      "quote": "on the bank of the river a few miles south of the fort"
+    }
+  ]
+}

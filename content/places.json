@@ -2075,11 +2075,11 @@
    },
    "slice": "ac4000",
    "point": [
-    -7.25,
-    48.03
+    -7.445,
+    48.06
    ],
    "basis": "derived",
-   "rank": 9,
+   "rank": 4,
    "works": [
     "beyond-the-black-river"
    ],
@@ -2090,8 +2090,8 @@
     }
    ],
    "note": {
-    "en": "The text gives the distance from its mouth to the fort; the site draws it into Black River from the east.",
-    "zh": "原文给出河口到堡垒的距离；本站绘其自东汇入黑河。"
+    "en": "Chapter VI: South Creek enters Black River from the east, ten miles from the fort. It marks the southern boundary, with marshes beyond. The confluence is schematic.",
+    "zh": "南溪自东汇入黑河，溪口距堡垒十英里。溪流为南界，界外是沼泽。汇流点为示意。"
    }
   },
   {
@@ -2103,11 +2103,11 @@
    },
    "slice": "ac4000",
    "point": [
-    -7.22,
-    48.37
+    -7.413,
+    48.33
    ],
    "basis": "derived",
-   "rank": 9,
+   "rank": 4,
    "works": [
     "beyond-the-black-river"
    ],
@@ -2118,8 +2118,8 @@
     }
    ],
    "note": {
-    "en": "The text gives the distance above the fort; the site draws it into Black River from the east.",
-    "zh": "原文给出它在堡垒上游的距离；本站绘其自东汇入黑河。"
+    "en": "Chapter VI: North Creek marks the northern edge of Conajohara, nine miles above the fort. The mouth shares a vertex with Black River on the schematic map.",
+    "zh": "北溪是科纳约哈拉的北界，在图塞兰堡上游九英里。示意图中的溪口与黑河共用节点。"
    }
   },
   {
@@ -2209,6 +2209,178 @@
    "note": {
     "en": "The text names the river and reaches it along the Black Coast; the course is the site’s arrangement, for illustration only.",
     "zh": "原文写出河名，并说沿黑海岸可达；河道为本站安排，仅作示意。"
+   }
+  },
+  {
+   "id": "scalp-creek",
+   "kind": "river",
+   "name": {
+    "en": "Scalp Creek",
+    "zh": "头皮溪"
+   },
+   "slice": "ac4000",
+   "point": [
+    -7.29,
+    48.225
+   ],
+   "basis": "derived",
+   "rank": 4,
+   "works": [
+    "beyond-the-black-river"
+   ],
+   "evidence": [
+    {
+     "work": "beyond-the-black-river",
+     "quote": "Plenty of good land between Scalp Creek — you crossed it a few miles back — and the fort"
+    },
+    {
+     "work": "beyond-the-black-river",
+     "quote": "crossed Scalp Creek and came in sight of the first settler"
+    }
+   ],
+   "note": {
+    "en": "Chapters I and VI: Balthus crosses the creek in both directions on the frontier road. On the way to Velitrium, the settlers’ cabins begin beyond the crossing. Only the crossing order is anchored by the story; the creek’s course and outlet are schematic or unknown.",
+    "zh": "巴尔瑟斯沿边境道路两次经过这条溪。前往维利特里乌姆时，过溪后是定居者木屋。原作交代了过溪的顺序。溪道为示意，出口不详。"
+   }
+  },
+  {
+   "id": "tuscelan-road",
+   "kind": "route",
+   "name": {
+    "en": "Tuscelan–Velitrium road",
+    "zh": "图塞兰堡至维利特里乌姆道路"
+   },
+   "slice": "ac4000",
+   "point": [
+    -7.17,
+    48.235
+   ],
+   "basis": "derived",
+   "rank": 4,
+   "works": [
+    "beyond-the-black-river"
+   ],
+   "evidence": [
+    {
+     "work": "beyond-the-black-river",
+     "quote": "It was nineteen miles to Velitrium, a good five to Scalp Creek beyond which began the settlements."
+    }
+   ],
+   "note": {
+    "en": "Chapters I and VI: the road links the fort to Velitrium, passes settler cabins and crosses Scalp Creek. During the retreat Balthus warns the cabins along it. The route line records this order and its bends are illustrative.",
+    "zh": "道路连接堡垒与维利特里乌姆，经过头皮溪和定居者木屋。撤离时，巴尔瑟斯沿路通知各户。线路表达经过各处的先后顺序，弯折为示意。"
+   }
+  },
+  {
+   "id": "first-settler-cabin",
+   "kind": "settlement",
+   "name": {
+    "en": "First cabin beyond Scalp Creek",
+    "zh": "头皮溪后的第一间木屋"
+   },
+   "slice": "ac4000",
+   "point": [
+    -7.255,
+    48.229
+   ],
+   "basis": "derived",
+   "rank": 4,
+   "works": [
+    "beyond-the-black-river"
+   ],
+   "evidence": [
+    {
+     "work": "beyond-the-black-river",
+     "quote": "came in sight of the first settler"
+    }
+   ],
+   "note": {
+    "en": "Chapter VI: running east, Balthus crosses Scalp Creek and reaches this cabin before warning the others. The map puts it just on the Velitrium side; its exact distance is unknown.",
+    "zh": "巴尔瑟斯过溪后先抵达这间木屋，再通知其他住户。木屋画在溪流靠维利特里乌姆的一边，距离不详。"
+   }
+  },
+  {
+   "id": "south-bank-cabin",
+   "kind": "ruin",
+   "name": {
+    "en": "Burned riverside cabin",
+    "zh": "河岸烧毁的木屋"
+   },
+   "slice": "ac4000",
+   "point": [
+    -7.414,
+    48.153
+   ],
+   "basis": "derived",
+   "rank": 4,
+   "works": [
+    "beyond-the-black-river"
+   ],
+   "evidence": [
+    {
+     "work": "beyond-the-black-river",
+     "quote": "on the bank of the river a few miles south of the fort"
+    }
+   ],
+   "note": {
+    "en": "Chapter VI: the dog’s former home lay on Black River a few miles south of Fort Tuscelan. Its location along the bank is approximate.",
+    "zh": "那条狗的主人曾住在黑河岸边，距图塞兰堡以南数英里。图中位置为示意。"
+   }
+  },
+  {
+   "id": "north-creek-marsh",
+   "kind": "wetland",
+   "name": {
+    "en": "Marsh beyond North Creek",
+    "zh": "北溪外沼泽"
+   },
+   "slice": "ac4000",
+   "point": [
+    -7.33,
+    48.386
+   ],
+   "basis": "derived",
+   "rank": 4,
+   "works": [
+    "beyond-the-black-river"
+   ],
+   "evidence": [
+    {
+     "work": "beyond-the-black-river",
+     "quote": "Marshes beyond that, too."
+    }
+   ],
+   "note": {
+    "en": "Chapter VI: marshes lie beyond the north boundary. The marker gives the side of the creek; the text gives no perimeter.",
+    "zh": "北界外是沼泽。标点只说明它位于溪的哪一侧，范围不详。"
+   }
+  },
+  {
+   "id": "south-creek-marsh",
+   "kind": "wetland",
+   "name": {
+    "en": "Marsh south of South Creek",
+    "zh": "南溪以南沼泽"
+   },
+   "slice": "ac4000",
+   "point": [
+    -7.34,
+    48.002
+   ],
+   "basis": "derived",
+   "rank": 4,
+   "works": [
+    "beyond-the-black-river"
+   ],
+   "evidence": [
+    {
+     "work": "beyond-the-black-river",
+     "quote": "Marshes miles wide south of it."
+    }
+   ],
+   "note": {
+    "en": "Chapter VI: the marshes extend south of the creek for miles. Their extent is unspecified on the map.",
+    "zh": "沼泽在溪流以南绵延数英里，图中仅标示方位。"
    }
   }
  ]
