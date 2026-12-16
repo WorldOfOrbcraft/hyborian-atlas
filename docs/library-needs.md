@@ -123,3 +123,9 @@ Not done:
   `drawRegions` layers, not the painter's detail levels and selection.
 
 Open (library): nothing new.
+
+## After Orbcraft 0.27.0
+
+- The dark terrain preset carries the map palette overrides. Orthographic graticule labels use `disc: 0.88` and close views reserve more separation between labels.
+- The library shell, link routing, projection selector and layer toggles replace site implementations. The age picker, palette and evidence panel remain site content.
+- The earlier constraints on inferred durations and Earth-based placement still apply. Repartitioning would redraw the authored boundaries, and raster workers still lack the region painter's detail path. This migration adds no geographic claims.

@@ -1,6 +1,7 @@
-import { lazy, Suspense, type ComponentType, type ReactNode } from 'react'
+import { lazy, type ComponentType, type ReactNode } from 'react'
 import { setLang, t, useLang } from './i18n'
-import { linkClick, useLocation } from './nav'
+import { LanguageToggle, Link, SiteShell, usePath, useSearch, type LanguageOption } from '@dajiaohuang/orbcraft/react/shell'
+import type { Lang } from './i18n'
 
 const loadMap = () => import('./map/MapPage')
 const LazyMapPage = lazy(loadMap)
@@ -22,7 +23,7 @@ const AgesPage = lazy(() => import('./pages/AgesPage'))
 const AboutPage = lazy(() => import('./pages/AboutPage'))
 
 export function A({ href, children, className }: { href: string; children: ReactNode; className?: string }) {
-  return <a href={href} onClick={linkClick} className={className}>{children}</a>
+  return <Link to={href} className={className}>{children}</Link>
 }
 
 function route(path: string): ReactNode {
@@ -47,24 +48,22 @@ function NotFound() {
 
 export const SITE = { zh: '海伯利亚时代图集', en: 'Hyborian Age Atlas' }
 
+const LANGUAGES: readonly LanguageOption<Lang>[] = [{ id: 'zh', label: '中文', lang: 'zh-Hans' }, { id: 'en', label: 'EN', lang: 'en' }]
+
 export function Shell() {
   const l = useLang()
-  const path = useLocation()
-  const here = new URL(path, location.origin).pathname
+  const here = usePath()
+  const query = useSearch()
   const nav: [string, string, string][] = [['/', '地图', 'Map'], ['/ages', '时代', 'Ages'], ['/entries', '条目', 'Entries'], ['/works', '作品', 'Texts'], ['/search', '搜索', 'Search'], ['/about', '来源与许可', 'Sources']]
-  const on = (href: string) => href === '/' ? here === '/' : here.startsWith(href)
   return (
-    <div className={here === '/' ? 'app app-map' : 'app'}>
-      <header className="bar">
-        <A href="/" className="brand"><span className="brand-mark" aria-hidden="true" />{t(SITE.zh, SITE.en, l)}<small>{t('罗伯特·E. 霍华德公有领域作品的非官方图集', 'unofficial atlas of Robert E. Howard’s public-domain texts', l)}</small></A>
-        <nav>
-          {nav.map(([href, zh, en]) => <A key={href} href={href} className={on(href) ? 'on' : undefined}>{t(zh, en, l)}</A>)}
-          <button type="button" className="lang" onClick={() => setLang(l === 'zh' ? 'en' : 'zh')} aria-label={t('Switch to English', '切换到中文', l)}>{l === 'zh' ? 'EN' : '中'}</button>
-        </nav>
-      </header>
-      <Suspense fallback={<div className="loading" role="status">{t('载入中…', 'Loading…', l)}</div>}>{route(path)}</Suspense>
-      {here !== '/' && <Footer />}
-    </div>
+    <SiteShell layout={here === '/' ? 'map' : 'wide'} className="hyborian-shell"
+      brand={<span className="brand"><span className="brand-mark" aria-hidden="true" />{t(SITE.zh, SITE.en, l)}<small>{t('罗伯特·E. 霍华德公有领域作品的非官方图集', 'unofficial atlas of Robert E. Howard’s public-domain texts', l)}</small></span>}
+      nav={nav.map(([to, zh, en]) => ({ to, label: t(zh, en, l) }))}
+      language={<LanguageToggle languages={LANGUAGES} value={l} onChange={setLang} />}
+      labels={{ skip: t('跳到正文', 'Skip to content', l), navigation: t('主导航', 'Main', l), loading: t('载入中…', 'Loading…', l) }}
+      notice={here !== '/' ? <Notice /> : undefined}>
+      {route(here + query)}
+    </SiteShell>
   )
 }
 
