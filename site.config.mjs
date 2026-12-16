@@ -17,6 +17,7 @@ export default defineSite({
       { path: '/?lang=en', name: 'map-now', text: 'Hyborian Age Atlas', ...map },
       { path: '/?age=thurian&lang=zh', name: 'map-thurian', text: '图里安', ...map },
       { path: '/?age=ac1500&lang=en', name: 'map-ac1500', text: 'Hyborian', ...map },
+      { path: '/?focus=tuscelan-road&lang=en', name: 'map-conajohara', text: 'Tuscelan', ...map },
       { path: '/?focus=tarantia&lang=en', name: 'map-tarantia', text: 'Tarantia', ...map },
       { path: '/entries/aquilonia?lang=en', name: 'entry-aquilonia', text: 'Placement and evidence' },
       { path: '/entries/xuchotl?lang=zh', name: 'entry-xuchotl', text: '原文要点' },

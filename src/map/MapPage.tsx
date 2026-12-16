@@ -110,7 +110,7 @@ export default function MapPage({ slice: initialSlice, focus }: { slice: string 
     if (!item) return
     if (item.slices.length && !item.slices.includes(state.current.slice)) setSlice(item.slices.at(-1)!)
     const at = item.point ?? item.label
-    if (at) { state.current.camera = { longitude: at[0], latitude: at[1], zoom: item.kind === 'place' ? 4.6 : 3.2 }; view.current?.controller.jumpTo(state.current.camera) }
+    if (at) { state.current.camera = { longitude: at[0], latitude: at[1], zoom: item.rank === 4 ? 8 : item.kind === 'place' ? 4.6 : 3.2 }; view.current?.controller.jumpTo(state.current.camera) }
     setSelected(focus)
   }, [data.index, focus])
 
@@ -190,9 +190,10 @@ export default function MapPage({ slice: initialSlice, focus }: { slice: string 
     const points: (Drawn & { item: Item })[] = []
     if (s.slice === LAST) {
       const minor = zoom >= 4.2, small = zoom >= 3.2
-      for (const item of (s.data.index?.items ?? []).filter(i => i.kind === 'place' && i.type !== 'river' && i.point).sort((a, b) => (a.rank ?? 9) - (b.rank ?? 9))) {
+      for (const item of (s.data.index?.items ?? []).filter(i => i.kind === 'place' && (i.type !== 'river' || i.rank === 4) && i.point).sort((a, b) => (a.rank ?? 9) - (b.rank ?? 9))) {
         const on = item.id === s.selected || item.id === s.hovered
         const rank = item.rank ?? 3
+        if (!on && rank === 4 && zoom < 7) continue
         if (!on && ((rank >= 3 && !minor) || (rank === 2 && !small))) continue
         const p = project(item.point!)
         if (!p || p[0] < -20 || p[1] < -20 || p[0] > width + 20 || p[1] > height + 20) continue
@@ -266,8 +267,10 @@ export default function MapPage({ slice: initialSlice, focus }: { slice: string 
     }
     if (s.data.lines) for (const line of s.data.lines) {
       if (!line.slices.split(' ').includes(s.slice)) continue
+      if ((line.kind === 'road' || line.id === 'scalp-creek') && zoom < 7 && line.id !== s.selected) continue
       ctx.beginPath(); path(line.geometry)
       if (line.kind === 'mountains') { ctx.setLineDash([5, 4]); ctx.strokeStyle = THEME.line.ridge.stroke; ctx.lineWidth = THEME.line.ridge.width }
+      else if (line.kind === 'road') { ctx.setLineDash([3, 4]); ctx.strokeStyle = '#eac080'; ctx.lineWidth = 1.5 }
       else { ctx.strokeStyle = THEME.line.river.stroke; ctx.lineWidth = zoom >= 4 ? 1.8 : 1.3 }
       ctx.stroke(); ctx.setLineDash([])
     }

@@ -104,7 +104,7 @@ export const MASKS: Mask[] = [
 // ---------------------------------------------------------------------------------------------------------------
 // Lines: rivers (and the mountain wall of the east) drawn on the map; some also act as barriers for the partition.
 // ---------------------------------------------------------------------------------------------------------------
-export interface Line { id: string; kind: 'river' | 'mountains'; points: P[]; slices: string[] }
+export interface Line { id: string; kind: 'river' | 'mountains' | 'road'; points: P[]; slices: string[] }
 const CONAN_ERA = ['ac2000', 'ac3000', 'ac3500', 'ac4000']
 export const LINES: Line[] = [
   // "flowing north from the shadowy hinterlands, turns almost at right angles and flows almost due west through the
@@ -124,10 +124,13 @@ export const LINES: Line[] = [
   // Thunder River bounds the Bossonian marches; Velitrium is on it (Beyond the Black River).
   { id: 'thunder-river', kind: 'river', slices: ['ac4000'], points: [[-6.2, 51.6], [-6.5, 50.4], [-6.75, 49.3], [-6.99, 48.25], [-7.05, 47.2], [-7.3, 45.8], [-7.6, 44.4]] },
   // Black River: Fort Tuscelan on its eastern bank, nineteen miles from Velitrium (about 0.41° of longitude here).
-  { id: 'black-river', kind: 'river', slices: ['ac4000'], points: [[-7.1, 51.7], [-7.25, 50.3], [-7.32, 49.2], [-7.43, 48.2], [-7.5, 47.3], [-7.9, 45.9], [-8.3, 44.6], [-9.2, 43.4]] },
+  { id: 'black-river', kind: 'river', slices: ['ac4000'], points: [[-7.1, 51.7], [-7.25, 50.3], [-7.32, 49.2], [-7.413, 48.33], [-7.43, 48.2], [-7.445, 48.06], [-7.5, 47.3], [-7.9, 45.9], [-8.3, 44.6], [-9.2, 43.4]] },
   // South Creek flows into Black River from the east, ten miles below the fort; North Creek nine miles above it.
-  { id: 'south-creek', kind: 'river', slices: ['ac4000'], points: [[-7.05, 47.98], [-7.25, 48.03], [-7.45, 48.06]] },
-  { id: 'north-creek', kind: 'river', slices: ['ac4000'], points: [[-7.08, 48.42], [-7.22, 48.37], [-7.37, 48.33]] },
+  { id: 'south-creek', kind: 'river', slices: ['ac4000'], points: [[-7.05, 47.98], [-7.25, 48.03], [-7.445, 48.06]] },
+  { id: 'north-creek', kind: 'river', slices: ['ac4000'], points: [[-7.08, 48.42], [-7.22, 48.37], [-7.413, 48.33]] },
+  // The text fixes the crossing order, leaving the road bends and creek course illustrative.
+  { id: 'scalp-creek', kind: 'river', slices: ['ac4000'], points: [[-7.34, 48.14], [-7.29, 48.225], [-7.265, 48.32]] },
+  { id: 'tuscelan-road', kind: 'road', slices: ['ac4000'], points: [[-7.4, 48.2], [-7.35, 48.208], [-7.29, 48.225], [-7.255, 48.229], [-7.17, 48.235], [-7.08, 48.224], [-6.99, 48.25]] },
   // Zaporoska: the kozaks camp on its lower reaches, a reed wilderness by Vilayet (The Devil in Iron).
   { id: 'zaporoska', kind: 'river', slices: ['ac4000'], points: [[35.5, 55.5], [38.5, 53.6], [41.5, 51.6], [43.6, 50.1], [45.05, 48.9]] },
   // Jhumda: a Vendhyan victory over the Turanians was won on it (The People of the Black Circle).
