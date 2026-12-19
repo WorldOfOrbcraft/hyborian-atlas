@@ -36,5 +36,5 @@ bun run vercel      # regenerate vercel.json from site.config.mjs
 `scripts/authoring/*.py` write `content/entities.json`, `places.json` and `periods.json`; they read the
 quotation extracts in `content/extract` and check every quote against the texts.
 
-Built on `@dajiaohuang/orbcraft` 0.17.0 (vendored in `vendor/`); what the site uses of it is in
+Built on `@dajiaohuang/orbcraft` (upstream GitHub release tarball; version in `package.json` and `bun.lock`); what the site uses of it is in
 [docs/orbcraft-0170.md](docs/orbcraft-0170.md), what it still needs in [docs/library-needs.md](docs/library-needs.md).
