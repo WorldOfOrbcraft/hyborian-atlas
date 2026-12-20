@@ -43,7 +43,7 @@ function route(path: string): ReactNode {
 
 function NotFound() {
   const l = useLang()
-  return <main className="page"><h1>{t('找不到这一页', 'Page not found', l)}</h1><p><A href="/">{t('回到地图', 'Back to the map', l)}</A></p></main>
+  return <div className="page"><h1>{t('找不到这一页', 'Page not found', l)}</h1><p><A href="/">{t('回到地图', 'Back to the map', l)}</A></p></div>
 }
 
 export const SITE = { zh: '海伯利亚时代图集', en: 'Hyborian Age Atlas' }

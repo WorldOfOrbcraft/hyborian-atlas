@@ -1,4 +1,4 @@
-:root { color-scheme: dark; --oc-bg: #15110c; --oc-surface: #1d1811; --oc-line: #3a3024; --oc-text: #efe5cf; --oc-muted: #b3a58b; --oc-accent: #d79b4a; --oc-link: #8fc0c9; font: 15px/1.6 system-ui, -apple-system, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; }
+:root { color-scheme: dark; --oc-bg: #15110c; --oc-surface: #1d1811; --oc-surface-raised: #2a2117; --oc-line: #3a3024; --oc-text: #efe5cf; --oc-muted: #b3a58b; --oc-accent: #d79b4a; --oc-link: #8fc0c9; font: 15px/1.6 system-ui, -apple-system, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; }
 * { box-sizing: border-box; }
 html, body, #root { margin: 0; height: 100%; background: var(--oc-bg); color: var(--oc-text); }
 a { color: var(--oc-link); }
@@ -44,6 +44,7 @@ select { font: inherit; color: var(--oc-text); background: #2a2117; border: 1px 
 .legend .oc-placement::before { content: ''; width: 10px; height: 10px; border-radius: 50%; display: inline-block; border: 1.6px solid var(--oc-accent); box-sizing: border-box; }
 .legend .oc-placement[data-basis="stated"]::before { background: var(--oc-accent); }
 .legend .oc-placement[data-basis="schematic"]::before { border-style: dashed; }
+.legend .oc-placement-label { color: var(--oc-text); }
 .page { max-width: 860px; margin: 0 auto; padding: 20px 18px 40px; width: 100%; box-sizing: border-box; min-height: calc(100vh - 56px); }
 .page h1 { font: 600 30px/1.2 Georgia, "Songti SC", serif; margin: 8px 0 12px; }
 .page h1 small { font-size: 16px; color: var(--oc-muted); }
@@ -75,7 +76,7 @@ input[type="search"] { flex: 1; font: inherit; color: var(--oc-text); background
 .works-table { border-collapse: collapse; width: 100%; font-size: 14px; }
 .works-table td, .works-table th { border-bottom: 1px solid var(--oc-line); padding: 4px 6px; text-align: left; }
 .foot { margin-top: auto; padding: 0 18px 18px; max-width: 900px; align-self: center; }
-.map-controls .more { display: none; background: none; border: none; color: var(--oc-muted, #b3a58b); text-decoration: underline; padding: 2px 0; text-align: left; cursor: pointer; font: inherit; }
+.map-controls .more { display: none; background: none; border: none; color: var(--oc-muted, #b3a58b); text-decoration: underline; padding: 2px 0; min-height: 44px; text-align: left; cursor: pointer; font: inherit; }
 @media (max-width: 760px) {
   .map-page { grid-template-columns: 1fr; grid-template-rows: minmax(0, 1fr) 38vh; }
   .map-panel { border-left: none; border-top: 1px solid var(--oc-line); min-height: 0; box-sizing: border-box; }

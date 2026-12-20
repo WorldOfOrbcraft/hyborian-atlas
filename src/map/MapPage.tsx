@@ -330,7 +330,7 @@ export default function MapPage({ slice: initialSlice, focus }: { slice: string 
   const loading = !data.index || !data.world || !data.slices
 
   return (
-    <main className="map-page">
+    <div className="map-page">
       <div className="map-host" ref={host} tabIndex={0}>
         <canvas ref={canvas} aria-label={t('交互地图：拖动平移，滚轮或双指缩放', 'Interactive map: drag to pan, wheel or pinch to zoom', l)} role="img" />
         <nav className="slices" aria-label={t('时代', 'Ages', l)}>
@@ -359,7 +359,7 @@ export default function MapPage({ slice: initialSlice, focus }: { slice: string 
         {error && <p className="error" role="alert">{error}</p>}
         <Notice compact />
       </aside>
-    </main>
+    </div>
   )
 }
 

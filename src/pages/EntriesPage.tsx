@@ -26,7 +26,7 @@ export default function EntriesPage({ kind }: { kind: string | null }) {
   }, [index, kind, l])
   document.title = `${kind === 'work' ? t('作品', 'Texts', l) : t('条目', 'Entries', l)} · ${t('海伯利亚时代图集', 'Hyborian Age Atlas', l)}`
   return (
-    <main className="page">
+    <div className="page">
       <h1>{kind ? t(KINDS.find(k => k[0] === kind)?.[1] ?? kind, KINDS.find(k => k[0] === kind)?.[2] ?? kind, l) : t('全部条目', 'All entries', l)}</h1>
       <nav className="chips" aria-label={t('类别', 'Kinds', l)}>
         <A href="/entries" className={!kind ? 'on' : undefined}>{t('全部', 'All', l)}</A>
@@ -37,6 +37,6 @@ export default function EntriesPage({ kind }: { kind: string | null }) {
           {list.map(e => <li key={e.id}><A href={e.href}><strong>{tr(e.name, l)}</strong><span className="meta">{e.meta}</span>{e.summary && <span className="sum">{tr(e.summary, l)}</span>}</A></li>)}
         </ul>
       )}
-    </main>
+    </div>
   )
 }

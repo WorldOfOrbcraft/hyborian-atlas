@@ -27,7 +27,7 @@ export default function SearchPage({ query }: { query: string }) {
     return i && { name: tr(i.name, l), kind: typeName(i.type, l), href: `/entries/${i.id}`, summary: tr(i.summary, l) }
   }
   return (
-    <main className="page">
+    <div className="page">
       <h1>{t('搜索', 'Search', l)}</h1>
       <form role="search" onSubmit={e => { e.preventDefault(); navigate(`/search?q=${encodeURIComponent(text)}`, { replace: true }) }}>
         <input type="search" value={text} onChange={e => setText(e.target.value)} placeholder={t('王国、城市、民族、作品……', 'Kingdoms, cities, peoples, texts…', l)} aria-label={t('搜索', 'Search', l)} autoFocus />
@@ -38,6 +38,6 @@ export default function SearchPage({ query }: { query: string }) {
       <ul className="cards">
         {hits.map(h => { const x = label(h.ref); return x && <li key={h.ref}><A href={x.href}><strong>{x.name}</strong><span className="meta">{x.kind}</span>{x.summary && <span className="sum">{x.summary}</span>}</A></li> })}
       </ul>
-    </main>
+    </div>
   )
 }
